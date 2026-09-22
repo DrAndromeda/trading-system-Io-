@@ -4,7 +4,7 @@ BINANCE REAL PLACER — $15 MODE
 """
 import json, time, hmac, hashlib, requests
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urlencode
 
 ROOT = Path("/Users/andromeda/crypto-carry")
@@ -20,6 +20,8 @@ LEVERAGE = 5
 NOTIONAL_PER_TRADE = 25
 POLL_SEC = 60
 STOP_LOSS_PCT = 0.10
+DAILY_STOP_PCT = 0.05
+DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
 MAX_POSITIONS = 5
 
 def log(msg):
@@ -145,6 +147,53 @@ def take_profit(sym, side, stop, qty, ak, sk):
         log(f"   tp err: {r.text[:200]}"); return None
     return r.json()
 
+
+
+def check_daily_stop(balance_now):
+    """Стоп при -5% за UTC-день. Пауза 1 час."""
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now = datetime.now(timezone.utc)
+
+    state = {}
+    if DAILY_STATE_FILE.exists():
+        try:
+            state = json.loads(DAILY_STATE_FILE.read_text())
+        except:
+            state = {}
+
+    # Новый день
+    if state.get("date") != today:
+        state = {"date": today, "start_balance": balance_now, "stopped_until": None}
+        DAILY_STATE_FILE.write_text(json.dumps(state))
+        return False, 0
+
+    # В паузе?
+    su = state.get("stopped_until")
+    if su:
+        try:
+            until = datetime.fromisoformat(su)
+            if now < until:
+                return True, int((until - now).total_seconds() / 60)
+            else:
+                state["stopped_until"] = None
+                state["start_balance"] = balance_now
+                DAILY_STATE_FILE.write_text(json.dumps(state))
+                return False, 0
+        except:
+            state["stopped_until"] = None
+
+    # Проверка просадки
+    sb = state.get("start_balance", balance_now)
+    if sb > 0:
+        drop = (sb - balance_now) / sb
+        if drop >= DAILY_STOP_PCT:
+            until = now + timedelta(hours=1)
+            state["stopped_until"] = until.isoformat()
+            DAILY_STATE_FILE.write_text(json.dumps(state))
+            return True, 60
+
+    return False, 0
+
 def main():
     log("=" * 60)
     log("  BINANCE REAL PLACER — $15 MODE")
@@ -172,12 +221,50 @@ def main():
             log("KILL SWITCH — остановка"); return
 
         cur_bal = get_balance(ak, sk)
+        if cur_bal:
+            _stopped, _mins = check_daily_stop(cur_bal)
+            if _stopped:
+                log(f"   [DAILY STOP] Пауза, осталось {_mins} мин")
+                time.sleep(POLL_SEC)
+                continue
         if cur_bal and (start_bal - cur_bal) / start_bal > STOP_LOSS_PCT:
             log(f"Убыток >{STOP_LOSS_PCT*100:.0f}% — остановка"); return
 
         if STATE_FILE.exists():
             state = json.loads(STATE_FILE.read_text())
             positions = state.get("positions", {})
+            # === SYNC: сверяем placed с реальными позициями на Binance ===
+            open_now = get_open_positions(ak, sk)
+            _changed = False
+            for _key, _rec in placed.items():
+                _sym = _rec.get("symbol")
+                if not _rec.get("closed") and _sym not in open_now:
+                    _rec["closed"] = True
+                    _rec["closed_ts"] = datetime.now(timezone.utc).isoformat()
+                    log(f"   [SYNC] {_sym} закрылся на Binance")
+                    _changed = True
+                    try:
+                        with HISTORY_LOG.open("a") as _f:
+                            _hist = {"action": "CLOSE", "ts": _rec["closed_ts"],
+                                    "symbol": _sym, "entry": _rec.get("entry"),
+                                    "stop": _rec.get("stop"), "take": _rec.get("take")}
+                            _f.write(json.dumps(_hist, default=str) + "\n")
+                        tg_send("🎯 <b>POSITION CLOSED</b>\n" + str(_sym) + "\nПроверь P&amp;L на Binance")
+                    except Exception as _e:
+                        log(f"   close log err: {_e}")
+            if _changed:
+                PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
+
+            # Авто-добавление позиций открытых не через placer
+            for _sym in open_now:
+                _exists = any(r.get("symbol") == _sym and not r.get("closed") for r in placed.values())
+                if not _exists:
+                    _fk = _sym + "_MANUAL_" + str(datetime.now(timezone.utc).timestamp())
+                    placed[_fk] = {"ts": datetime.now(timezone.utc).isoformat(),
+                                   "symbol": _sym, "entry": 0, "closed": False, "manual": True}
+                    log(f"   [SYNC] {_sym} найдена вне placer — добавлена")
+                    PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
+
             active = [k for k in placed if not placed[k].get("closed")]
             log(f"Сигналов: {len(positions)} | Открыто: {len(active)}/{MAX_POSITIONS}")
 
