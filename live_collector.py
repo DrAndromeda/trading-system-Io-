@@ -187,17 +187,24 @@ def compute_mtf_signal(ex, sym):
 
     critical = [a15, a1h, a4h, a1d]
     all_bullish = all(a["signal"] in ("STRONG","WEAK") for a in critical)
+    all_bearish = all((not a["trend_up"]) and (not a["above_sma"]) for a in critical)
 
     if all_bullish and conf >= MIN_CONFIDENCE: signal = "LONG"
     elif all_bullish and conf >= 60: signal = "WEAK_LONG"
+    elif all_bearish and conf >= MIN_CONFIDENCE: signal = "SHORT"
+    elif all_bearish and conf >= 60: signal = "WEAK_SHORT"
     elif a15["signal"] == "OVERBOUGHT": signal = "OVERBOUGHT"
     elif a15["signal"] == "OVERSOLD": signal = "OVERSOLD"
     else: signal = "WAIT"
 
     entry = a15["price"]; atr_v = a15["atr"]
     if atr_v > 0:
-        stop = entry - SL_ATR*atr_v
-        take = entry + SL_ATR*atr_v*RR
+        if signal in ("SHORT","WEAK_SHORT"):
+            stop = entry + SL_ATR*atr_v
+            take = entry - SL_ATR*atr_v*RR
+        else:
+            stop = entry - SL_ATR*atr_v
+            take = entry + SL_ATR*atr_v*RR
         size_by_risk = (CAPITAL*RISK_PCT/100) / (SL_ATR*atr_v)
         size_by_notional = MAX_NOTIONAL_PER_TRADE / entry
         size = min(size_by_risk, size_by_notional)
@@ -260,19 +267,40 @@ def open_new_positions(state, confirmed):
         if sym in positions: continue
         if len(positions) >= MAX_POSITIONS:
             log(f"  ⏸ {sym} skipped (max positions)"); continue
+        _sig_type = sig.get("signal", "LONG")
         positions[sym] = {
             "symbol": sym, "entry": sig["entry"],
+            "signal": _sig_type,
             "stop": sig["stop"], "initial_stop": sig["stop"],
             "take": sig["take"], "size": sig["size"],
             "entry_ts": now_iso, "confidence": sig["confidence"],
             "trail_updates": 0,
         }
-        log(f"  🟢 {sym} OPENED LONG @ ${sig['entry']} | SL ${sig['stop']} | TP ${sig['take']}")
+        log(f"  {sym} OPENED {_sig_type} @ ${sig['entry']} | SL ${sig['stop']} | TP ${sig['take']}")
     state["positions"] = positions
 
 def update_dashboard(state, latest):
     positions = state.get("positions", {})
-    closed = state.get("closed", [])
+    # Paper closed (от live_collector)
+    closed = list(state.get("closed", []))
+    # Real closed (от place_order_real через Binance)
+    _rp = ROOT / "logs" / "real_placed.json"
+    if _rp.exists():
+        try:
+            _real = json.loads(_rp.read_text())
+            for _k, _v in _real.items():
+                if _v.get("closed"):
+                    _e = _v.get("entry", 0) or 0
+                    closed.append({
+                        "symbol": _v.get("symbol"),
+                        "entry": _e,
+                        "exit_price": _e,
+                        "pnl_pct": 0,
+                        "exit_reason": "REAL",
+                        "entry_ts": _v.get("closed_ts", _v.get("ts", "")),
+                    })
+        except Exception:
+            pass
     CAP_PER_POS = CAPITAL / MAX_POSITIONS
 
     # === РАСЧЁТ ПРИБЫЛИ В $ ===
@@ -560,9 +588,9 @@ def one_cycle(ex, state):
             if not sig: continue
             latest.append(sig)
             rsi_short = f"{sig['rsi']['15m']}/{sig['rsi']['1h']}/{sig['rsi']['4h']}/{sig['rsi']['1d']}"
-            mark = "✅" if sig["signal"]=="LONG" else "⚠️" if sig["signal"]=="WEAK_LONG" else " "
+            mark = "L" if sig["signal"]=="LONG" else "W" if sig["signal"]=="WEAK_LONG" else "S" if sig["signal"]=="SHORT" else "s" if sig["signal"]=="WEAK_SHORT" else " "
             log(f"  {mark} {sym}: {sig['signal']:<12} conf={sig['confidence']}% RSI={rsi_short}")
-            if sig["signal"] == "LONG":
+            if sig["signal"] in ("LONG", "SHORT"):
                 with SIGNALS_LOG.open("a") as f:
                     f.write(json.dumps({k:v for k,v in sig.items() if k!="charts"}) + "\n")
                 # Открываем если позиции по этому символу НЕТ прямо сейчас

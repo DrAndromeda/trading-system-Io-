@@ -11,16 +11,29 @@ ROOT = Path("/Users/andromeda/crypto-carry")
 ENV_FILE = ROOT / ".env.real"
 STATE_FILE = ROOT / "live_state.json"
 ORDERS_LOG = ROOT / "logs" / "real_orders.jsonl"
+HISTORY_LOG = ROOT / "logs" / "history.jsonl"
 PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["XRPUSDT", "LINKUSDT", "DOGEUSDT", "ETHUSDT", "SOLUSDT"]
+ALLOWED_SYMBOLS = ["XRPUSDT", "LINKUSDT", "DOGEUSDT", "ETHUSDT", "SOLUSDT", "BTCUSDT", "BNBUSDT", "PAXGUSDT"]
 LEVERAGE = 5
-NOTIONAL_PER_TRADE = 25
+NOTIONAL_PER_TRADE_BASE = 25   # при балансе < $50
+NOTIONAL_PER_TRADE_BIG = 50    # при балансе >= $50
+# NOTIONAL_PER_TRADE выбирается в рантайме
 POLL_SEC = 60
 STOP_LOSS_PCT = 0.10
 DAILY_STOP_PCT = 0.05
+# === Smart Entry ===
+PENDING_FILE = ROOT / "logs" / "pending_signals.json"
+SMART_ENTRY_ON = True
+SMART_ENTRY_TOLERANCE = 0.003   # 0.3% — цена не должна убежать больше
+SMART_ENTRY_TIMEOUT_H = 4       # через 4 часа выбросить из очереди
+SMART_ENTRY_MIN_CONF = 78
+# === Re-entry Guard ===
+COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
+REENTRY_COOLDOWN_H = 1     # не переоткрывать символ 1 час после стопа
+REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
 MAX_POSITIONS = 5
 
@@ -112,7 +125,22 @@ def market_order(sym, side, qty, ak, sk):
     return r.json()
 
 def stop_market(sym, side, stop, qty, ak, sk):
-    """STOP_MARKET через новый Algo endpoint Binance."""
+    """TRAILING_STOP_MARKET (callback 1.5%) с fallback на STOP_MARKET."""
+    # 1. TRAILING
+    r = signed("POST", "/fapi/v1/algoOrder", ak, sk, {
+        "algoType": "CONDITIONAL",
+        "symbol": sym,
+        "side": side,
+        "type": "TRAILING_STOP_MARKET",
+        "callbackRate": "3.0",
+        "quantity": qty,
+        "reduceOnly": "true",
+        "workingType": "CONTRACT_PRICE",
+    })
+    if r.status_code == 200:
+        return r.json()
+    log(f"   trailing err: {r.text[:150]} — fallback STOP_MARKET")
+    # 2. Fallback — обычный STOP_MARKET
     stop_price = float(f"{stop:.8f}".rstrip('0').rstrip('.'))
     r = signed("POST", "/fapi/v1/algoOrder", ak, sk, {
         "algoType": "CONDITIONAL",
@@ -128,6 +156,11 @@ def stop_market(sym, side, stop, qty, ak, sk):
     if r.status_code != 200:
         log(f"   stop err: {r.text[:200]}"); return None
     return r.json()
+
+def get_open_algo_orders(sym, ak, sk):
+    """Возвращает список algo (условных) ордеров по символу."""
+    r = signed("GET", "/fapi/v1/openAlgoOrders", ak, sk, {"symbol": sym})
+    return r.json() if r.status_code == 200 else []
 
 def take_profit(sym, side, stop, qty, ak, sk):
     """TAKE_PROFIT_MARKET через Algo endpoint."""
@@ -194,6 +227,73 @@ def check_daily_stop(balance_now):
 
     return False, 0
 
+
+
+def load_pending():
+    if PENDING_FILE.exists():
+        try: return json.loads(PENDING_FILE.read_text())
+        except: return {}
+    return {}
+
+def save_pending(data):
+    PENDING_FILE.write_text(json.dumps(data, indent=2, default=str))
+
+def is_ideal_entry(sig, cur_price):
+    """Проверка условий идеального входа."""
+    sig_price = sig.get("entry") or sig.get("price")
+    if not sig_price:
+        return False
+    # Для LONG — цена НЕ должна убежать вверх
+    # Для SHORT — цена НЕ должна убежать вниз
+    side = sig.get("signal", "LONG")
+    if side in ("LONG","WEAK_LONG"):
+        if cur_price > sig_price * (1 + SMART_ENTRY_TOLERANCE):
+            return False
+    else:
+        if cur_price < sig_price * (1 - SMART_ENTRY_TOLERANCE):
+            return False
+    return True
+
+
+
+def load_cooldown():
+    if COOLDOWN_FILE.exists():
+        try: return json.loads(COOLDOWN_FILE.read_text())
+        except: return {}
+    return {}
+
+def save_cooldown(data):
+    COOLDOWN_FILE.write_text(json.dumps(data, indent=2, default=str))
+
+def cleanup_pending():
+    """Удаляет pending старше SMART_ENTRY_TIMEOUT_H."""
+    pending = load_pending()
+    now = datetime.now(timezone.utc)
+    removed = 0
+    for key in list(pending.keys()):
+        item = pending[key]
+        try:
+            added = datetime.fromisoformat(item["added_at"])
+            if (now - added).total_seconds() / 3600 > SMART_ENTRY_TIMEOUT_H:
+                del pending[key]
+                removed += 1
+        except:
+            del pending[key]
+            removed += 1
+    if removed:
+        save_pending(pending)
+    return removed
+
+
+
+def pick_notional():
+    """Возвращает $50 если баланс >= $50, иначе $25."""
+    try:
+        bal = get_balance(AK, SK) or 0
+        return NOTIONAL_PER_TRADE_BIG if bal >= 50 else NOTIONAL_PER_TRADE_BASE
+    except Exception:
+        return NOTIONAL_PER_TRADE_BASE
+
 def main():
     log("=" * 60)
     log("  BINANCE REAL PLACER — $15 MODE")
@@ -209,7 +309,7 @@ def main():
         log("Не могу получить баланс"); return
     log(f"Баланс: ${bal:.2f}")
     log(f"Символы: {ALLOWED_SYMBOLS}")
-    log(f"Notional: ${NOTIONAL_PER_TRADE} | Плечо: {LEVERAGE}x | Max: {MAX_POSITIONS}")
+    log(f"Notional: ${pick_notional()} | Плечо: {LEVERAGE}x | Max: {MAX_POSITIONS}")
     log(f"Стоп при -{STOP_LOSS_PCT*100:.0f}% (${bal*(1-STOP_LOSS_PCT):.2f})")
     log("")
 
@@ -250,6 +350,14 @@ def main():
                                     "stop": _rec.get("stop"), "take": _rec.get("take")}
                             _f.write(json.dumps(_hist, default=str) + "\n")
                         tg_send("🎯 <b>POSITION CLOSED</b>\n" + str(_sym) + "\nПроверь P&amp;L на Binance")
+                        # Cooldown при закрытии
+                        try:
+                            cd = load_cooldown()
+                            cd[_sym] = datetime.now(timezone.utc).isoformat()
+                            save_cooldown(cd)
+                            log(f"   [COOLDOWN] {_sym} → час паузы")
+                        except Exception as _ce:
+                            log(f"   cooldown err: {_ce}")
                     except Exception as _e:
                         log(f"   close log err: {_e}")
             if _changed:
@@ -270,7 +378,7 @@ def main():
 
             # Динамический расчёт: сколько позиций можем открыть
             free_bal = get_balance(ak, sk) or 0
-            margin_per_pos = NOTIONAL_PER_TRADE / LEVERAGE
+            margin_per_pos = pick_notional() / LEVERAGE
             max_by_balance = int(free_bal * 0.7 / margin_per_pos) if margin_per_pos > 0 else 0
             max_this_cycle = min(MAX_POSITIONS, max_by_balance)
             log(f"   [Бал: ${free_bal:.2f} | Маржа/поз: ${margin_per_pos:.2f} | Можем открыть: {max_this_cycle}]")
@@ -290,6 +398,36 @@ def main():
                 if len(active) >= max_this_cycle:
                     log(f"{sym}: лимит по балансу"); break
 
+                # === Re-entry Guard ===
+                cooldown = load_cooldown()
+                last_stop_iso = cooldown.get(sym)
+                if last_stop_iso:
+                    try:
+                        last_stop = datetime.fromisoformat(last_stop_iso)
+                        elapsed_h = (datetime.now(timezone.utc) - last_stop).total_seconds() / 3600
+                        if elapsed_h < REENTRY_COOLDOWN_H:
+                            log(f"   [COOLDOWN] {sym} — стоп {elapsed_h:.1f}ч назад")
+                            continue
+                    except: pass
+
+                # === Получаем текущую цену для Smart Entry ===
+                r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
+                if r_price.status_code != 200:
+                    log(f"   {sym}: no price"); continue
+                current_price = float(r_price.json()["price"])
+
+                # === Smart Entry ===
+                if SMART_ENTRY_ON and not is_ideal_entry(pos, current_price):
+                    pending = load_pending()
+                    if key not in pending:
+                        pending[key] = {"symbol": sym, "signal": pos,
+                                        "added_at": datetime.now(timezone.utc).isoformat()}
+                        save_pending(pending)
+                        log(f"   [PENDING] {sym} сигнал ${pos.get('entry')} → тек ${current_price}, ждём")
+                    else:
+                        log(f"   [WATCH] {sym} тек ${current_price}")
+                    continue
+
                 info = get_symbol_info(sym)
                 if not info:
                     log(f"{sym}: no symbol info"); continue
@@ -301,27 +439,33 @@ def main():
                 else:
                     current_price = pos["entry"]
                 # qty с запасом +5% и округление ВВЕРХ
-                target_notional = NOTIONAL_PER_TRADE * 1.05
+                target_notional = pick_notional() * 1.05
                 qty = round_step_up(target_notional / current_price, info["step_size"])
                 log(f"   price=${current_price:.4f} qty={qty} notional~${qty * current_price:.2f}")
                 if qty <= 0:
                     log(f"{sym}: qty=0"); continue
 
-                log(f"{sym} LONG @ ${pos['entry']} qty={qty}")
+                _sig = pos.get("signal", pos.get("side", "LONG"))
+                _is_short = _sig in ("SHORT", "WEAK_SHORT")
+                _open_side = "SELL" if _is_short else "BUY"
+                _close_side = "BUY" if _is_short else "SELL"
+                _label = "SHORT" if _is_short else "LONG"
+
+                log(f"{sym} {_label} @ ${pos['entry']} qty={qty}")
                 set_leverage(sym, ak, sk)
                 time.sleep(0.3)
 
-                order = market_order(sym, "BUY", qty, ak, sk)
+                order = market_order(sym, _open_side, qty, ak, sk)
                 if not order: continue
                 log(f"   Market #{order.get('orderId')}")
                 time.sleep(0.5)
 
                 stop_p = round_step(pos["stop"], info["tick_size"])
-                stop_ord = stop_market(sym, "SELL", stop_p, qty, ak, sk)
+                stop_ord = stop_market(sym, _close_side, stop_p, qty, ak, sk)
                 time.sleep(0.5)
 
                 take_p = round_step(pos["take"], info["tick_size"])
-                tp_ord = take_profit(sym, "SELL", take_p, qty, ak, sk)
+                tp_ord = take_profit(sym, _close_side, take_p, qty, ak, sk)
 
                 rec = {
                     "ts": datetime.now(timezone.utc).isoformat(),
