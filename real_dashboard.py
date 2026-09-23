@@ -98,14 +98,17 @@ def get_closed_from_placed():
         if exit_price is None:
             exit_price = entry
         
-        # Причина закрытия
-        reason = "MANUAL"
-        if exit_price and take and abs(exit_price - take) / take < 0.005:
-            reason = "TAKE"
-        elif exit_price and stop and abs(exit_price - stop) / stop < 0.01:
-            reason = "STOP"
-        elif pnl_usd is not None and pnl_usd > 0:
-            reason = "TRAILING"
+        # Причина закрытия — сначала пробуем из JSON
+        reason = rec.get("reason")
+        if not reason:
+            # Fallback: определяем по цене
+            reason = "MANUAL"
+            if exit_price and take and abs(exit_price - take) / take < 0.005:
+                reason = "TAKE"
+            elif exit_price and stop and abs(exit_price - stop) / stop < 0.01:
+                reason = "STOP"
+            elif pnl_usd is not None and pnl_usd > 0:
+                reason = "TRAILING"
         
         # PnL %
         pnl_pct = ((exit_price/entry - 1) * 100) if entry > 0 else 0

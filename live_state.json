@@ -146,9 +146,10 @@
     }
   ],
   "pushes": 0,
-  "cycle": 24,
-  "positions": {
-    "ETHUSDT": {
+  "cycle": 36,
+  "positions": {},
+  "closed": [
+    {
       "symbol": "ETHUSDT",
       "entry": 2750.38,
       "stop": 2733.428571,
@@ -157,9 +158,13 @@
       "size": 5.453792,
       "entry_ts": "2026-09-22T20:54:30.424074+00:00",
       "confidence": 86,
-      "trail_updates": 0
+      "trail_updates": 0,
+      "exit_ts": "2026-09-23T18:01:03.827825+00:00",
+      "exit_price": 2733.428571,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.62
     },
-    "XRPUSDT": {
+    {
       "symbol": "XRPUSDT",
       "entry": 1.5685,
       "stop": 1.542014,
@@ -168,9 +173,13 @@
       "size": 3775.62028,
       "entry_ts": "2026-09-22T20:54:30.424074+00:00",
       "confidence": 82,
-      "trail_updates": 0
+      "trail_updates": 0,
+      "exit_ts": "2026-09-23T18:01:03.827825+00:00",
+      "exit_price": 1.542014,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.69
     },
-    "SOLUSDT": {
+    {
       "symbol": "SOLUSDT",
       "entry": 117.85,
       "stop": 116.937143,
@@ -179,9 +188,13 @@
       "size": 109.546166,
       "entry_ts": "2026-09-22T20:54:30.424074+00:00",
       "confidence": 86,
-      "trail_updates": 0
+      "trail_updates": 0,
+      "exit_ts": "2026-09-23T18:01:03.827825+00:00",
+      "exit_price": 116.937143,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.77
     },
-    "BTCUSDT": {
+    {
       "symbol": "BTCUSDT",
       "entry": 86237.74,
       "signal": "LONG",
@@ -191,9 +204,12 @@
       "size": 0.173938,
       "entry_ts": "2026-09-22T21:54:48.586372+00:00",
       "confidence": 82,
-      "trail_updates": 0
+      "trail_updates": 0,
+      "exit_ts": "2026-09-23T18:01:03.827825+00:00",
+      "exit_price": 85930.832857,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.36
     }
-  },
-  "closed": [],
+  ],
   "started": "2026-09-22T20:53:53.238638+00:00"
 }

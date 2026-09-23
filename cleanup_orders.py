@@ -48,7 +48,7 @@ for o in orders:
     sym = o["symbol"]
     if sym in open_syms and o["orderType"] == "TRAILING_STOP_MARKET":
         cb = o.get("callbackRate", "?")
-        if cb == "0.8":
+        if cb in ("0.8", "1.5"):
             # Отменяем старый
             r2 = signed("DELETE", "/fapi/v1/algoOrder", {"algoId": o["algoId"]})
             print(f"  🔄 {sym} TRAILING отменён (было callback=0.8)")
@@ -59,7 +59,7 @@ for o in orders:
             qty = abs(float(pos["positionAmt"]))
             r4 = signed("POST", "/fapi/v1/algoOrder", {
                 "algoType": "CONDITIONAL", "symbol": sym, "side": "SELL",
-                "type": "TRAILING_STOP_MARKET", "callbackRate": "1.5",
+                "type": "TRAILING_STOP_MARKET", "callbackRate": "3.0",
                 "quantity": qty, "reduceOnly": "true",
                 "workingType": "CONTRACT_PRICE",
             })

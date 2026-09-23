@@ -1,0 +1,1 @@
+./run_all.sh: line 15: 94004 Terminated: 15          nohup python3 real_dashboard.py >> logs/real_dashboard.log 2>&1
