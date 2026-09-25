@@ -359,10 +359,46 @@
       "size": 220.229668,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-25T14:09:27.038845+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 88,
+      "price": 13.87,
+      "rsi": {
+        "15m": 48.3,
+        "1h": 65.4,
+        "4h": 63.0,
+        "6h": 64.7,
+        "12h": 66.1,
+        "1d": 69.6,
+        "3d": 73.6,
+        "1w": 72.8,
+        "1M": 44.9
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 1.23,
+      "entry": 13.87,
+      "stop": 13.359143,
+      "take": 15.147143,
+      "size": 195.749441,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 336,
+  "cycle": 348,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -378,15 +414,15 @@
     },
     "LINKUSDT": {
       "symbol": "LINKUSDT",
-      "entry": 13.897,
+      "entry": 13.87,
       "signal": "LONG",
-      "stop": 13.973567,
-      "initial_stop": 13.442929,
-      "take": 15.032179,
-      "size": 220.229668,
-      "entry_ts": "2026-09-25T13:47:54.419727+00:00",
-      "confidence": 87,
-      "trail_updates": 1
+      "stop": 13.359143,
+      "initial_stop": 13.359143,
+      "take": 15.147143,
+      "size": 195.749441,
+      "entry_ts": "2026-09-25T14:09:37.956849+00:00",
+      "confidence": 88,
+      "trail_updates": 0
     }
   },
   "closed": [
@@ -514,6 +550,22 @@
       "exit_price": 120.245608,
       "exit_reason": "STOP",
       "pnl_pct": 0.89
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 13.897,
+      "signal": "LONG",
+      "stop": 13.973567,
+      "initial_stop": 13.442929,
+      "take": 15.032179,
+      "size": 220.229668,
+      "entry_ts": "2026-09-25T13:47:54.419727+00:00",
+      "confidence": 87,
+      "trail_updates": 1,
+      "exit_ts": "2026-09-25T14:02:23.227097+00:00",
+      "exit_price": 13.973567,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.55
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
