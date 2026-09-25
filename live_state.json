@@ -215,21 +215,57 @@
       "size": 335.973122,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-25T08:37:43.170434+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 92,
+      "price": 13.701,
+      "rsi": {
+        "15m": 69.0,
+        "1h": 59.7,
+        "4h": 58.4,
+        "6h": 59.2,
+        "12h": 69.0,
+        "1d": 68.7,
+        "3d": 73.1,
+        "1w": 72.4,
+        "1M": 44.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.87,
+      "entry": 13.701,
+      "stop": 13.343357,
+      "take": 14.595107,
+      "size": 279.608548,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 240,
+  "cycle": 252,
   "positions": {
     "LINKUSDT": {
       "symbol": "LINKUSDT",
-      "entry": 13.467,
+      "entry": 13.701,
       "signal": "LONG",
-      "stop": 13.169357,
-      "initial_stop": 13.169357,
-      "take": 14.211107,
-      "size": 335.973122,
-      "entry_ts": "2026-09-25T07:29:33.617365+00:00",
-      "confidence": 88,
+      "stop": 13.343357,
+      "initial_stop": 13.343357,
+      "take": 14.595107,
+      "size": 279.608548,
+      "entry_ts": "2026-09-25T08:37:53.276482+00:00",
+      "confidence": 92,
       "trail_updates": 0
     }
   },
@@ -310,6 +346,22 @@
       "exit_price": 13.497064,
       "exit_reason": "STOP",
       "pnl_pct": 0.67
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 13.467,
+      "signal": "LONG",
+      "stop": 13.741805,
+      "initial_stop": 13.169357,
+      "take": 14.211107,
+      "size": 335.973122,
+      "entry_ts": "2026-09-25T07:29:33.617365+00:00",
+      "confidence": 88,
+      "trail_updates": 4,
+      "exit_ts": "2026-09-25T08:34:17.465734+00:00",
+      "exit_price": 13.741805,
+      "exit_reason": "STOP",
+      "pnl_pct": 2.04
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
