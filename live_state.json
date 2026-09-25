@@ -179,11 +179,60 @@
       "size": 303.424361,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-25T07:29:23.407598+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 88,
+      "price": 13.467,
+      "rsi": {
+        "15m": 53.9,
+        "1h": 66.8,
+        "4h": 56.8,
+        "6h": 55.4,
+        "12h": 67.4,
+        "1d": 67.3,
+        "3d": 72.4,
+        "1w": 71.9,
+        "1M": 44.1
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.74,
+      "entry": 13.467,
+      "stop": 13.169357,
+      "take": 14.211107,
+      "size": 335.973122,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 228,
-  "positions": {},
+  "cycle": 240,
+  "positions": {
+    "LINKUSDT": {
+      "symbol": "LINKUSDT",
+      "entry": 13.467,
+      "signal": "LONG",
+      "stop": 13.169357,
+      "initial_stop": 13.169357,
+      "take": 14.211107,
+      "size": 335.973122,
+      "entry_ts": "2026-09-25T07:29:33.617365+00:00",
+      "confidence": 88,
+      "trail_updates": 0
+    }
+  },
   "closed": [
     {
       "symbol": "ETHUSDT",
