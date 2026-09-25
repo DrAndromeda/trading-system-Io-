@@ -290,19 +290,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 312,
+  "cycle": 324,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
       "entry": 119.18,
       "signal": "LONG",
-      "stop": 116.192857,
+      "stop": 120.245608,
       "initial_stop": 116.192857,
       "take": 126.647857,
       "size": 33.476805,
       "entry_ts": "2026-09-25T12:17:43.827982+00:00",
       "confidence": 90,
-      "trail_updates": 0
+      "trail_updates": 2
     }
   },
   "closed": [
