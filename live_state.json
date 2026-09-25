@@ -398,31 +398,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 348,
+  "cycle": 360,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
       "entry": 119.29,
       "signal": "LONG",
-      "stop": 115.848571,
+      "stop": 120.665301,
       "initial_stop": 115.848571,
       "take": 127.893571,
       "size": 29.0577,
       "entry_ts": "2026-09-25T13:33:26.274267+00:00",
       "confidence": 86,
-      "trail_updates": 0
-    },
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 13.87,
-      "signal": "LONG",
-      "stop": 13.359143,
-      "initial_stop": 13.359143,
-      "take": 15.147143,
-      "size": 195.749441,
-      "entry_ts": "2026-09-25T14:09:37.956849+00:00",
-      "confidence": 88,
-      "trail_updates": 0
+      "trail_updates": 3
     }
   },
   "closed": [
@@ -566,6 +554,22 @@
       "exit_price": 13.973567,
       "exit_reason": "STOP",
       "pnl_pct": 0.55
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 13.87,
+      "signal": "LONG",
+      "stop": 13.925699,
+      "initial_stop": 13.359143,
+      "take": 15.147143,
+      "size": 195.749441,
+      "entry_ts": "2026-09-25T14:09:37.956849+00:00",
+      "confidence": 88,
+      "trail_updates": 2,
+      "exit_ts": "2026-09-25T15:19:05.551035+00:00",
+      "exit_price": 13.925699,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.4
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
