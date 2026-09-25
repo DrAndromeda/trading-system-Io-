@@ -26,7 +26,7 @@ TRAIL_DISTANCE_ATR = 0.7    # стоп = 0.7 * ATR от текущей цены
 def log(msg):
     ts = datetime.now().strftime("%H:%M:%S")
     line = f"[{ts}] {msg}"
-    print(line, flush=True)
+    # print(line, flush=True)
     with TRAILING_LOG.open("a") as f:
         f.write(line + "\n")
 
