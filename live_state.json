@@ -395,22 +395,58 @@
       "size": 195.749441,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-25T15:33:39.514464+00:00",
+      "symbol": "SOLUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 120.36,
+      "rsi": {
+        "15m": 54.5,
+        "1h": 67.7,
+        "4h": 56.8,
+        "6h": 60.3,
+        "12h": 62.5,
+        "1d": 69.2,
+        "3d": 84.1,
+        "1w": 78.3,
+        "1M": 38.2
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.94,
+      "entry": 120.36,
+      "stop": 116.952857,
+      "take": 128.877857,
+      "size": 29.350105,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 360,
+  "cycle": 372,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
-      "entry": 119.29,
+      "entry": 120.36,
       "signal": "LONG",
-      "stop": 120.665301,
-      "initial_stop": 115.848571,
-      "take": 127.893571,
-      "size": 29.0577,
-      "entry_ts": "2026-09-25T13:33:26.274267+00:00",
+      "stop": 116.952857,
+      "initial_stop": 116.952857,
+      "take": 128.877857,
+      "size": 29.350105,
+      "entry_ts": "2026-09-25T15:33:44.832568+00:00",
       "confidence": 86,
-      "trail_updates": 3
+      "trail_updates": 0
     }
   },
   "closed": [
@@ -570,6 +606,22 @@
       "exit_price": 13.925699,
       "exit_reason": "STOP",
       "pnl_pct": 0.4
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 119.29,
+      "signal": "LONG",
+      "stop": 120.665301,
+      "initial_stop": 115.848571,
+      "take": 127.893571,
+      "size": 29.0577,
+      "entry_ts": "2026-09-25T13:33:26.274267+00:00",
+      "confidence": 86,
+      "trail_updates": 3,
+      "exit_ts": "2026-09-25T15:26:26.959310+00:00",
+      "exit_price": 120.665301,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.15
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
