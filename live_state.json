@@ -575,10 +575,46 @@
       "size": 383.456587,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-26T11:07:10.244293+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 88,
+      "price": 14.151,
+      "rsi": {
+        "15m": 55.3,
+        "1h": 66.2,
+        "4h": 80.9,
+        "6h": 65.6,
+        "12h": 66.3,
+        "1d": 71.4,
+        "3d": 74.4,
+        "1w": 73.3,
+        "1M": 45.4
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.65,
+      "entry": 14.151,
+      "stop": 13.876071,
+      "take": 14.838321,
+      "size": 363.730839,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 684,
+  "cycle": 696,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -590,18 +626,6 @@
       "size": 2223.280927,
       "entry_ts": "2026-09-25T18:13:32.732406+00:00",
       "confidence": 86,
-      "trail_updates": 0
-    },
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 14.045,
-      "signal": "LONG",
-      "stop": 13.784214,
-      "initial_stop": 13.784214,
-      "take": 14.696964,
-      "size": 383.456587,
-      "entry_ts": "2026-09-26T02:45:45.639404+00:00",
-      "confidence": 83,
       "trail_updates": 0
     }
   },
@@ -826,6 +850,38 @@
       "exit_price": 120.843571,
       "exit_reason": "STOP",
       "pnl_pct": -0.94
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 14.045,
+      "signal": "LONG",
+      "stop": 14.212461,
+      "initial_stop": 13.784214,
+      "take": 14.696964,
+      "size": 383.456587,
+      "entry_ts": "2026-09-26T02:45:45.639404+00:00",
+      "confidence": 83,
+      "trail_updates": 2,
+      "exit_ts": "2026-09-26T11:03:44.367792+00:00",
+      "exit_price": 14.212461,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.19
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 14.151,
+      "signal": "LONG",
+      "stop": 14.255887,
+      "initial_stop": 13.876071,
+      "take": 14.838321,
+      "size": 363.730839,
+      "entry_ts": "2026-09-26T11:07:20.531751+00:00",
+      "confidence": 88,
+      "trail_updates": 1,
+      "exit_ts": "2026-09-26T11:32:34.483833+00:00",
+      "exit_price": 14.255887,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.74
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
