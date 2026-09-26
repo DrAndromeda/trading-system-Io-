@@ -578,7 +578,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 552,
+  "cycle": 564,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -589,18 +589,6 @@
       "take": 1.685846,
       "size": 2223.280927,
       "entry_ts": "2026-09-25T18:13:32.732406+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 121.99,
-      "signal": "LONG",
-      "stop": 120.843571,
-      "initial_stop": 120.843571,
-      "take": 124.856071,
-      "size": 87.227414,
-      "entry_ts": "2026-09-26T00:17:51.512691+00:00",
       "confidence": 86,
       "trail_updates": 0
     },
@@ -822,6 +810,22 @@
       "exit_price": 14.031253,
       "exit_reason": "STOP",
       "pnl_pct": 0.95
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 121.99,
+      "signal": "LONG",
+      "stop": 120.843571,
+      "initial_stop": 120.843571,
+      "take": 124.856071,
+      "size": 87.227414,
+      "entry_ts": "2026-09-26T00:17:51.512691+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-26T03:14:39.491256+00:00",
+      "exit_price": 120.843571,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.94
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
