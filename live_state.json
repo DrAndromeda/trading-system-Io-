@@ -611,10 +611,46 @@
       "size": 363.730839,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-26T12:04:52.957823+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 83,
+      "price": 14.216,
+      "rsi": {
+        "15m": 56.7,
+        "1h": 65.4,
+        "4h": 78.9,
+        "6h": 66.9,
+        "12h": 67.7,
+        "1d": 71.7,
+        "3d": 74.6,
+        "1w": 73.4,
+        "1M": 45.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.73,
+      "entry": 14.216,
+      "stop": 13.905714,
+      "take": 14.991714,
+      "size": 322.28361,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 696,
+  "cycle": 708,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -626,6 +662,18 @@
       "size": 2223.280927,
       "entry_ts": "2026-09-25T18:13:32.732406+00:00",
       "confidence": 86,
+      "trail_updates": 0
+    },
+    "LINKUSDT": {
+      "symbol": "LINKUSDT",
+      "entry": 14.216,
+      "signal": "LONG",
+      "stop": 13.905714,
+      "initial_stop": 13.905714,
+      "take": 14.991714,
+      "size": 322.28361,
+      "entry_ts": "2026-09-26T12:05:04.568117+00:00",
+      "confidence": 83,
       "trail_updates": 0
     }
   },
