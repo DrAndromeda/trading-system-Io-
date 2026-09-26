@@ -650,7 +650,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 732,
+  "cycle": 744,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -668,13 +668,13 @@
       "symbol": "LINKUSDT",
       "entry": 14.216,
       "signal": "LONG",
-      "stop": 13.905714,
+      "stop": 14.390425,
       "initial_stop": 13.905714,
       "take": 14.991714,
       "size": 322.28361,
       "entry_ts": "2026-09-26T12:05:04.568117+00:00",
       "confidence": 83,
-      "trail_updates": 0
+      "trail_updates": 3
     }
   },
   "closed": [
