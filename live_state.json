@@ -935,10 +935,46 @@
       "size": 449.149824,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-27T11:03:43.706881+00:00",
+      "symbol": "SOLUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 123.9,
+      "rsi": {
+        "15m": 69.0,
+        "1h": 66.5,
+        "4h": 72.0,
+        "6h": 75.5,
+        "12h": 75.1,
+        "1d": 75.4,
+        "3d": 84.5,
+        "1w": 79.2,
+        "1M": 39.2
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.5,
+      "entry": 123.9,
+      "stop": 122.035714,
+      "take": 128.560714,
+      "size": 53.639847,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 1080,
+  "cycle": 1092,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -974,6 +1010,18 @@
       "size": 449.149824,
       "entry_ts": "2026-09-27T08:46:48.579223+00:00",
       "confidence": 87,
+      "trail_updates": 0
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "entry": 123.9,
+      "signal": "LONG",
+      "stop": 122.035714,
+      "initial_stop": 122.035714,
+      "take": 128.560714,
+      "size": 53.639847,
+      "entry_ts": "2026-09-27T11:03:48.805002+00:00",
+      "confidence": 86,
       "trail_updates": 0
     }
   },
