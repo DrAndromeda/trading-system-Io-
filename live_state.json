@@ -971,10 +971,46 @@
       "size": 53.639847,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-27T13:02:25.221597+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 779.08,
+      "rsi": {
+        "15m": 48.2,
+        "1h": 65.0,
+        "4h": 57.8,
+        "6h": 56.4,
+        "12h": 53.8,
+        "1d": 70.8,
+        "3d": 78.2,
+        "1w": 73.9,
+        "1M": 49.8
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.19,
+      "entry": 779.08,
+      "stop": 774.727857,
+      "take": 789.960357,
+      "size": 19.253478,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 1116,
+  "cycle": 1128,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -1021,6 +1057,18 @@
       "take": 128.560714,
       "size": 53.639847,
       "entry_ts": "2026-09-27T11:03:48.805002+00:00",
+      "confidence": 86,
+      "trail_updates": 0
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "entry": 779.08,
+      "signal": "LONG",
+      "stop": 774.727857,
+      "initial_stop": 774.727857,
+      "take": 789.960357,
+      "size": 19.253478,
+      "entry_ts": "2026-09-27T13:02:40.466715+00:00",
       "confidence": 86,
       "trail_updates": 0
     }
