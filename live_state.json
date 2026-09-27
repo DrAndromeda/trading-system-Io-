@@ -1010,7 +1010,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 1140,
+  "cycle": 1152,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -1033,30 +1033,6 @@
       "take": 2725.300714,
       "size": 5.568983,
       "entry_ts": "2026-09-27T04:48:41.235947+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 14.328,
-      "signal": "LONG",
-      "stop": 14.105357,
-      "initial_stop": 14.105357,
-      "take": 14.884607,
-      "size": 449.149824,
-      "entry_ts": "2026-09-27T08:46:48.579223+00:00",
-      "confidence": 87,
-      "trail_updates": 0
-    },
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 123.9,
-      "signal": "LONG",
-      "stop": 122.035714,
-      "initial_stop": 122.035714,
-      "take": 128.560714,
-      "size": 53.639847,
-      "entry_ts": "2026-09-27T11:03:48.805002+00:00",
       "confidence": 86,
       "trail_updates": 0
     },
@@ -1438,6 +1414,38 @@
       "exit_price": 124.741071,
       "exit_reason": "TAKE",
       "pnl_pct": 2.79
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 14.328,
+      "signal": "LONG",
+      "stop": 14.105357,
+      "initial_stop": 14.105357,
+      "take": 14.884607,
+      "size": 449.149824,
+      "entry_ts": "2026-09-27T08:46:48.579223+00:00",
+      "confidence": 87,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-27T14:22:00.027608+00:00",
+      "exit_price": 14.105357,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.55
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 123.9,
+      "signal": "LONG",
+      "stop": 122.035714,
+      "initial_stop": 122.035714,
+      "take": 128.560714,
+      "size": 53.639847,
+      "entry_ts": "2026-09-27T11:03:48.805002+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-27T14:29:12.441705+00:00",
+      "exit_price": 122.035714,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.5
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
