@@ -11448,3 +11448,197 @@ nohup python3 update_trailing_stops.py </dev/null >> logs/trailing.log 2>&1 &
 [14:48:12]   LINKUSDT: +0.93% (нужно +1.0%) — ждём
 [14:48:12] Sleep 60s...
 
+[14:49:12] Открытых позиций: 4
+[14:49:12]   SOLUSDT: +0.23% (нужно +1.0%) — ждём
+[14:49:12]   ETHUSDT: +0.32% (нужно +1.0%) — ждём
+[14:49:13]   BTCUSDT: +0.13% (нужно +1.0%) — ждём
+[14:49:13]   LINKUSDT: +1.06% → двигаем стоп $14.050143 → $14.362000
+[14:49:14]     отменено старых: 0
+[14:49:14]     ✅ новый STOP @ $14.362000 (#None)
+[14:49:14] Sleep 60s...
+
+[14:50:14] Открытых позиций: 4
+[14:50:15]   SOLUSDT: +0.41% (нужно +1.0%) — ждём
+[14:50:15]   ETHUSDT: +0.39% (нужно +1.0%) — ждём
+[14:50:15]   BTCUSDT: +0.21% (нужно +1.0%) — ждём
+[14:50:15]   LINKUSDT: +1.21% → двигаем стоп $14.362000 → $14.383000
+[14:50:16]     отменено старых: 1
+[14:50:16]     ✅ новый STOP @ $14.383000 (#None)
+[14:50:16] Sleep 60s...
+
+[14:51:17] Открытых позиций: 4
+[14:51:17]   SOLUSDT: +0.53% (нужно +1.0%) — ждём
+[14:51:17]   ETHUSDT: +0.38% (нужно +1.0%) — ждём
+[14:51:17]   BTCUSDT: +0.22% (нужно +1.0%) — ждём
+[14:51:18]   LINKUSDT: +1.33% → двигаем стоп $14.383000 → $14.401000
+[14:51:18]     отменено старых: 1
+[14:51:19]     ✅ новый STOP @ $14.401000 (#None)
+[14:51:19] Sleep 60s...
+
+[14:52:19] Открытых позиций: 4
+[14:52:19]   SOLUSDT: +0.54% (нужно +1.0%) — ждём
+[14:52:20]   ETHUSDT: +0.38% (нужно +1.0%) — ждём
+[14:52:20]   BTCUSDT: +0.25% (нужно +1.0%) — ждём
+[14:52:20]   LINKUSDT: стоп не двигается ($14.401000 → $14.399440)
+[14:52:20] Sleep 60s...
+
+[14:53:20] Открытых позиций: 4
+[14:53:20]   SOLUSDT: +0.48% (нужно +1.0%) — ждём
+[14:53:21]   ETHUSDT: +0.32% (нужно +1.0%) — ждём
+[14:53:21]   BTCUSDT: +0.20% (нужно +1.0%) — ждём
+[14:53:21] Sleep 60s...
+
+[14:54:22] Открытых позиций: 4
+[14:54:22]   SOLUSDT: +0.38% (нужно +1.0%) — ждём
+[14:54:22]   ETHUSDT: +0.29% (нужно +1.0%) — ждём
+[14:54:22]   BTCUSDT: +0.18% (нужно +1.0%) — ждём
+[14:54:22]   LINKUSDT: стоп не двигается ($14.401000 → $14.382498)
+[14:54:22] Sleep 60s...
+
+[14:55:23] Открытых позиций: 4
+[14:55:23]   SOLUSDT: +0.52% (нужно +1.0%) — ждём
+[14:55:23]   ETHUSDT: +0.28% (нужно +1.0%) — ждём
+[14:55:23]   BTCUSDT: +0.17% (нужно +1.0%) — ждём
+[14:55:24] Sleep 60s...
+
+[14:56:24] Открытых позиций: 4
+[14:56:24]   SOLUSDT: +0.57% (нужно +1.0%) — ждём
+[14:56:25]   ETHUSDT: +0.31% (нужно +1.0%) — ждём
+[14:56:25]   BTCUSDT: +0.21% (нужно +1.0%) — ждём
+[14:56:25] Sleep 60s...
+
+[14:57:26] Открытых позиций: 4
+[14:57:26]   SOLUSDT: +1.25% → двигаем стоп $120.843571 → $123.200000
+[14:57:26]     отменено старых: 0
+[14:57:27]     ✅ новый STOP @ $123.200000 (#None)
+[14:57:27]   ETHUSDT: +0.35% (нужно +1.0%) — ждём
+[14:57:27]   BTCUSDT: +0.21% (нужно +1.0%) — ждём
+[14:57:28]   LINKUSDT: стоп не двигается ($14.401000 → $14.392464)
+[14:57:28] Sleep 60s...
+
+[14:58:28] Открытых позиций: 4
+[14:58:28]   SOLUSDT: +1.59% → двигаем стоп $123.200000 → $123.600000
+[14:58:29]     отменено старых: 1
+[14:58:29]     ✅ новый STOP @ $123.600000 (#None)
+[14:58:30]   ETHUSDT: +0.42% (нужно +1.0%) — ждём
+[14:58:30]   BTCUSDT: +0.28% (нужно +1.0%) — ждём
+[14:58:30]   LINKUSDT: стоп не двигается ($14.401000 → $14.380505)
+[14:58:30] Sleep 60s...
+
+[14:59:30] Открытых позиций: 4
+[14:59:31]   SOLUSDT: +1.66% → двигаем стоп $123.600000 → $123.680000
+[14:59:31]     отменено старых: 1
+[14:59:32]     ✅ новый STOP @ $123.680000 (#None)
+[14:59:32]   ETHUSDT: +0.47% (нужно +1.0%) — ждём
+[14:59:32]   BTCUSDT: +0.32% (нужно +1.0%) — ждём
+[14:59:32]   LINKUSDT: стоп не двигается ($14.401000 → $14.385488)
+[14:59:32] Sleep 60s...
+
+[15:00:33] Открытых позиций: 4
+[15:00:33]   SOLUSDT: +1.92% → двигаем стоп $123.680000 → $124.000000
+[15:00:34]     отменено старых: 1
+[15:00:34]     ✅ новый STOP @ $124.000000 (#None)
+[15:00:35]   ETHUSDT: +0.41% (нужно +1.0%) — ждём
+[15:00:35]   BTCUSDT: +0.27% (нужно +1.0%) — ждём
+[15:00:35]   LINKUSDT: стоп не двигается ($14.401000 → $14.380505)
+[15:00:35] Sleep 60s...
+
+[15:01:35] Открытых позиций: 3
+[15:01:36]   ETHUSDT: +0.38% (нужно +1.0%) — ждём
+[15:01:36]   BTCUSDT: +0.24% (нужно +1.0%) — ждём
+[15:01:36]   LINKUSDT: +1.07% → двигаем стоп $14.050143 → $14.364000
+[15:01:37]     отменено старых: 1
+[15:01:37]     ✅ новый STOP @ $14.364000 (#None)
+[15:01:37] Sleep 60s...
+
+[15:02:37] Открытых позиций: 3
+[15:02:38]   ETHUSDT: +0.37% (нужно +1.0%) — ждём
+[15:02:38]   BTCUSDT: +0.28% (нужно +1.0%) — ждём
+[15:02:38] Sleep 60s...
+
+[15:03:39] Открытых позиций: 3
+[15:03:39]   ETHUSDT: +0.37% (нужно +1.0%) — ждём
+[15:03:39]   BTCUSDT: +0.30% (нужно +1.0%) — ждём
+[15:03:39]   LINKUSDT: +0.97% (нужно +1.0%) — ждём
+[15:03:39] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1790496279675&recvWindow=5000&signature=2baa5a65cdfa16a2d83b379a753d4987bcd9ab7ff1bb66a555e51e416edf2f37 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/update_trailing_stops.py", line 206, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/update_trailing_stops.py", line 130, in main
+    r_pos = signed("GET", "/fapi/v2/positionRisk", ak, sk)
+  File "/Users/andromeda/crypto-carry/update_trailing_stops.py", line 49, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1790496279675&recvWindow=5000&signature=2baa5a65cdfa16a2d83b379a753d4987bcd9ab7ff1bb66a555e51e416edf2f37 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))

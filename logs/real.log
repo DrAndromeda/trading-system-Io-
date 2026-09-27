@@ -28192,3 +28192,383 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 [14:48:03] ETHUSDT: уже открыта на Binance — пропуск
 [14:48:03] Sleep 60s...
 
+[14:49:03] Сигналов: 3 | Открыто: 4/5
+[14:49:04]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:49:04]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:49:04] SOLUSDT: уже открыта на Binance — пропуск
+[14:49:04] ETHUSDT: уже открыта на Binance — пропуск
+[14:49:04] Sleep 60s...
+
+[14:50:04] Сигналов: 3 | Открыто: 4/5
+[14:50:04]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:50:05]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:50:05] SOLUSDT: уже открыта на Binance — пропуск
+[14:50:05] ETHUSDT: уже открыта на Binance — пропуск
+[14:50:05] Sleep 60s...
+
+[14:51:05] Сигналов: 3 | Открыто: 4/5
+[14:51:05]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:51:06]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:51:06] SOLUSDT: уже открыта на Binance — пропуск
+[14:51:06] ETHUSDT: уже открыта на Binance — пропуск
+[14:51:06] Sleep 60s...
+
+[14:52:06] Сигналов: 3 | Открыто: 4/5
+[14:52:06]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:52:07]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:52:07] SOLUSDT: уже открыта на Binance — пропуск
+[14:52:07] ETHUSDT: уже открыта на Binance — пропуск
+[14:52:07] Sleep 60s...
+
+[14:53:07] Сигналов: 3 | Открыто: 4/5
+[14:53:07]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:53:08]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:53:08] SOLUSDT: уже открыта на Binance — пропуск
+[14:53:08] ETHUSDT: уже открыта на Binance — пропуск
+[14:53:08] Sleep 60s...
+
+[14:54:08] Сигналов: 3 | Открыто: 4/5
+[14:54:08]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:54:08]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:54:08] SOLUSDT: уже открыта на Binance — пропуск
+[14:54:08] ETHUSDT: уже открыта на Binance — пропуск
+[14:54:08] Sleep 60s...
+
+[14:55:09] Сигналов: 3 | Открыто: 4/5
+[14:55:09]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:55:09]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:55:09] SOLUSDT: уже открыта на Binance — пропуск
+[14:55:09] ETHUSDT: уже открыта на Binance — пропуск
+[14:55:09] Sleep 60s...
+
+[14:56:10] Сигналов: 3 | Открыто: 4/5
+[14:56:10]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:56:10]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:56:10] SOLUSDT: уже открыта на Binance — пропуск
+[14:56:10] ETHUSDT: уже открыта на Binance — пропуск
+[14:56:10] Sleep 60s...
+
+[14:57:11] Сигналов: 3 | Открыто: 4/5
+[14:57:11]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:57:11]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:57:11] SOLUSDT: уже открыта на Binance — пропуск
+[14:57:11] ETHUSDT: уже открыта на Binance — пропуск
+[14:57:11] Sleep 60s...
+
+[14:58:12] Сигналов: 3 | Открыто: 4/5
+[14:58:12]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:58:13]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:58:13] SOLUSDT: уже открыта на Binance — пропуск
+[14:58:13] ETHUSDT: уже открыта на Binance — пропуск
+[14:58:13] Sleep 60s...
+
+[14:59:13] Сигналов: 3 | Открыто: 4/5
+[14:59:13]    [Бал: $36.09 | Маржа/поз: $5.00 | Можем открыть: 5]
+[14:59:13]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[14:59:13] SOLUSDT: уже открыта на Binance — пропуск
+[14:59:13] ETHUSDT: уже открыта на Binance — пропуск
+[14:59:13] Sleep 60s...
+
+[15:00:14] Сигналов: 3 | Открыто: 4/5
+[15:00:14]    [Бал: $36.08 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:00:14]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT', 'SOLUSDT']]
+[15:00:14] SOLUSDT: уже открыта на Binance — пропуск
+[15:00:14] ETHUSDT: уже открыта на Binance — пропуск
+[15:00:14] Sleep 60s...
+
+[15:01:15]    [SYNC] SOLUSDT закрылся на Binance
+[15:01:16]    [COOLDOWN] SOLUSDT → час паузы
+[15:01:16] Сигналов: 3 | Открыто: 3/5
+[15:01:16]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:01:16]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:01:16]    [COOLDOWN] SOLUSDT — стоп 0.0ч назад
+[15:01:16] ETHUSDT: уже открыта на Binance — пропуск
+[15:01:16] Sleep 60s...
+
+[15:02:17] Сигналов: 3 | Открыто: 3/5
+[15:02:17]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:02:17]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:02:17]    [COOLDOWN] SOLUSDT — стоп 0.0ч назад
+[15:02:17] ETHUSDT: уже открыта на Binance — пропуск
+[15:02:17] Sleep 60s...
+
+[15:03:18] Сигналов: 3 | Открыто: 3/5
+[15:03:18]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:03:18]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:03:18]    [COOLDOWN] SOLUSDT — стоп 0.0ч назад
+[15:03:18] ETHUSDT: уже открыта на Binance — пропуск
+[15:03:18] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1790496258511&recvWindow=5000&signature=195999ce7f3382ef60fb9f125336528b989499975a83104b71382d2437ae14e9 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 323, in main
+    cur_bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1790496258511&recvWindow=5000&signature=195999ce7f3382ef60fb9f125336528b989499975a83104b71382d2437ae14e9 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[15:04:48] ============================================================
+[15:04:48]   BINANCE REAL PLACER — $15 MODE
+[15:04:48] ============================================================
+[15:04:48] Баланс: $36.61
+[15:04:48] Символы: ['XRPUSDT', 'LINKUSDT', 'DOGEUSDT', 'ETHUSDT', 'SOLUSDT', 'BTCUSDT', 'BNBUSDT', 'PAXGUSDT']
+[15:04:48] Notional: $25 | Плечо: 5x | Max: 5
+[15:04:48] Стоп при -10% ($32.95)
+[15:04:48] 
+[15:04:48] Сигналов: 3 | Открыто: 3/5
+[15:04:49]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:04:49]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:04:49]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:04:49] ETHUSDT: уже открыта на Binance — пропуск
+[15:04:49] Sleep 60s...
+
+[15:05:49] Сигналов: 3 | Открыто: 3/5
+[15:05:49]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:05:50]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:05:50]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:05:50] ETHUSDT: уже открыта на Binance — пропуск
+[15:05:50] Sleep 60s...
+
+[15:06:50] Сигналов: 3 | Открыто: 3/5
+[15:06:51]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:06:51]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:06:51]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:06:51] ETHUSDT: уже открыта на Binance — пропуск
+[15:06:51] Sleep 60s...
+
+[15:07:51] Сигналов: 3 | Открыто: 3/5
+[15:07:52]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:07:52]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:07:52]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:07:52] ETHUSDT: уже открыта на Binance — пропуск
+[15:07:52] Sleep 60s...
+
+[15:08:52] Сигналов: 3 | Открыто: 3/5
+[15:08:52]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:08:53]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:08:53]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:08:53] ETHUSDT: уже открыта на Binance — пропуск
+[15:08:53] Sleep 60s...
+
+[15:09:53] Сигналов: 3 | Открыто: 3/5
+[15:09:53]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:09:54]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:09:54]    [COOLDOWN] SOLUSDT — стоп 0.1ч назад
+[15:09:54] ETHUSDT: уже открыта на Binance — пропуск
+[15:09:54] Sleep 60s...
+
+[15:10:54] Сигналов: 3 | Открыто: 3/5
+[15:10:54]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:10:55]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:10:55]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:10:55] ETHUSDT: уже открыта на Binance — пропуск
+[15:10:55] Sleep 60s...
+
+[15:11:55] Сигналов: 3 | Открыто: 3/5
+[15:11:55]    [Бал: $36.61 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:11:56]    [Открыто на Binance: ['ETHUSDT', 'LINKUSDT', 'BTCUSDT']]
+[15:11:56]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:11:56] ETHUSDT: уже открыта на Binance — пропуск
+[15:11:56] Sleep 60s...
+
+[15:12:56]    [SYNC] LINKUSDT закрылся на Binance
+[15:12:57]    [COOLDOWN] LINKUSDT → час паузы
+[15:12:57] Сигналов: 3 | Открыто: 2/5
+[15:12:57]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:12:57]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:12:57]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:12:57] ETHUSDT: уже открыта на Binance — пропуск
+[15:12:57] Sleep 60s...
+
+[15:13:58] Сигналов: 3 | Открыто: 2/5
+[15:13:58]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:13:58]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:13:58]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:13:58] ETHUSDT: уже открыта на Binance — пропуск
+[15:13:58] Sleep 60s...
+
+[15:14:59] Сигналов: 3 | Открыто: 2/5
+[15:14:59]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:14:59]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:14:59]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:14:59] ETHUSDT: уже открыта на Binance — пропуск
+[15:14:59] Sleep 60s...
+
+[15:15:59] Сигналов: 3 | Открыто: 2/5
+[15:16:00]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:16:00]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:16:00]    [COOLDOWN] SOLUSDT — стоп 0.2ч назад
+[15:16:00] ETHUSDT: уже открыта на Binance — пропуск
+[15:16:00] Sleep 60s...
+
+[15:17:00] Сигналов: 3 | Открыто: 2/5
+[15:17:01]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:17:01]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:17:01]    [COOLDOWN] SOLUSDT — стоп 0.3ч назад
+[15:17:01] ETHUSDT: уже открыта на Binance — пропуск
+[15:17:01] Sleep 60s...
+
+[15:18:01] Сигналов: 2 | Открыто: 2/5
+[15:18:02]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:18:02]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:18:02] ETHUSDT: уже открыта на Binance — пропуск
+[15:18:02] Sleep 60s...
+
+[15:19:02] Сигналов: 2 | Открыто: 2/5
+[15:19:03]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:19:03]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:19:03] ETHUSDT: уже открыта на Binance — пропуск
+[15:19:03] Sleep 60s...
+
+[15:20:03] Сигналов: 2 | Открыто: 2/5
+[15:20:04]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:20:04]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:20:04] ETHUSDT: уже открыта на Binance — пропуск
+[15:20:04] Sleep 60s...
+
+[15:21:04] Сигналов: 2 | Открыто: 2/5
+[15:21:05]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:21:05]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:21:05] ETHUSDT: уже открыта на Binance — пропуск
+[15:21:05] Sleep 60s...
+
+[15:22:05] Сигналов: 2 | Открыто: 2/5
+[15:22:05]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:22:06]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:22:06] ETHUSDT: уже открыта на Binance — пропуск
+[15:22:06] Sleep 60s...
+
+[15:23:06] Сигналов: 2 | Открыто: 2/5
+[15:23:06]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:23:07]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:23:07] ETHUSDT: уже открыта на Binance — пропуск
+[15:23:07] Sleep 60s...
+
+[15:24:07] Сигналов: 2 | Открыто: 2/5
+[15:24:07]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:24:07]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:24:07] ETHUSDT: уже открыта на Binance — пропуск
+[15:24:07] Sleep 60s...
+
+[15:25:08] Сигналов: 2 | Открыто: 2/5
+[15:25:08]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:25:08]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:25:08] ETHUSDT: уже открыта на Binance — пропуск
+[15:25:08] Sleep 60s...
+
+[15:26:09] Сигналов: 2 | Открыто: 2/5
+[15:26:09]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:26:09]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:26:09] ETHUSDT: уже открыта на Binance — пропуск
+[15:26:09] Sleep 60s...
+
+[15:27:10] Сигналов: 2 | Открыто: 2/5
+[15:27:10]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:27:10]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:27:10] ETHUSDT: уже открыта на Binance — пропуск
+[15:27:10] Sleep 60s...
+
+[15:28:11] Сигналов: 2 | Открыто: 2/5
+[15:28:11]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:28:11]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:28:11] ETHUSDT: уже открыта на Binance — пропуск
+[15:28:11] Sleep 60s...
+
+[15:29:12] Сигналов: 2 | Открыто: 2/5
+[15:29:12]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:29:12]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:29:12] ETHUSDT: уже открыта на Binance — пропуск
+[15:29:12] Sleep 60s...
+
+[15:30:13] Сигналов: 2 | Открыто: 2/5
+[15:30:13]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:30:13]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:30:13] ETHUSDT: уже открыта на Binance — пропуск
+[15:30:13] Sleep 60s...
+
+[15:31:13] Сигналов: 2 | Открыто: 2/5
+[15:31:14]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:31:14]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:31:14] ETHUSDT: уже открыта на Binance — пропуск
+[15:31:14] Sleep 60s...
+
+[15:32:14] Сигналов: 2 | Открыто: 2/5
+[15:32:15]    [Бал: $36.77 | Маржа/поз: $5.00 | Можем открыть: 5]
+[15:32:15]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[15:32:15] ETHUSDT: уже открыта на Binance — пропуск
+[15:32:15] Sleep 60s...
+
