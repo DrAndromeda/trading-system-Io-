@@ -1082,7 +1082,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 1260,
+  "cycle": 1272,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -1093,42 +1093,6 @@
       "take": 85189.200357,
       "size": 0.17754,
       "entry_ts": "2026-09-27T02:02:45.772000+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "entry": 2693.49,
-      "signal": "LONG",
-      "stop": 2680.765714,
-      "initial_stop": 2680.765714,
-      "take": 2725.300714,
-      "size": 5.568983,
-      "entry_ts": "2026-09-27T04:48:41.235947+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "entry": 779.39,
-      "signal": "LONG",
-      "stop": 775.781429,
-      "initial_stop": 775.781429,
-      "take": 788.411429,
-      "size": 19.24582,
-      "entry_ts": "2026-09-27T18:47:03.490191+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 122.91,
-      "signal": "LONG",
-      "stop": 121.879286,
-      "initial_stop": 121.879286,
-      "take": 125.486786,
-      "size": 97.020097,
-      "entry_ts": "2026-09-27T19:33:52.742389+00:00",
       "confidence": 86,
       "trail_updates": 0
     }
@@ -1546,6 +1510,54 @@
       "exit_price": 774.727857,
       "exit_reason": "STOP",
       "pnl_pct": -0.56
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 2693.49,
+      "signal": "LONG",
+      "stop": 2680.765714,
+      "initial_stop": 2680.765714,
+      "take": 2725.300714,
+      "size": 5.568983,
+      "entry_ts": "2026-09-27T04:48:41.235947+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-27T22:05:12.473468+00:00",
+      "exit_price": 2680.765714,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.47
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 122.91,
+      "signal": "LONG",
+      "stop": 121.879286,
+      "initial_stop": 121.879286,
+      "take": 125.486786,
+      "size": 97.020097,
+      "entry_ts": "2026-09-27T19:33:52.742389+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-27T22:08:48.313401+00:00",
+      "exit_price": 121.879286,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.84
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 779.39,
+      "signal": "LONG",
+      "stop": 775.781429,
+      "initial_stop": 775.781429,
+      "take": 788.411429,
+      "size": 19.24582,
+      "entry_ts": "2026-09-27T18:47:03.490191+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-27T22:16:00.285933+00:00",
+      "exit_price": 775.781429,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.46
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
