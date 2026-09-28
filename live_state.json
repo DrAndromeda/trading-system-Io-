@@ -1226,19 +1226,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 1632,
+  "cycle": 1644,
   "positions": {
     "LINKUSDT": {
       "symbol": "LINKUSDT",
       "entry": 15.122,
       "signal": "LONG",
-      "stop": 14.324857,
+      "stop": 15.203975,
       "initial_stop": 14.324857,
       "take": 17.114857,
       "size": 125.448029,
       "entry_ts": "2026-09-28T19:11:16.289529+00:00",
       "confidence": 83,
-      "trail_updates": 0
+      "trail_updates": 2
     }
   },
   "closed": [
