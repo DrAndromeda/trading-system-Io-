@@ -1262,21 +1262,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 1680,
-  "positions": {
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 15.071,
-      "signal": "LONG",
-      "stop": 14.585857,
-      "initial_stop": 14.585857,
-      "take": 16.283857,
-      "size": 206.124853,
-      "entry_ts": "2026-09-28T22:04:08.847571+00:00",
-      "confidence": 83,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 1692,
+  "positions": {},
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -1818,6 +1805,22 @@
       "exit_price": 15.323024,
       "exit_reason": "STOP",
       "pnl_pct": 1.33
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 15.071,
+      "signal": "LONG",
+      "stop": 15.296152,
+      "initial_stop": 14.585857,
+      "take": 16.283857,
+      "size": 206.124853,
+      "entry_ts": "2026-09-28T22:04:08.847571+00:00",
+      "confidence": 83,
+      "trail_updates": 3,
+      "exit_ts": "2026-09-28T23:12:25.556548+00:00",
+      "exit_price": 15.296152,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.49
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
