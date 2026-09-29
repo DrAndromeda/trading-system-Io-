@@ -1295,21 +1295,57 @@
       "size": 178.799489,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-09-29T09:15:49.736357+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 82,
+      "price": 2703.15,
+      "rsi": {
+        "15m": 69.2,
+        "1h": 61.6,
+        "4h": 51.4,
+        "6h": 53.3,
+        "12h": 43.6,
+        "1d": 80.3,
+        "3d": 70.8,
+        "1w": 87.5,
+        "1M": 40.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.34,
+      "entry": 2703.15,
+      "stop": 2675.554286,
+      "take": 2772.139286,
+      "size": 3.623751,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 1848,
+  "cycle": 1860,
   "positions": {
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 15.165,
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2703.15,
       "signal": "LONG",
-      "stop": 14.605714,
-      "initial_stop": 14.605714,
-      "take": 16.563214,
-      "size": 178.799489,
-      "entry_ts": "2026-09-29T02:08:44.649863+00:00",
-      "confidence": 83,
+      "stop": 2675.554286,
+      "initial_stop": 2675.554286,
+      "take": 2772.139286,
+      "size": 3.623751,
+      "entry_ts": "2026-09-29T09:16:15.090660+00:00",
+      "confidence": 82,
       "trail_updates": 0
     }
   },
@@ -1870,6 +1906,22 @@
       "exit_price": 15.296152,
       "exit_reason": "STOP",
       "pnl_pct": 1.49
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 15.165,
+      "signal": "LONG",
+      "stop": 15.282791,
+      "initial_stop": 14.605714,
+      "take": 16.563214,
+      "size": 178.799489,
+      "entry_ts": "2026-09-29T02:08:44.649863+00:00",
+      "confidence": 83,
+      "trail_updates": 1,
+      "exit_ts": "2026-09-29T09:16:15.090624+00:00",
+      "exit_price": 15.282791,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.78
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
