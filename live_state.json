@@ -1334,21 +1334,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 1896,
-  "positions": {
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "entry": 2703.15,
-      "signal": "LONG",
-      "stop": 2675.554286,
-      "initial_stop": 2675.554286,
-      "take": 2772.139286,
-      "size": 3.623751,
-      "entry_ts": "2026-09-29T09:16:15.090660+00:00",
-      "confidence": 82,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 1908,
+  "positions": {},
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -1922,6 +1909,22 @@
       "exit_price": 15.282791,
       "exit_reason": "STOP",
       "pnl_pct": 0.78
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 2703.15,
+      "signal": "LONG",
+      "stop": 2730.65559,
+      "initial_stop": 2675.554286,
+      "take": 2772.139286,
+      "size": 3.623751,
+      "entry_ts": "2026-09-29T09:16:15.090660+00:00",
+      "confidence": 82,
+      "trail_updates": 3,
+      "exit_ts": "2026-09-29T12:12:11.676704+00:00",
+      "exit_price": 2730.65559,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.02
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
