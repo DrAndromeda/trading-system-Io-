@@ -1514,7 +1514,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 2424,
+  "cycle": 2436,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -1548,18 +1548,6 @@
       "initial_stop": 1.488257,
       "take": 1.593407,
       "size": 3328.578222,
-      "entry_ts": "2026-09-30T13:38:40.607103+00:00",
-      "confidence": 91,
-      "trail_updates": 0
-    },
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 120.39,
-      "signal": "LONG",
-      "stop": 117.822857,
-      "initial_stop": 117.822857,
-      "take": 126.807857,
-      "size": 38.953812,
       "entry_ts": "2026-09-30T13:38:40.607103+00:00",
       "confidence": 91,
       "trail_updates": 0
@@ -2170,6 +2158,22 @@
       "exit_price": 2708.711429,
       "exit_reason": "STOP",
       "pnl_pct": -0.85
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 120.39,
+      "signal": "LONG",
+      "stop": 117.822857,
+      "initial_stop": 117.822857,
+      "take": 126.807857,
+      "size": 38.953812,
+      "entry_ts": "2026-09-30T13:38:40.607103+00:00",
+      "confidence": 91,
+      "trail_updates": 0,
+      "exit_ts": "2026-09-30T19:23:44.748990+00:00",
+      "exit_price": 117.822857,
+      "exit_reason": "STOP",
+      "pnl_pct": -2.13
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
