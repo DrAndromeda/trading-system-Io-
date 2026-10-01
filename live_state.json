@@ -1550,7 +1550,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 2784,
+  "cycle": 2796,
   "positions": {
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -1562,18 +1562,6 @@
       "size": 2.549673,
       "entry_ts": "2026-09-30T13:38:40.607103+00:00",
       "confidence": 91,
-      "trail_updates": 0
-    },
-    "BTCUSDT": {
-      "symbol": "BTCUSDT",
-      "entry": 83992.86,
-      "signal": "LONG",
-      "stop": 83464.975714,
-      "initial_stop": 83464.975714,
-      "take": 85312.570714,
-      "size": 0.178587,
-      "entry_ts": "2026-10-01T12:12:19.478018+00:00",
-      "confidence": 86,
       "trail_updates": 0
     }
   },
@@ -2230,6 +2218,22 @@
       "exit_price": 83280.600714,
       "exit_reason": "STOP",
       "pnl_pct": -1.4
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 83992.86,
+      "signal": "LONG",
+      "stop": 84809.354637,
+      "initial_stop": 83464.975714,
+      "take": 85312.570714,
+      "size": 0.178587,
+      "entry_ts": "2026-10-01T12:12:19.478018+00:00",
+      "confidence": 86,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-01T17:35:21.085831+00:00",
+      "exit_price": 84809.354637,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.97
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
