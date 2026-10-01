@@ -1511,10 +1511,46 @@
       "size": 38.953812,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-01T12:11:49.579828+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 83992.86,
+      "rsi": {
+        "15m": 70.9,
+        "1h": 56.0,
+        "4h": 50.1,
+        "6h": 56.1,
+        "12h": 46.6,
+        "1d": 75.6,
+        "3d": 70.3,
+        "1w": 80.4,
+        "1M": 38.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.21,
+      "entry": 83992.86,
+      "stop": 83464.975714,
+      "take": 85312.570714,
+      "size": 0.178587,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 2700,
+  "cycle": 2712,
   "positions": {
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -1526,6 +1562,18 @@
       "size": 2.549673,
       "entry_ts": "2026-09-30T13:38:40.607103+00:00",
       "confidence": 91,
+      "trail_updates": 0
+    },
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "entry": 83992.86,
+      "signal": "LONG",
+      "stop": 83464.975714,
+      "initial_stop": 83464.975714,
+      "take": 85312.570714,
+      "size": 0.178587,
+      "entry_ts": "2026-10-01T12:12:19.478018+00:00",
+      "confidence": 86,
       "trail_updates": 0
     }
   },
