@@ -1907,10 +1907,46 @@
       "size": 45.307443,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-02T09:47:49.071761+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 90,
+      "price": 2744.56,
+      "rsi": {
+        "15m": 61.6,
+        "1h": 67.7,
+        "4h": 67.0,
+        "6h": 60.4,
+        "12h": 54.5,
+        "1d": 68.8,
+        "3d": 67.4,
+        "1w": 87.9,
+        "1M": 32.0
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.33,
+      "entry": 2744.56,
+      "stop": 2717.234286,
+      "take": 2812.874286,
+      "size": 3.659557,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 3060,
+  "cycle": 3072,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
@@ -1934,6 +1970,18 @@
       "size": 0.103625,
       "entry_ts": "2026-10-02T07:02:56.692087+00:00",
       "confidence": 86,
+      "trail_updates": 0
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2744.56,
+      "signal": "LONG",
+      "stop": 2717.234286,
+      "initial_stop": 2717.234286,
+      "take": 2812.874286,
+      "size": 3.659557,
+      "entry_ts": "2026-10-02T09:48:14.393799+00:00",
+      "confidence": 90,
       "trail_updates": 0
     }
   },
