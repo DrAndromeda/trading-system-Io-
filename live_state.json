@@ -1694,45 +1694,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 2976,
-  "positions": {
-    "BTCUSDT": {
-      "symbol": "BTCUSDT",
-      "entry": 84911.84,
-      "signal": "LONG",
-      "stop": 86224.593424,
-      "initial_stop": 83881.337857,
-      "take": 87488.095357,
-      "size": 0.09704,
-      "entry_ts": "2026-10-01T17:56:52.992858+00:00",
-      "confidence": 90,
-      "trail_updates": 1
-    },
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "entry": 772.54,
-      "signal": "LONG",
-      "stop": 768.554286,
-      "initial_stop": 768.554286,
-      "take": 782.504286,
-      "size": 19.41647,
-      "entry_ts": "2026-10-02T01:54:20.627217+00:00",
-      "confidence": 82,
-      "trail_updates": 0
-    },
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "entry": 2717.44,
-      "signal": "LONG",
-      "stop": 2695.490714,
-      "initial_stop": 2695.490714,
-      "take": 2772.313214,
-      "size": 4.555957,
-      "entry_ts": "2026-10-02T03:09:45.356818+00:00",
-      "confidence": 91,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 2988,
+  "positions": {},
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -2434,6 +2397,54 @@
       "exit_price": 2724.361911,
       "exit_reason": "STOP",
       "pnl_pct": 0.96
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 84911.84,
+      "signal": "LONG",
+      "stop": 86646.011056,
+      "initial_stop": 83881.337857,
+      "take": 87488.095357,
+      "size": 0.09704,
+      "entry_ts": "2026-10-01T17:56:52.992858+00:00",
+      "confidence": 90,
+      "trail_updates": 3,
+      "exit_ts": "2026-10-02T04:35:51.832173+00:00",
+      "exit_price": 86646.011056,
+      "exit_reason": "STOP",
+      "pnl_pct": 2.04
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 772.54,
+      "signal": "LONG",
+      "stop": 780.677071,
+      "initial_stop": 768.554286,
+      "take": 782.504286,
+      "size": 19.41647,
+      "entry_ts": "2026-10-02T01:54:20.627217+00:00",
+      "confidence": 82,
+      "trail_updates": 2,
+      "exit_ts": "2026-10-02T04:35:51.832173+00:00",
+      "exit_price": 780.677071,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.05
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 2717.44,
+      "signal": "LONG",
+      "stop": 2740.088608,
+      "initial_stop": 2695.490714,
+      "take": 2772.313214,
+      "size": 4.555957,
+      "entry_ts": "2026-10-02T03:09:45.356818+00:00",
+      "confidence": 91,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-02T05:04:33.033856+00:00",
+      "exit_price": 2740.088608,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.83
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
