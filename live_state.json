@@ -1799,10 +1799,82 @@
       "size": 14.210313,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-02T07:02:26.491462+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 85931.21,
+      "rsi": {
+        "15m": 59.0,
+        "1h": 65.0,
+        "4h": 74.1,
+        "6h": 66.2,
+        "12h": 58.5,
+        "1d": 70.5,
+        "3d": 66.9,
+        "1w": 82.0,
+        "1M": 39.6
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.37,
+      "entry": 85931.21,
+      "stop": 84966.191429,
+      "take": 88343.756429,
+      "size": 0.103625,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-02T07:02:36.688890+00:00",
+      "symbol": "XRPUSDT",
+      "signal": "LONG",
+      "confidence": 82,
+      "price": 1.5224,
+      "rsi": {
+        "15m": 62.5,
+        "1h": 65.2,
+        "4h": 61.4,
+        "6h": 56.5,
+        "12h": 35.8,
+        "1d": 64.8,
+        "3d": 54.6,
+        "1w": 67.6,
+        "1M": 24.0
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.55,
+      "entry": 1.5224,
+      "stop": 1.497393,
+      "take": 1.584918,
+      "size": 3998.857469,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 3012,
+  "cycle": 3024,
   "positions": {
     "ETHUSDT": {
       "symbol": "ETHUSDT",
@@ -1816,18 +1888,6 @@
       "confidence": 90,
       "trail_updates": 0
     },
-    "XRPUSDT": {
-      "symbol": "XRPUSDT",
-      "entry": 1.5116,
-      "signal": "LONG",
-      "stop": 1.486529,
-      "initial_stop": 1.486529,
-      "take": 1.574279,
-      "size": 3988.603989,
-      "entry_ts": "2026-10-02T05:40:26.796896+00:00",
-      "confidence": 82,
-      "trail_updates": 0
-    },
     "BNBUSDT": {
       "symbol": "BNBUSDT",
       "entry": 775.83,
@@ -1838,6 +1898,30 @@
       "size": 14.210313,
       "entry_ts": "2026-10-02T05:40:26.796896+00:00",
       "confidence": 90,
+      "trail_updates": 0
+    },
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "entry": 85931.21,
+      "signal": "LONG",
+      "stop": 84966.191429,
+      "initial_stop": 84966.191429,
+      "take": 88343.756429,
+      "size": 0.103625,
+      "entry_ts": "2026-10-02T07:02:56.692087+00:00",
+      "confidence": 86,
+      "trail_updates": 0
+    },
+    "XRPUSDT": {
+      "symbol": "XRPUSDT",
+      "entry": 1.5224,
+      "signal": "LONG",
+      "stop": 1.497393,
+      "initial_stop": 1.497393,
+      "take": 1.584918,
+      "size": 3998.857469,
+      "entry_ts": "2026-10-02T07:02:56.692087+00:00",
+      "confidence": 82,
       "trail_updates": 0
     }
   },
@@ -2590,6 +2674,22 @@
       "exit_price": 2740.088608,
       "exit_reason": "STOP",
       "pnl_pct": 0.83
+    },
+    {
+      "symbol": "XRPUSDT",
+      "entry": 1.5116,
+      "signal": "LONG",
+      "stop": 1.522843,
+      "initial_stop": 1.486529,
+      "take": 1.574279,
+      "size": 3988.603989,
+      "entry_ts": "2026-10-02T05:40:26.796896+00:00",
+      "confidence": 82,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-02T06:48:36.513375+00:00",
+      "exit_price": 1.522843,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.74
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
