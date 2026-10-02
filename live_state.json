@@ -1946,19 +1946,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 3120,
+  "cycle": 3132,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
       "entry": 775.83,
       "signal": "LONG",
-      "stop": 768.792857,
+      "stop": 782.980212,
       "initial_stop": 768.792857,
       "take": 793.422857,
       "size": 14.210313,
       "entry_ts": "2026-10-02T05:40:26.796896+00:00",
       "confidence": 90,
-      "trail_updates": 0
+      "trail_updates": 1
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
