@@ -1655,23 +1655,47 @@
       "size": 19.41647,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-02T03:09:20.271564+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 91,
+      "price": 2717.44,
+      "rsi": {
+        "15m": 61.7,
+        "1h": 62.7,
+        "4h": 56.7,
+        "6h": 54.4,
+        "12h": 50.0,
+        "1d": 66.2,
+        "3d": 66.2,
+        "1w": 87.6,
+        "1M": 31.6
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.27,
+      "entry": 2717.44,
+      "stop": 2695.490714,
+      "take": 2772.313214,
+      "size": 4.555957,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 2952,
+  "cycle": 2964,
   "positions": {
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "entry": 2698.53,
-      "signal": "LONG",
-      "stop": 2659.309286,
-      "initial_stop": 2659.309286,
-      "take": 2796.581786,
-      "size": 2.549673,
-      "entry_ts": "2026-09-30T13:38:40.607103+00:00",
-      "confidence": 91,
-      "trail_updates": 0
-    },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "entry": 84911.84,
@@ -1694,6 +1718,18 @@
       "size": 19.41647,
       "entry_ts": "2026-10-02T01:54:20.627217+00:00",
       "confidence": 82,
+      "trail_updates": 0
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2717.44,
+      "signal": "LONG",
+      "stop": 2695.490714,
+      "initial_stop": 2695.490714,
+      "take": 2772.313214,
+      "size": 4.555957,
+      "entry_ts": "2026-10-02T03:09:45.356818+00:00",
+      "confidence": 91,
       "trail_updates": 0
     }
   },
@@ -2382,6 +2418,22 @@
       "exit_price": 768.829286,
       "exit_reason": "STOP",
       "pnl_pct": -0.39
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 2698.53,
+      "signal": "LONG",
+      "stop": 2724.361911,
+      "initial_stop": 2659.309286,
+      "take": 2796.581786,
+      "size": 2.549673,
+      "entry_ts": "2026-09-30T13:38:40.607103+00:00",
+      "confidence": 91,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-02T03:06:10.269348+00:00",
+      "exit_price": 2724.361911,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.96
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
