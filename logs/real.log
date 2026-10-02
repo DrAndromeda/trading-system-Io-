@@ -69257,3 +69257,455 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 [21:24:01]    market err: {"code":-2019,"msg":"Margin is insufficient."}
 [21:24:01] Sleep 60s...
 
+[21:25:01] Сигналов: 3 | Открыто: 3/5
+[21:25:01]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:25:02]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:25:02] ETHUSDT: уже открыта на Binance — пропуск
+[21:25:02]    price=$781.7900 qty=0.04 notional~$31.27
+[21:25:02] BNBUSDT LONG @ $780.11 qty=0.04
+[21:25:03]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:25:04]    price=$122.1200 qty=0.22 notional~$26.87
+[21:25:04] SOLUSDT LONG @ $121.87 qty=0.22
+[21:25:05]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:25:05] Sleep 60s...
+
+[21:26:05] Сигналов: 3 | Открыто: 3/5
+[21:26:05]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:26:06]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:26:06] ETHUSDT: уже открыта на Binance — пропуск
+[21:26:06]    price=$780.6500 qty=0.04 notional~$31.23
+[21:26:06] BNBUSDT LONG @ $780.11 qty=0.04
+[21:26:07]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:26:08]    price=$121.9800 qty=0.22 notional~$26.84
+[21:26:08] SOLUSDT LONG @ $121.87 qty=0.22
+[21:26:08]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:26:08] Sleep 60s...
+
+[21:27:09] Сигналов: 3 | Открыто: 3/5
+[21:27:09]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:27:09]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:27:09] ETHUSDT: уже открыта на Binance — пропуск
+[21:27:10]    price=$780.3600 qty=0.04 notional~$31.21
+[21:27:10] BNBUSDT LONG @ $780.11 qty=0.04
+[21:27:11]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:27:12]    price=$121.9700 qty=0.22 notional~$26.83
+[21:27:12] SOLUSDT LONG @ $121.87 qty=0.22
+[21:27:12]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:27:12] Sleep 60s...
+
+[21:28:13] Сигналов: 3 | Открыто: 3/5
+[21:28:13]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:28:13]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:28:13] ETHUSDT: уже открыта на Binance — пропуск
+[21:28:14]    price=$779.6000 qty=0.04 notional~$31.18
+[21:28:14] BNBUSDT LONG @ $780.11 qty=0.04
+[21:28:15]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:28:15]    price=$121.8200 qty=0.22 notional~$26.80
+[21:28:15] SOLUSDT LONG @ $121.87 qty=0.22
+[21:28:16]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:28:16] Sleep 60s...
+
+[21:29:17] Сигналов: 3 | Открыто: 3/5
+[21:29:17]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:29:17]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:29:17] ETHUSDT: уже открыта на Binance — пропуск
+[21:29:18]    price=$779.8400 qty=0.04 notional~$31.19
+[21:29:18] BNBUSDT LONG @ $780.11 qty=0.04
+[21:29:19]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:29:19]    price=$121.8800 qty=0.22 notional~$26.81
+[21:29:19] SOLUSDT LONG @ $121.87 qty=0.22
+[21:29:20]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:29:20] Sleep 60s...
+
+[21:30:20] Сигналов: 3 | Открыто: 3/5
+[21:30:21]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:30:21]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:30:21] ETHUSDT: уже открыта на Binance — пропуск
+[21:30:22]    price=$778.9700 qty=0.04 notional~$31.16
+[21:30:22] BNBUSDT LONG @ $780.11 qty=0.04
+[21:30:22]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:30:23]    price=$121.5800 qty=0.22 notional~$26.75
+[21:30:23] SOLUSDT LONG @ $121.87 qty=0.22
+[21:30:24]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:30:24] Sleep 60s...
+
+[21:31:24] Сигналов: 3 | Открыто: 3/5
+[21:31:25]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:31:25]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:31:25] ETHUSDT: уже открыта на Binance — пропуск
+[21:31:26]    price=$778.9300 qty=0.04 notional~$31.16
+[21:31:26] BNBUSDT LONG @ $780.11 qty=0.04
+[21:31:26]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:31:27]    price=$121.5800 qty=0.22 notional~$26.75
+[21:31:27] SOLUSDT LONG @ $121.87 qty=0.22
+[21:31:28]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:31:28] Sleep 60s...
+
+[21:32:29] Сигналов: 3 | Открыто: 3/5
+[21:32:29]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:32:29]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:32:29] ETHUSDT: уже открыта на Binance — пропуск
+[21:32:30]    price=$778.8700 qty=0.04 notional~$31.15
+[21:32:30] BNBUSDT LONG @ $780.11 qty=0.04
+[21:32:31]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:32:31]    price=$121.5000 qty=0.22 notional~$26.73
+[21:32:31] SOLUSDT LONG @ $121.87 qty=0.22
+[21:32:32]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:32:32] Sleep 60s...
+
+[21:33:33] Сигналов: 3 | Открыто: 3/5
+[21:33:33]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:33:33]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:33:33] ETHUSDT: уже открыта на Binance — пропуск
+[21:33:34]    price=$778.5700 qty=0.04 notional~$31.14
+[21:33:34] BNBUSDT LONG @ $780.11 qty=0.04
+[21:33:34]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:33:35]    price=$121.3800 qty=0.22 notional~$26.70
+[21:33:35] SOLUSDT LONG @ $121.87 qty=0.22
+[21:33:36]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:33:36] Sleep 60s...
+
+[21:34:36] Сигналов: 3 | Открыто: 3/5
+[21:34:37]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:34:37]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:34:37] ETHUSDT: уже открыта на Binance — пропуск
+[21:34:37]    price=$776.8400 qty=0.04 notional~$31.07
+[21:34:37] BNBUSDT LONG @ $780.11 qty=0.04
+[21:34:38]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:34:39]    price=$121.0400 qty=0.22 notional~$26.63
+[21:34:39] SOLUSDT LONG @ $121.87 qty=0.22
+[21:34:40]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:34:40] Sleep 60s...
+
+[21:35:40] Сигналов: 3 | Открыто: 3/5
+[21:35:40]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:35:41]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:35:41] ETHUSDT: уже открыта на Binance — пропуск
+[21:35:41]    price=$778.0500 qty=0.04 notional~$31.12
+[21:35:41] BNBUSDT LONG @ $780.11 qty=0.04
+[21:35:42]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:35:43]    price=$121.4700 qty=0.22 notional~$26.72
+[21:35:43] SOLUSDT LONG @ $121.87 qty=0.22
+[21:35:44]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:35:44] Sleep 60s...
+
+[21:36:44] Сигналов: 3 | Открыто: 3/5
+[21:36:44]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:36:44]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:36:44] ETHUSDT: уже открыта на Binance — пропуск
+[21:36:45]    price=$777.6900 qty=0.04 notional~$31.11
+[21:36:45] BNBUSDT LONG @ $780.11 qty=0.04
+[21:36:46]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:36:46]    price=$121.2500 qty=0.22 notional~$26.68
+[21:36:46] SOLUSDT LONG @ $121.87 qty=0.22
+[21:36:47]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:36:47] Sleep 60s...
+
+[21:37:48] Сигналов: 3 | Открыто: 3/5
+[21:37:48]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:37:48]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:37:48] ETHUSDT: уже открыта на Binance — пропуск
+[21:37:49]    price=$777.4400 qty=0.04 notional~$31.10
+[21:37:49] BNBUSDT LONG @ $780.11 qty=0.04
+[21:37:49]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:37:50]    price=$121.2000 qty=0.22 notional~$26.66
+[21:37:50] SOLUSDT LONG @ $121.87 qty=0.22
+[21:37:51]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:37:51] Sleep 60s...
+
+[21:38:52] Сигналов: 3 | Открыто: 3/5
+[21:38:52]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:38:52]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:38:52] ETHUSDT: уже открыта на Binance — пропуск
+[21:38:53]    price=$778.2000 qty=0.04 notional~$31.13
+[21:38:53] BNBUSDT LONG @ $780.11 qty=0.04
+[21:38:54]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:38:55]    price=$121.2900 qty=0.22 notional~$26.68
+[21:38:55] SOLUSDT LONG @ $121.87 qty=0.22
+[21:38:55]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:38:55] Sleep 60s...
+
+[21:39:56] Сигналов: 3 | Открыто: 3/5
+[21:39:56]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:39:56]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:39:56] ETHUSDT: уже открыта на Binance — пропуск
+[21:39:57]    price=$778.3000 qty=0.04 notional~$31.13
+[21:39:57] BNBUSDT LONG @ $780.11 qty=0.04
+[21:39:58]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:39:59]    price=$121.3700 qty=0.22 notional~$26.70
+[21:39:59] SOLUSDT LONG @ $121.87 qty=0.22
+[21:39:59]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:39:59] Sleep 60s...
+
+[21:41:00] Сигналов: 3 | Открыто: 3/5
+[21:41:00]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:41:00]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:41:00] ETHUSDT: уже открыта на Binance — пропуск
+[21:41:01]    price=$778.3200 qty=0.04 notional~$31.13
+[21:41:01] BNBUSDT LONG @ $780.11 qty=0.04
+[21:41:02]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:41:03]    price=$121.3200 qty=0.22 notional~$26.69
+[21:41:03] SOLUSDT LONG @ $121.87 qty=0.22
+[21:41:03]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:41:03] Sleep 60s...
+
+[21:42:04] Сигналов: 3 | Открыто: 3/5
+[21:42:04]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:42:04]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:42:04] ETHUSDT: уже открыта на Binance — пропуск
+[21:42:05]    price=$778.6600 qty=0.04 notional~$31.15
+[21:42:05] BNBUSDT LONG @ $780.11 qty=0.04
+[21:42:06]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:42:07]    price=$121.4000 qty=0.22 notional~$26.71
+[21:42:07] SOLUSDT LONG @ $121.87 qty=0.22
+[21:42:07]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:42:07] Sleep 60s...
+
+[21:43:08] Сигналов: 3 | Открыто: 3/5
+[21:43:08]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:43:08]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:43:08] ETHUSDT: уже открыта на Binance — пропуск
+[21:43:09]    price=$778.8700 qty=0.04 notional~$31.15
+[21:43:09] BNBUSDT LONG @ $780.11 qty=0.04
+[21:43:10]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:43:10]    price=$121.4300 qty=0.22 notional~$26.71
+[21:43:10] SOLUSDT LONG @ $121.87 qty=0.22
+[21:43:11]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:43:11] Sleep 60s...
+
+[21:44:12] Сигналов: 3 | Открыто: 3/5
+[21:44:12]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:44:12]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:44:12] ETHUSDT: уже открыта на Binance — пропуск
+[21:44:13]    price=$778.6000 qty=0.04 notional~$31.14
+[21:44:13] BNBUSDT LONG @ $780.11 qty=0.04
+[21:44:14]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:44:14]    price=$121.3600 qty=0.22 notional~$26.70
+[21:44:14] SOLUSDT LONG @ $121.87 qty=0.22
+[21:44:15]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:44:15] Sleep 60s...
+
+[21:45:15] Сигналов: 3 | Открыто: 3/5
+[21:45:16]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:45:16]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:45:16] ETHUSDT: уже открыта на Binance — пропуск
+[21:45:17]    price=$778.5300 qty=0.04 notional~$31.14
+[21:45:17] BNBUSDT LONG @ $780.11 qty=0.04
+[21:45:17]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:45:18]    price=$121.3700 qty=0.22 notional~$26.70
+[21:45:18] SOLUSDT LONG @ $121.87 qty=0.22
+[21:45:19]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:45:19] Sleep 60s...
+
+[21:46:20] Сигналов: 3 | Открыто: 3/5
+[21:46:20]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:46:20]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:46:20] ETHUSDT: уже открыта на Binance — пропуск
+[21:46:21]    price=$778.4100 qty=0.04 notional~$31.14
+[21:46:21] BNBUSDT LONG @ $780.11 qty=0.04
+[21:46:21]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:46:22]    price=$121.3700 qty=0.22 notional~$26.70
+[21:46:22] SOLUSDT LONG @ $121.87 qty=0.22
+[21:46:23]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:46:23] Sleep 60s...
+
+[21:47:23] Сигналов: 3 | Открыто: 3/5
+[21:47:24]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:47:24]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:47:24] ETHUSDT: уже открыта на Binance — пропуск
+[21:47:25]    price=$778.9500 qty=0.04 notional~$31.16
+[21:47:25] BNBUSDT LONG @ $780.11 qty=0.04
+[21:47:26]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:47:26]    price=$121.4500 qty=0.22 notional~$26.72
+[21:47:26] SOLUSDT LONG @ $121.87 qty=0.22
+[21:47:27]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:47:27] Sleep 60s...
+
+[21:48:28] Сигналов: 3 | Открыто: 3/5
+[21:48:28]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:48:28]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:48:28] ETHUSDT: уже открыта на Binance — пропуск
+[21:48:29]    price=$779.3400 qty=0.04 notional~$31.17
+[21:48:29] BNBUSDT LONG @ $780.11 qty=0.04
+[21:48:29]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:48:30]    price=$121.5000 qty=0.22 notional~$26.73
+[21:48:30] SOLUSDT LONG @ $121.87 qty=0.22
+[21:48:31]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:48:31] Sleep 60s...
+
+[21:49:31] Сигналов: 3 | Открыто: 3/5
+[21:49:32]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:49:32]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:49:32] ETHUSDT: уже открыта на Binance — пропуск
+[21:49:33]    price=$779.0300 qty=0.04 notional~$31.16
+[21:49:33] BNBUSDT LONG @ $780.11 qty=0.04
+[21:49:33]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:49:34]    price=$121.4700 qty=0.22 notional~$26.72
+[21:49:34] SOLUSDT LONG @ $121.87 qty=0.22
+[21:49:35]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:49:35] Sleep 60s...
+
+[21:50:35] Сигналов: 3 | Открыто: 3/5
+[21:50:35]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:50:36]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:50:36] ETHUSDT: уже открыта на Binance — пропуск
+[21:50:36]    price=$778.7000 qty=0.04 notional~$31.15
+[21:50:36] BNBUSDT LONG @ $780.11 qty=0.04
+[21:50:37]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:50:38]    price=$121.4000 qty=0.22 notional~$26.71
+[21:50:38] SOLUSDT LONG @ $121.87 qty=0.22
+[21:50:38]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:50:38] Sleep 60s...
+
+[21:51:39] Сигналов: 3 | Открыто: 3/5
+[21:51:39]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:51:39]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:51:39] ETHUSDT: уже открыта на Binance — пропуск
+[21:51:40]    price=$778.3200 qty=0.04 notional~$31.13
+[21:51:40] BNBUSDT LONG @ $780.11 qty=0.04
+[21:51:41]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:51:41]    price=$121.1700 qty=0.22 notional~$26.66
+[21:51:41] SOLUSDT LONG @ $121.87 qty=0.22
+[21:51:42]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:51:42] Sleep 60s...
+
+[21:52:43] Сигналов: 3 | Открыто: 3/5
+[21:52:43]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:52:43]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:52:43] ETHUSDT: уже открыта на Binance — пропуск
+[21:52:44]    price=$777.8100 qty=0.04 notional~$31.11
+[21:52:44] BNBUSDT LONG @ $780.11 qty=0.04
+[21:52:45]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:52:45]    price=$121.0800 qty=0.22 notional~$26.64
+[21:52:45] SOLUSDT LONG @ $121.87 qty=0.22
+[21:52:46]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:52:46] Sleep 60s...
+
+[21:53:46] Сигналов: 3 | Открыто: 3/5
+[21:53:47]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:53:47]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:53:47] ETHUSDT: уже открыта на Binance — пропуск
+[21:53:48]    price=$777.6900 qty=0.04 notional~$31.11
+[21:53:48] BNBUSDT LONG @ $780.11 qty=0.04
+[21:53:48]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:53:49]    price=$121.0200 qty=0.22 notional~$26.62
+[21:53:49] SOLUSDT LONG @ $121.87 qty=0.22
+[21:53:50]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:53:50] Sleep 60s...
+
+[21:54:50] Сигналов: 3 | Открыто: 3/5
+[21:54:50]    [Бал: $30.43 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:54:51]    [Открыто на Binance: ['ETHUSDT', 'XRPUSDT', 'BTCUSDT']]
+[21:54:51] ETHUSDT: уже открыта на Binance — пропуск
+[21:54:51]    price=$775.5300 qty=0.04 notional~$31.02
+[21:54:51] BNBUSDT LONG @ $780.11 qty=0.04
+[21:54:52]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:54:53]    price=$120.4900 qty=0.22 notional~$26.51
+[21:54:53] SOLUSDT LONG @ $121.87 qty=0.22
+[21:54:53]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:54:53] Sleep 60s...
+
+[21:55:54]    [SYNC] XRPUSDT закрылся на Binance
+[21:55:55]    [COOLDOWN] XRPUSDT → час паузы
+[21:55:55] Сигналов: 3 | Открыто: 2/5
+[21:55:55]    [Бал: $30.32 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:55:55]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[21:55:55] ETHUSDT: уже открыта на Binance — пропуск
+[21:55:56]    price=$775.1900 qty=0.04 notional~$31.01
+[21:55:56] BNBUSDT LONG @ $780.11 qty=0.04
+[21:55:57]    Market #96468253852
+[21:55:58]    Orders placed
+[21:55:59]    price=$120.4600 qty=0.22 notional~$26.50
+[21:55:59] SOLUSDT LONG @ $121.87 qty=0.22
+[21:56:00]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:56:00] Sleep 60s...
+
+[21:57:01] Сигналов: 3 | Открыто: 3/5
+[21:57:01]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:57:01]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[21:57:01] ETHUSDT: уже открыта на Binance — пропуск
+[21:57:02]    price=$120.5700 qty=0.22 notional~$26.53
+[21:57:02] SOLUSDT LONG @ $121.87 qty=0.22
+[21:57:03]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:57:03] Sleep 60s...
+
+[21:58:03] Сигналов: 2 | Открыто: 3/5
+[21:58:03]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:58:03]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[21:58:04]    price=$120.6300 qty=0.22 notional~$26.54
+[21:58:04] SOLUSDT LONG @ $121.87 qty=0.22
+[21:58:05]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:58:05] Sleep 60s...
+
+[21:59:05] Сигналов: 2 | Открыто: 3/5
+[21:59:06]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[21:59:06]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[21:59:07]    price=$120.6200 qty=0.22 notional~$26.54
+[21:59:07] SOLUSDT LONG @ $121.87 qty=0.22
+[21:59:08]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[21:59:08] Sleep 60s...
+
+[22:00:08] Сигналов: 2 | Открыто: 3/5
+[22:00:08]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:00:09]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:00:10]    price=$120.6800 qty=0.22 notional~$26.55
+[22:00:10] SOLUSDT LONG @ $121.87 qty=0.22
+[22:00:10]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:00:10] Sleep 60s...
+
+[22:01:11] Сигналов: 2 | Открыто: 3/5
+[22:01:11]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:01:11]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:01:12]    price=$120.5300 qty=0.22 notional~$26.52
+[22:01:12] SOLUSDT LONG @ $121.87 qty=0.22
+[22:01:13]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:01:13] Sleep 60s...
+
+[22:02:13] Сигналов: 2 | Открыто: 3/5
+[22:02:13]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:02:14]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:02:14]    price=$120.6000 qty=0.22 notional~$26.53
+[22:02:14] SOLUSDT LONG @ $121.87 qty=0.22
+[22:02:15]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:02:15] Sleep 60s...
+
+[22:03:16] Сигналов: 2 | Открыто: 3/5
+[22:03:16]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:03:16]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:03:17]    price=$120.4500 qty=0.22 notional~$26.50
+[22:03:17] SOLUSDT LONG @ $121.87 qty=0.22
+[22:03:17]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:03:17] Sleep 60s...
+
+[22:04:18] Сигналов: 2 | Открыто: 3/5
+[22:04:18]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:04:18]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:04:19]    price=$120.4000 qty=0.22 notional~$26.49
+[22:04:19] SOLUSDT LONG @ $121.87 qty=0.22
+[22:04:20]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:04:20] Sleep 60s...
+
+[22:05:20] Сигналов: 2 | Открыто: 3/5
+[22:05:20]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:05:21]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:05:22]    price=$120.2100 qty=0.22 notional~$26.45
+[22:05:22] SOLUSDT LONG @ $121.87 qty=0.22
+[22:05:23]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:05:23] Sleep 60s...
+
+[22:06:23] Сигналов: 2 | Открыто: 3/5
+[22:06:23]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:06:23]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:06:24]    price=$119.8100 qty=0.22 notional~$26.36
+[22:06:24] SOLUSDT LONG @ $121.87 qty=0.22
+[22:06:25]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:06:25] Sleep 60s...
+
+[22:07:25] Сигналов: 2 | Открыто: 3/5
+[22:07:26]    [Бал: $30.30 | Маржа/поз: $5.00 | Можем открыть: 4]
+[22:07:26]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT', 'BNBUSDT']]
+[22:07:27]    price=$119.8200 qty=0.22 notional~$26.36
+[22:07:27] SOLUSDT LONG @ $121.87 qty=0.22
+[22:07:27]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[22:07:27] Sleep 60s...
+

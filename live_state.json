@@ -2018,45 +2018,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 3144,
-  "positions": {
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "entry": 2744.56,
-      "signal": "LONG",
-      "stop": 2717.234286,
-      "initial_stop": 2717.234286,
-      "take": 2812.874286,
-      "size": 3.659557,
-      "entry_ts": "2026-10-02T09:48:14.393799+00:00",
-      "confidence": 90,
-      "trail_updates": 0
-    },
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "entry": 780.11,
-      "signal": "LONG",
-      "stop": 773.683571,
-      "initial_stop": 773.683571,
-      "take": 796.176071,
-      "size": 15.560742,
-      "entry_ts": "2026-10-02T14:10:18.147177+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    },
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 121.87,
-      "signal": "LONG",
-      "stop": 119.887857,
-      "initial_stop": 119.887857,
-      "take": 126.825357,
-      "size": 50.45045,
-      "entry_ts": "2026-10-02T14:10:18.147177+00:00",
-      "confidence": 86,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 3156,
+  "positions": {},
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -2902,6 +2865,54 @@
       "exit_price": 782.980212,
       "exit_reason": "STOP",
       "pnl_pct": 0.92
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 2744.56,
+      "signal": "LONG",
+      "stop": 2717.234286,
+      "initial_stop": 2717.234286,
+      "take": 2812.874286,
+      "size": 3.659557,
+      "entry_ts": "2026-10-02T09:48:14.393799+00:00",
+      "confidence": 90,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-02T14:57:03.834697+00:00",
+      "exit_price": 2717.234286,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.0
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 780.11,
+      "signal": "LONG",
+      "stop": 773.683571,
+      "initial_stop": 773.683571,
+      "take": 796.176071,
+      "size": 15.560742,
+      "entry_ts": "2026-10-02T14:10:18.147177+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-02T15:07:51.410402+00:00",
+      "exit_price": 773.683571,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.82
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 121.87,
+      "signal": "LONG",
+      "stop": 119.887857,
+      "initial_stop": 119.887857,
+      "take": 126.825357,
+      "size": 50.45045,
+      "entry_ts": "2026-10-02T14:10:18.147177+00:00",
+      "confidence": 86,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-02T15:07:51.410402+00:00",
+      "exit_price": 119.887857,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.63
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
