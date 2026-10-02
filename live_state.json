@@ -1694,19 +1694,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 2964,
+  "cycle": 2976,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "entry": 84911.84,
       "signal": "LONG",
-      "stop": 83881.337857,
+      "stop": 86224.593424,
       "initial_stop": 83881.337857,
       "take": 87488.095357,
       "size": 0.09704,
       "entry_ts": "2026-10-01T17:56:52.992858+00:00",
       "confidence": 90,
-      "trail_updates": 0
+      "trail_updates": 1
     },
     "BNBUSDT": {
       "symbol": "BNBUSDT",
