@@ -2126,19 +2126,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 3756,
+  "cycle": 3768,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
       "entry": 119.69,
       "signal": "LONG",
-      "stop": 119.0,
+      "stop": 120.868341,
       "initial_stop": 119.0,
       "take": 121.415,
       "size": 125.323753,
       "entry_ts": "2026-10-03T15:00:45.058898+00:00",
       "confidence": 86,
-      "trail_updates": 0
+      "trail_updates": 1
     },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
