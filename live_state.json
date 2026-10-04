@@ -2123,23 +2123,83 @@
       "size": 0.176883,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-04T03:48:52.284138+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 785.5,
+      "rsi": {
+        "15m": 45.5,
+        "1h": 67.3,
+        "4h": 64.8,
+        "6h": 66.6,
+        "12h": 53.5,
+        "1d": 54.8,
+        "3d": 67.1,
+        "1w": 80.8,
+        "1M": 47.0
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.16,
+      "entry": 785.5,
+      "stop": 781.842143,
+      "take": 794.644643,
+      "size": 19.096117,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-04T04:10:32.884606+00:00",
+      "symbol": "SOLUSDT",
+      "signal": "LONG",
+      "confidence": 82,
+      "price": 120.6,
+      "rsi": {
+        "15m": 64.4,
+        "1h": 67.5,
+        "4h": 60.3,
+        "6h": 55.0,
+        "12h": 41.0,
+        "1d": 67.5,
+        "3d": 72.5,
+        "1w": 78.5,
+        "1M": 29.1
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.21,
+      "entry": 120.6,
+      "stop": 119.824286,
+      "take": 122.539286,
+      "size": 124.378109,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 3768,
+  "cycle": 3780,
   "positions": {
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 119.69,
-      "signal": "LONG",
-      "stop": 120.868341,
-      "initial_stop": 119.0,
-      "take": 121.415,
-      "size": 125.323753,
-      "entry_ts": "2026-10-03T15:00:45.058898+00:00",
-      "confidence": 86,
-      "trail_updates": 1
-    },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "entry": 84802.0,
@@ -2150,6 +2210,30 @@
       "size": 0.176883,
       "entry_ts": "2026-10-03T22:47:29.850884+00:00",
       "confidence": 90,
+      "trail_updates": 0
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "entry": 785.5,
+      "signal": "LONG",
+      "stop": 781.842143,
+      "initial_stop": 781.842143,
+      "take": 794.644643,
+      "size": 19.096117,
+      "entry_ts": "2026-10-04T03:49:07.346520+00:00",
+      "confidence": 86,
+      "trail_updates": 0
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "entry": 120.6,
+      "signal": "LONG",
+      "stop": 119.824286,
+      "initial_stop": 119.824286,
+      "take": 122.539286,
+      "size": 124.378109,
+      "entry_ts": "2026-10-04T04:10:37.922745+00:00",
+      "confidence": 82,
       "trail_updates": 0
     }
   },
@@ -3062,6 +3146,22 @@
       "exit_price": 84608.787143,
       "exit_reason": "STOP",
       "pnl_pct": -0.26
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 119.69,
+      "signal": "LONG",
+      "stop": 120.868341,
+      "initial_stop": 119.0,
+      "take": 121.415,
+      "size": 125.323753,
+      "entry_ts": "2026-10-03T15:00:45.058898+00:00",
+      "confidence": 86,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-04T03:49:07.346451+00:00",
+      "exit_price": 120.868341,
+      "exit_reason": "STOP",
+      "pnl_pct": 0.98
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
