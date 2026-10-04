@@ -2339,10 +2339,46 @@
       "size": 112.721417,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-04T23:08:45.730246+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 79,
+      "price": 14.248,
+      "rsi": {
+        "15m": 60.4,
+        "1h": 67.1,
+        "4h": 50.4,
+        "6h": 45.9,
+        "12h": 53.1,
+        "1d": 62.4,
+        "3d": 65.5,
+        "1w": 76.3,
+        "1M": 31.4
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.42,
+      "entry": 14.248,
+      "stop": 14.0695,
+      "take": 14.69425,
+      "size": 560.22409,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 4080,
+  "cycle": 4092,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -2354,6 +2390,18 @@
       "size": 112.721417,
       "entry_ts": "2026-10-04T21:14:06.511814+00:00",
       "confidence": 91,
+      "trail_updates": 0
+    },
+    "LINKUSDT": {
+      "symbol": "LINKUSDT",
+      "entry": 14.248,
+      "signal": "LONG",
+      "stop": 14.0695,
+      "initial_stop": 14.0695,
+      "take": 14.69425,
+      "size": 560.22409,
+      "entry_ts": "2026-10-04T23:08:55.702583+00:00",
+      "confidence": 79,
       "trail_updates": 0
     }
   },
