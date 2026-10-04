@@ -2231,21 +2231,57 @@
       "size": 18.964536,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-04T15:00:24.500891+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 787.16,
+      "rsi": {
+        "15m": 45.8,
+        "1h": 58.5,
+        "4h": 60.1,
+        "6h": 65.8,
+        "12h": 55.3,
+        "1d": 55.5,
+        "3d": 67.3,
+        "1w": 80.9,
+        "1M": 47.1
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.16,
+      "entry": 787.16,
+      "stop": 783.452857,
+      "take": 796.427857,
+      "size": 19.055846,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 3948,
+  "cycle": 3960,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
-      "entry": 790.95,
+      "entry": 787.16,
       "signal": "LONG",
-      "stop": 786.33,
-      "initial_stop": 786.33,
-      "take": 802.5,
-      "size": 18.964536,
-      "entry_ts": "2026-10-04T09:51:37.330250+00:00",
-      "confidence": 90,
+      "stop": 783.452857,
+      "initial_stop": 783.452857,
+      "take": 796.427857,
+      "size": 19.055846,
+      "entry_ts": "2026-10-04T15:00:39.631312+00:00",
+      "confidence": 86,
       "trail_updates": 0
     }
   },
@@ -3222,6 +3258,22 @@
       "exit_price": 121.73131,
       "exit_reason": "STOP",
       "pnl_pct": 0.94
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 790.95,
+      "signal": "LONG",
+      "stop": 786.33,
+      "initial_stop": 786.33,
+      "take": 802.5,
+      "size": 18.964536,
+      "entry_ts": "2026-10-04T09:51:37.330250+00:00",
+      "confidence": 90,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-04T14:49:49.605685+00:00",
+      "exit_price": 786.33,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.58
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
