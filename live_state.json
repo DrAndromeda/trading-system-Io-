@@ -2486,20 +2486,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 4164,
+  "cycle": 4176,
   "positions": {
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 121.5,
-      "signal": "LONG",
-      "stop": 120.612857,
-      "initial_stop": 120.612857,
-      "take": 123.717857,
-      "size": 112.721417,
-      "entry_ts": "2026-10-04T21:14:06.511814+00:00",
-      "confidence": 91,
-      "trail_updates": 0
-    },
     "LINKUSDT": {
       "symbol": "LINKUSDT",
       "entry": 14.248,
@@ -3574,6 +3562,22 @@
       "exit_price": 808.855,
       "exit_reason": "TAKE",
       "pnl_pct": 1.76
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 121.5,
+      "signal": "LONG",
+      "stop": 120.612857,
+      "initial_stop": 120.612857,
+      "take": 123.717857,
+      "size": 112.721417,
+      "entry_ts": "2026-10-04T21:14:06.511814+00:00",
+      "confidence": 91,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-05T03:59:41.035679+00:00",
+      "exit_price": 120.612857,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.73
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
