@@ -2486,20 +2486,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 4176,
+  "cycle": 4188,
   "positions": {
-    "LINKUSDT": {
-      "symbol": "LINKUSDT",
-      "entry": 14.248,
-      "signal": "LONG",
-      "stop": 14.0695,
-      "initial_stop": 14.0695,
-      "take": 14.69425,
-      "size": 560.22409,
-      "entry_ts": "2026-10-04T23:08:55.702583+00:00",
-      "confidence": 79,
-      "trail_updates": 0
-    },
     "XRPUSDT": {
       "symbol": "XRPUSDT",
       "entry": 1.5153,
@@ -3578,6 +3566,22 @@
       "exit_price": 120.612857,
       "exit_reason": "STOP",
       "pnl_pct": -0.73
+    },
+    {
+      "symbol": "LINKUSDT",
+      "entry": 14.248,
+      "signal": "LONG",
+      "stop": 14.0695,
+      "initial_stop": 14.0695,
+      "take": 14.69425,
+      "size": 560.22409,
+      "entry_ts": "2026-10-04T23:08:55.702583+00:00",
+      "confidence": 79,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-05T04:35:35.480732+00:00",
+      "exit_price": 14.0695,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.25
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
