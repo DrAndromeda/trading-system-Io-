@@ -2663,10 +2663,46 @@
       "size": 83.184789,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-05T08:39:45.076852+00:00",
+      "symbol": "SOLUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 121.56,
+      "rsi": {
+        "15m": 71.5,
+        "1h": 51.1,
+        "4h": 67.3,
+        "6h": 61.8,
+        "12h": 59.8,
+        "1d": 56.5,
+        "3d": 73.0,
+        "1w": 76.5,
+        "1M": 29.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.34,
+      "entry": 121.56,
+      "stop": 120.321429,
+      "take": 124.656429,
+      "size": 80.738178,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 4248,
+  "cycle": 4260,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
