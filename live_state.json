@@ -2519,10 +2519,82 @@
       "size": 0.151379,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-05T07:05:58.725856+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 2729.0,
+      "rsi": {
+        "15m": 55.8,
+        "1h": 62.3,
+        "4h": 79.6,
+        "6h": 55.1,
+        "12h": 58.6,
+        "1d": 40.5,
+        "3d": 64.8,
+        "1w": 85.8,
+        "1M": 31.8
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.29,
+      "entry": 2729.0,
+      "stop": 2705.214286,
+      "take": 2788.464286,
+      "size": 4.204204,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-05T07:31:20.633488+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 79,
+      "price": 14.237,
+      "rsi": {
+        "15m": 60.1,
+        "1h": 56.9,
+        "4h": 68.2,
+        "6h": 45.9,
+        "12h": 52.1,
+        "1d": 58.2,
+        "3d": 65.5,
+        "1w": 74.7,
+        "1M": 31.4
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.42,
+      "entry": 14.237,
+      "stop": 14.056571,
+      "take": 14.688071,
+      "size": 554.235946,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 4224,
+  "cycle": 4236,
   "positions": {
     "XRPUSDT": {
       "symbol": "XRPUSDT",
@@ -2558,6 +2630,30 @@
       "size": 0.151379,
       "entry_ts": "2026-10-05T07:02:47.585350+00:00",
       "confidence": 86,
+      "trail_updates": 0
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2729.0,
+      "signal": "LONG",
+      "stop": 2705.214286,
+      "initial_stop": 2705.214286,
+      "take": 2788.464286,
+      "size": 4.204204,
+      "entry_ts": "2026-10-05T07:06:23.863252+00:00",
+      "confidence": 86,
+      "trail_updates": 0
+    },
+    "LINKUSDT": {
+      "symbol": "LINKUSDT",
+      "entry": 14.237,
+      "signal": "LONG",
+      "stop": 14.056571,
+      "initial_stop": 14.056571,
+      "take": 14.688071,
+      "size": 554.235946,
+      "entry_ts": "2026-10-05T07:31:30.818645+00:00",
+      "confidence": 79,
       "trail_updates": 0
     }
   },
