@@ -2735,10 +2735,46 @@
       "size": 119.047619,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-06T01:00:16.244287+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 86,
+      "price": 2719.48,
+      "rsi": {
+        "15m": 56.4,
+        "1h": 50.6,
+        "4h": 63.4,
+        "6h": 62.8,
+        "12h": 47.9,
+        "1d": 43.2,
+        "3d": 64.1,
+        "1w": 85.2,
+        "1M": 31.6
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.15,
+      "entry": 2719.48,
+      "stop": 2707.235714,
+      "take": 2750.090714,
+      "size": 5.51576,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 4512,
+  "cycle": 4524,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -2750,6 +2786,18 @@
       "size": 119.047619,
       "entry_ts": "2026-10-05T23:09:24.556038+00:00",
       "confidence": 82,
+      "trail_updates": 0
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2719.48,
+      "signal": "LONG",
+      "stop": 2707.235714,
+      "initial_stop": 2707.235714,
+      "take": 2750.090714,
+      "size": 5.51576,
+      "entry_ts": "2026-10-06T01:00:41.308330+00:00",
+      "confidence": 86,
       "trail_updates": 0
     }
   },
