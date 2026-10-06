@@ -26414,3 +26414,115 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fa
 2026-10-06 23:11:23 INFO активных: 4 | ордеров: 8 | stale: 0
 2026-10-06 23:11:56 INFO активных: 4 | ордеров: 8 | stale: 0
 2026-10-06 23:12:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:13:04 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:13:39 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791303214612&recvWindow=5000&signature=a108820b5e5be58ce5da73c895bb0499bf77c9a78513e642de12805b97def974
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791303214612&recvWindow=5000&signature=a108820b5e5be58ce5da73c895bb0499bf77c9a78513e642de12805b97def974
+2026-10-06 23:14:13 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:14:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:15:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:15:54 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:16:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:17:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:17:33 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:18:15 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791303485254&recvWindow=5000&signature=ffd996a27cc224a5974e353f7a877d5d79cdfbe8d57810754ddeb2eb78df519f
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 50, in run_once
+    orders = get_open_algo_orders()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 66, in get_open_algo_orders
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791303485254&recvWindow=5000&signature=ffd996a27cc224a5974e353f7a877d5d79cdfbe8d57810754ddeb2eb78df519f
+2026-10-06 23:18:48 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:19:21 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:19:55 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:20:28 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:21:02 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:21:35 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:22:08 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:22:41 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:23:14 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:23:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:24:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:24:53 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:25:26 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:25:58 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:26:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:27:04 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:27:37 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:28:10 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:28:43 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:29:17 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:29:50 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:30:23 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:30:56 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:31:28 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:32:01 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:32:34 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:33:07 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:33:40 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:34:13 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:34:46 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:35:19 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:35:52 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:36:25 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:36:58 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:37:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:38:03 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:38:36 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:39:09 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:39:42 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:40:15 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:40:48 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:41:21 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:41:54 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:42:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:43:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:43:33 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:44:09 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:44:42 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:45:15 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:45:48 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:46:21 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:46:54 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:47:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:48:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:48:33 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:49:07 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:49:40 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:50:13 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:50:45 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:51:18 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:51:51 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:52:24 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:52:57 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:53:30 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:54:03 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:54:36 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:55:14 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:55:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:56:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:56:53 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:57:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:58:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:58:34 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:59:09 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-06 23:59:42 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 00:00:15 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 00:00:48 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 00:01:21 INFO активных: 4 | ордеров: 8 | stale: 0
