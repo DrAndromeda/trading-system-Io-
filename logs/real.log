@@ -99818,3 +99818,429 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', po
 [16:42:26]    market err: {"code":-2019,"msg":"Margin is insufficient."}
 [16:42:26] Sleep 60s...
 
+[16:43:29] Сигналов: 1 | Открыто: 3/5
+[16:43:30]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:43:32]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:43:36]    price=$85876.9000 qty=0.001 notional~$85.88
+[16:43:36] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:43:39]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:43:39] Sleep 60s...
+
+[16:44:42] Сигналов: 1 | Открыто: 3/5
+[16:44:44]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:44:46]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:44:51]    price=$85863.8000 qty=0.001 notional~$85.86
+[16:44:51] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:44:54]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:44:54] Sleep 60s...
+
+[16:45:57] Сигналов: 1 | Открыто: 3/5
+[16:45:58]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:45:59]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:46:04]    price=$85869.8000 qty=0.001 notional~$85.87
+[16:46:04] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:46:07]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:46:07] Sleep 60s...
+
+[16:47:10] Сигналов: 1 | Открыто: 3/5
+[16:47:12]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:47:13]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:47:18]    price=$85915.2000 qty=0.001 notional~$85.92
+[16:47:18] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:47:21]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:47:21] Sleep 60s...
+
+[16:48:24] Сигналов: 1 | Открыто: 3/5
+[16:48:26]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:48:27]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:48:32]    price=$85949.7000 qty=0.001 notional~$85.95
+[16:48:32] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:48:35]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:48:35] Sleep 60s...
+
+[16:49:42]    [SYNC] SOLUSDT закрылся на Binance
+[16:49:43]    [COOLDOWN] SOLUSDT → час паузы
+[16:49:43]    [SYNC] BNBUSDT закрылся на Binance
+[16:49:45]    [COOLDOWN] BNBUSDT → час паузы
+[16:49:45]    [SYNC] ETHUSDT закрылся на Binance
+[16:49:46]    [COOLDOWN] ETHUSDT → час паузы
+[16:49:46] Сигналов: 1 | Открыто: 0/5
+[16:49:47]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:49:49]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:49:53]    price=$85946.5000 qty=0.001 notional~$85.95
+[16:49:53] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:49:57]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:49:57] Sleep 60s...
+
+[16:50:59]    [SYNC] ETHUSDT найдена вне placer — добавлена
+[16:50:59]    [SYNC] SOLUSDT найдена вне placer — добавлена
+[16:50:59]    [SYNC] BNBUSDT найдена вне placer — добавлена
+[16:50:59] Сигналов: 1 | Открыто: 3/5
+[16:51:01]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:51:02]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:51:07]    price=$86017.8000 qty=0.001 notional~$86.02
+[16:51:07] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:51:10]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:51:10] Sleep 60s...
+
+[16:52:14] Сигналов: 1 | Открыто: 3/5
+[16:52:15]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:52:17]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:52:21]    price=$86085.4000 qty=0.001 notional~$86.09
+[16:52:21] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:52:24]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:52:24] Sleep 60s...
+
+[16:53:27] Сигналов: 1 | Открыто: 3/5
+[16:53:29]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:53:30]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:53:35]    price=$86025.0000 qty=0.001 notional~$86.03
+[16:53:35] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:53:38]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:53:38] Sleep 60s...
+
+[16:54:41] Сигналов: 1 | Открыто: 3/5
+[16:54:42]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:54:44]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:54:48]    price=$86000.0000 qty=0.001 notional~$86.00
+[16:54:48] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:54:51]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:54:51] Sleep 60s...
+
+[16:55:55] Сигналов: 1 | Открыто: 3/5
+[16:55:56]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:55:58]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:56:03]    price=$86058.2000 qty=0.001 notional~$86.06
+[16:56:03] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:56:06]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:56:06] Sleep 60s...
+
+[16:57:09] Сигналов: 1 | Открыто: 3/5
+[16:57:10]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:57:11]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:57:16]    price=$85975.9000 qty=0.001 notional~$85.98
+[16:57:16] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:57:19]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:57:19] Sleep 60s...
+
+[16:58:23] Сигналов: 1 | Открыто: 3/5
+[16:58:24]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:58:26]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:58:32]    price=$85967.9000 qty=0.001 notional~$85.97
+[16:58:32] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:58:35]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:58:35] Sleep 60s...
+
+[16:59:38] Сигналов: 1 | Открыто: 3/5
+[16:59:39]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[16:59:40]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[16:59:49]    price=$85943.1000 qty=0.001 notional~$85.94
+[16:59:49] BTCUSDT LONG @ $86037.19 qty=0.001
+[16:59:53]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[16:59:53] Sleep 60s...
+
+[17:00:56] Сигналов: 1 | Открыто: 3/5
+[17:00:57]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:00:58]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:01:03]    price=$85945.2000 qty=0.001 notional~$85.95
+[17:01:03] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:01:08]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:01:08] Sleep 60s...
+
+[17:02:12] Сигналов: 1 | Открыто: 3/5
+[17:02:13]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:02:15]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:02:20]    price=$85964.4000 qty=0.001 notional~$85.96
+[17:02:20] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:02:23]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:02:23] Sleep 60s...
+
+[17:03:26] Сигналов: 1 | Открыто: 3/5
+[17:03:28]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:03:29]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:03:34]    price=$86000.0000 qty=0.001 notional~$86.00
+[17:03:34] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:03:37]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:03:37] Sleep 60s...
+
+[17:04:41] Сигналов: 1 | Открыто: 3/5
+[17:04:45]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:04:47]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:04:51]    price=$85925.2000 qty=0.001 notional~$85.93
+[17:04:51] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:04:55]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:04:55] Sleep 60s...
+
+[17:05:57] Сигналов: 1 | Открыто: 3/5
+[17:05:59]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:06:00]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:06:05]    price=$85958.8000 qty=0.001 notional~$85.96
+[17:06:05] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:06:08]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:06:08] Sleep 60s...
+
+[17:07:11] Сигналов: 1 | Открыто: 3/5
+[17:07:12]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:07:14]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:07:19]    price=$85952.5000 qty=0.001 notional~$85.95
+[17:07:19] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:07:22]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:07:22] Sleep 60s...
+
+[17:08:25] Сигналов: 1 | Открыто: 3/5
+[17:08:27]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:08:30]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:08:34]    price=$85987.9000 qty=0.001 notional~$85.99
+[17:08:34] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:08:37]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:08:37] Sleep 60s...
+
+[17:09:40] Сигналов: 1 | Открыто: 3/5
+[17:09:41]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:09:43]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=5)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 436, in main
+    r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=5)
+[17:10:08] ============================================================
+[17:10:08]   BINANCE REAL PLACER — $15 MODE
+[17:10:08] ============================================================
+[17:10:09] Баланс: $31.60
+[17:10:09] Символы: ['XRPUSDT', 'LINKUSDT', 'DOGEUSDT', 'ETHUSDT', 'SOLUSDT', 'BTCUSDT', 'BNBUSDT', 'PAXGUSDT']
+[17:10:09] Notional: $25 | Плечо: 5x | Max: 5
+[17:10:09] Стоп при -10% ($28.44)
+[17:10:09] 
+[17:10:12] Сигналов: 1 | Открыто: 3/5
+[17:10:14]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:10:15]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:10:20]    price=$85972.0000 qty=0.001 notional~$85.97
+[17:10:20] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:10:23]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:10:23] Sleep 60s...
+
+[17:11:26] Сигналов: 1 | Открыто: 3/5
+[17:11:27]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:11:29]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:11:33]    price=$86083.3000 qty=0.001 notional~$86.08
+[17:11:33] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:11:37]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:11:37] Sleep 60s...
+
+[17:12:40] Сигналов: 2 | Открыто: 3/5
+[17:12:41]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:12:43]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:12:47]    price=$86074.9000 qty=0.001 notional~$86.07
+[17:12:47] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:12:51]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:12:51] ETHUSDT: уже открыта на Binance — пропуск
+[17:12:51] Sleep 60s...
+
+[17:13:53] Сигналов: 2 | Открыто: 3/5
+[17:13:55]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:13:57]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:14:01]    price=$86100.0000 qty=0.001 notional~$86.10
+[17:14:01] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:14:04]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:14:04] ETHUSDT: уже открыта на Binance — пропуск
+[17:14:04] Sleep 60s...
+
+[17:15:07] Сигналов: 2 | Открыто: 3/5
+[17:15:08]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:15:10]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:15:15]    price=$86073.1000 qty=0.001 notional~$86.07
+[17:15:15] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:15:18]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:15:18] ETHUSDT: уже открыта на Binance — пропуск
+[17:15:18] Sleep 60s...
+
+[17:16:21] Сигналов: 2 | Открыто: 3/5
+[17:16:22]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:16:24]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:16:28]    price=$86066.0000 qty=0.001 notional~$86.07
+[17:16:28] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:16:31]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:16:31] ETHUSDT: уже открыта на Binance — пропуск
+[17:16:31] Sleep 60s...
+
+[17:17:34] Сигналов: 2 | Открыто: 3/5
+[17:17:35]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:17:37]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:17:41]    price=$86062.9000 qty=0.001 notional~$86.06
+[17:17:41] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:17:45]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:17:45] ETHUSDT: уже открыта на Binance — пропуск
+[17:17:45] Sleep 60s...
+
+[17:18:47] Сигналов: 2 | Открыто: 3/5
+[17:18:49]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:18:50]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:18:55]    price=$86040.9000 qty=0.001 notional~$86.04
+[17:18:55] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:18:58]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:18:58] ETHUSDT: уже открыта на Binance — пропуск
+[17:18:58] Sleep 60s...
+
+[17:20:01] Сигналов: 2 | Открыто: 3/5
+[17:20:02]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:20:04]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:20:09]    price=$86027.0000 qty=0.001 notional~$86.03
+[17:20:09] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:20:12]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:20:12] ETHUSDT: уже открыта на Binance — пропуск
+[17:20:12] Sleep 60s...
+
+[17:21:15] Сигналов: 2 | Открыто: 3/5
+[17:21:16]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:21:17]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:21:22]    price=$86049.1000 qty=0.001 notional~$86.05
+[17:21:22] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:21:25]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:21:25] ETHUSDT: уже открыта на Binance — пропуск
+[17:21:25] Sleep 60s...
+
+[17:22:28] Сигналов: 2 | Открыто: 3/5
+[17:22:29]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:22:31]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:22:35]    price=$86081.8000 qty=0.001 notional~$86.08
+[17:22:35] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:22:38]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:22:38] ETHUSDT: уже открыта на Binance — пропуск
+[17:22:38] Sleep 60s...
+
+[17:23:41] Сигналов: 2 | Открыто: 3/5
+[17:23:43]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:23:44]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:23:49]    price=$86081.7000 qty=0.001 notional~$86.08
+[17:23:49] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:23:53]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:23:53] ETHUSDT: уже открыта на Binance — пропуск
+[17:23:53] Sleep 60s...
+
+[17:24:56] Сигналов: 2 | Открыто: 3/5
+[17:24:57]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:24:59]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:25:03]    price=$86055.9000 qty=0.001 notional~$86.06
+[17:25:03] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:25:07]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:25:07] ETHUSDT: уже открыта на Binance — пропуск
+[17:25:07] Sleep 60s...
+
+[17:26:10] Сигналов: 2 | Открыто: 3/5
+[17:26:11]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:26:12]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:26:17]    price=$85979.4000 qty=0.001 notional~$85.98
+[17:26:17] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:26:20]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:26:20] ETHUSDT: уже открыта на Binance — пропуск
+[17:26:20] Sleep 60s...
+
+[17:27:23] Сигналов: 2 | Открыто: 3/5
+[17:27:24]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:27:26]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:27:31]    price=$86035.7000 qty=0.001 notional~$86.04
+[17:27:31] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:27:34]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:27:34] ETHUSDT: уже открыта на Binance — пропуск
+[17:27:34] Sleep 60s...
+
+[17:28:37] Сигналов: 2 | Открыто: 3/5
+[17:28:39]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:28:40]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:28:45]    price=$86059.0000 qty=0.001 notional~$86.06
+[17:28:45] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:28:48]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:28:48] ETHUSDT: уже открыта на Binance — пропуск
+[17:28:48] Sleep 60s...
+
+[17:29:51] Сигналов: 2 | Открыто: 3/5
+[17:29:52]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:29:54]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:30:00]    price=$86092.8000 qty=0.001 notional~$86.09
+[17:30:00] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:30:03]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:30:03] ETHUSDT: уже открыта на Binance — пропуск
+[17:30:03] Sleep 60s...
+
+[17:31:06] Сигналов: 2 | Открыто: 3/5
+[17:31:11]    [Бал: $31.60 | Маржа/поз: $5.00 | Можем открыть: 4]
+[17:31:12]    [Открыто на Binance: ['ETHUSDT', 'SOLUSDT', 'BNBUSDT']]
+[17:31:17]    price=$86075.7000 qty=0.001 notional~$86.08
+[17:31:17] BTCUSDT LONG @ $86037.19 qty=0.001
+[17:31:20]    market err: {"code":-2019,"msg":"Margin is insufficient."}
+[17:31:20] ETHUSDT: уже открыта на Binance — пропуск
+[17:31:20] Sleep 60s...
+
