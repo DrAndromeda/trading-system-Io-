@@ -27183,3 +27183,139 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fa
 2026-10-07 04:51:59 INFO активных: 4 | ордеров: 8 | stale: 0
 2026-10-07 04:52:32 INFO активных: 4 | ордеров: 8 | stale: 0
 2026-10-07 04:53:05 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:53:39 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:54:12 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:54:45 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:55:21 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:55:54 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:56:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:57:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:57:33 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:58:06 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:58:39 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:59:12 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 04:59:45 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:00:18 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:00:51 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:01:24 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:01:57 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:02:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:03:07 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791324181095&recvWindow=5000&signature=c335234701b371d00adacbea245662c545cbb547f2a93c21fd4c1c9eb4956c4e
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791324181095&recvWindow=5000&signature=c335234701b371d00adacbea245662c545cbb547f2a93c21fd4c1c9eb4956c4e
+2026-10-07 05:03:40 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:04:13 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:04:46 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:05:19 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:05:57 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791324350846&recvWindow=5000&signature=33e91e67714d6775dacc4561c07b307273c6f034ff3fd154c9478d2ccdbe4552
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 50, in run_once
+    orders = get_open_algo_orders()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 66, in get_open_algo_orders
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791324350846&recvWindow=5000&signature=33e91e67714d6775dacc4561c07b307273c6f034ff3fd154c9478d2ccdbe4552
+2026-10-07 05:06:30 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:07:03 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:07:35 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:08:08 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:08:41 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:09:15 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:09:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:10:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:10:53 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:11:26 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:11:59 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:12:34 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791324749827&recvWindow=5000&signature=b599529470c02641d04f6d19d3481c070225432a130adf70a8f6a8161119a5ce
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791324749827&recvWindow=5000&signature=b599529470c02641d04f6d19d3481c070225432a130adf70a8f6a8161119a5ce
+2026-10-07 05:13:07 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:13:41 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:14:14 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:14:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:15:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:15:53 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:16:26 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:16:59 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:17:32 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:18:04 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:18:37 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:19:10 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:19:43 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:20:16 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:20:49 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:21:22 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:21:55 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:22:28 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:23:01 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:23:34 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:24:07 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:24:40 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:25:13 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:25:46 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:26:19 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:26:52 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:27:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:28:04 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:28:45 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791325716298&recvWindow=5000&signature=05cc1a2bdf50cd4199f4b4e9dc60f454f33ab43ad7510e35401d6d8290c94df4
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 50, in run_once
+    orders = get_open_algo_orders()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 66, in get_open_algo_orders
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791325716298&recvWindow=5000&signature=05cc1a2bdf50cd4199f4b4e9dc60f454f33ab43ad7510e35401d6d8290c94df4
+2026-10-07 05:29:18 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:29:51 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:30:24 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:30:57 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:31:32 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:32:05 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:32:41 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:33:15 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:33:48 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:34:21 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:34:54 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:35:27 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:36:00 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:36:33 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:37:06 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:37:39 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:38:12 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:38:47 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:39:20 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:39:53 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:40:26 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:40:59 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:41:31 INFO активных: 4 | ордеров: 8 | stale: 0
+2026-10-07 05:42:04 INFO активных: 4 | ордеров: 8 | stale: 0
