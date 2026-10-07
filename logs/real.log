@@ -108186,3 +108186,454 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', po
 [12:45:34]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
 [12:45:35] Sleep 60s...
 
+[12:46:42] Сигналов: 0 | Открыто: 0/5
+[12:46:44]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:46:45] Sleep 60s...
+
+[12:47:51] Сигналов: 0 | Открыто: 0/5
+[12:47:57]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[12:48:07] Sleep 60s...
+
+[12:49:11] Сигналов: 0 | Открыто: 0/5
+[12:49:14]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:49:16] Sleep 60s...
+
+[12:50:26] Сигналов: 0 | Открыто: 0/5
+[12:50:27]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 905, in _error_catcher
+    yield
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 1430, in read_chunked
+    self._update_chunk_length()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 1343, in _update_chunk_length
+    line = self._fp.fp.readline()  # type: ignore[union-attr]
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 1260, in stream
+    yield from self.read_chunked(amt, decode_content=decode_content)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 1407, in read_chunked
+    with self._error_catcher():
+         ~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/response.py", line 910, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.") from e  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 387, in main
+    open_positions = get_open_positions(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 73, in get_open_positions
+    r = signed("GET", "/fapi/v2/positionRisk", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 827, in send
+    r.content
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1042, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 943, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out.
+[12:50:47] ============================================================
+[12:50:47]   BINANCE REAL PLACER — $15 MODE
+[12:50:47] ============================================================
+[12:50:50] Баланс: $28.73
+[12:50:50] Символы: ['XRPUSDT', 'LINKUSDT', 'DOGEUSDT', 'ETHUSDT', 'SOLUSDT', 'BTCUSDT', 'BNBUSDT', 'PAXGUSDT']
+[12:50:50] Notional: $25 | Плечо: 5x | Max: 5
+[12:50:50] Стоп при -10% ($25.86)
+[12:50:50] 
+[12:50:57] Сигналов: 0 | Открыто: 0/5
+[12:51:02]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[12:51:04] Sleep 60s...
+
+[12:52:07] Сигналов: 0 | Открыто: 0/5
+[12:52:09]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:52:12] Sleep 60s...
+
+[12:53:24] Сигналов: 0 | Открыто: 0/5
+[12:53:25]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:53:27] Sleep 60s...
+
+[12:54:31] Сигналов: 0 | Открыто: 0/5
+[12:54:34]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 387, in main
+    open_positions = get_open_positions(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 73, in get_open_positions
+    r = signed("GET", "/fapi/v2/positionRisk", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10)
+[12:54:48] ============================================================
+[12:54:48]   BINANCE REAL PLACER — $15 MODE
+[12:54:48] ============================================================
+[12:54:51] Баланс: $28.73
+[12:54:51] Символы: ['XRPUSDT', 'LINKUSDT', 'DOGEUSDT', 'ETHUSDT', 'SOLUSDT', 'BTCUSDT', 'BNBUSDT', 'PAXGUSDT']
+[12:54:51] Notional: $25 | Плечо: 5x | Max: 5
+[12:54:51] Стоп при -10% ($25.86)
+[12:54:51] 
+[12:55:00] Сигналов: 0 | Открыто: 0/5
+[12:55:02]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:55:05] Sleep 60s...
+
+[12:56:11] Сигналов: 0 | Открыто: 0/5
+[12:56:12]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:56:18] Sleep 60s...
+
+[12:57:23] Сигналов: 0 | Открыто: 0/5
+[12:57:24]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:57:29] Sleep 60s...
+
+[12:58:35] Сигналов: 0 | Открыто: 0/5
+[12:58:37]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:58:40] Sleep 60s...
+
+[12:59:44] Сигналов: 0 | Открыто: 0/5
+[12:59:45]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[12:59:49] Sleep 60s...
+
+[13:00:54] Сигналов: 0 | Открыто: 0/5
+[13:00:59]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:01:13] Sleep 60s...
+
+[13:02:18] Сигналов: 0 | Открыто: 0/5
+[13:02:20]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:02:22] Sleep 60s...
+
+[13:03:25] Сигналов: 0 | Открыто: 0/5
+[13:03:26]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:03:28] Sleep 60s...
+
+[13:04:41] Сигналов: 0 | Открыто: 0/5
+[13:04:43]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:04:44] Sleep 60s...
+
+[13:05:49] Сигналов: 0 | Открыто: 0/5
+[13:05:52]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:05:53] Sleep 60s...
+
+[13:06:58] Сигналов: 0 | Открыто: 0/5
+[13:07:03]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[13:07:05] Sleep 60s...
+
+[13:08:08] Сигналов: 0 | Открыто: 0/5
+[13:08:11]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:08:13] Sleep 60s...
+
+[13:09:18] Сигналов: 0 | Открыто: 0/5
+[13:09:20]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:09:22] Sleep 60s...
+
+[13:10:26] Сигналов: 0 | Открыто: 0/5
+[13:10:28]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:10:32] Sleep 60s...
+
+[13:11:43] Сигналов: 0 | Открыто: 0/5
+[13:11:44]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:11:48] Sleep 60s...
+
+[13:12:51] Сигналов: 0 | Открыто: 0/5
+[13:13:00]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:13:02] Sleep 60s...
+
+[13:14:07] Сигналов: 0 | Открыто: 0/5
+[13:14:09]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:14:11] Sleep 60s...
+
+[13:15:14] Сигналов: 0 | Открыто: 0/5
+[13:15:16]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:15:18] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 323, in main
+    cur_bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=10)
+[13:16:52] ============================================================
+[13:16:52]   BINANCE REAL PLACER — $15 MODE
+[13:16:52] ============================================================
+[13:16:54] Баланс: $28.73
+[13:16:54] Символы: ['XRPUSDT', 'LINKUSDT', 'DOGEUSDT', 'ETHUSDT', 'SOLUSDT', 'BTCUSDT', 'BNBUSDT', 'PAXGUSDT']
+[13:16:54] Notional: $25 | Плечо: 5x | Max: 5
+[13:16:54] Стоп при -10% ($25.86)
+[13:16:54] 
+[13:16:59] Сигналов: 0 | Открыто: 0/5
+[13:17:02]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:17:04] Sleep 60s...
+
+[13:18:13] Сигналов: 0 | Открыто: 0/5
+[13:18:18]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[13:18:20] Sleep 60s...
+
+[13:19:27] Сигналов: 0 | Открыто: 0/5
+[13:19:30]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:19:33] Sleep 60s...
+
+[13:20:41] Сигналов: 0 | Открыто: 0/5
+[13:20:48]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[13:20:51] Sleep 60s...
+
+[13:21:57] Сигналов: 0 | Открыто: 0/5
+[13:21:59]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:22:05] Sleep 60s...
+
+[13:23:10] Сигналов: 0 | Открыто: 0/5
+[13:23:15]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:23:18] Sleep 60s...
+
+[13:24:22] Сигналов: 0 | Открыто: 0/5
+[13:24:28]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[13:24:32] Sleep 60s...
+
+[13:25:35] Сигналов: 0 | Открыто: 0/5
+[13:25:38]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:25:40] Sleep 60s...
+
+[13:26:43] Сигналов: 0 | Открыто: 0/5
+[13:26:45]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:26:47] Sleep 60s...
+
+[13:27:52] Сигналов: 0 | Открыто: 0/5
+[13:27:55]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:27:56] Sleep 60s...
+
+[13:29:01] Сигналов: 0 | Открыто: 0/5
+[13:29:03]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:29:05] Sleep 60s...
+
+[13:30:11] Сигналов: 0 | Открыто: 0/5
+[13:30:15]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:30:17] Sleep 60s...
+
+[13:31:20] Сигналов: 0 | Открыто: 0/5
+[13:31:22]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:31:23] Sleep 60s...
+
+[13:32:29] Сигналов: 0 | Открыто: 0/5
+[13:32:30]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:32:38] Sleep 60s...
+
+[13:33:43] Сигналов: 0 | Открыто: 0/5
+[13:33:47]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:33:50] Sleep 60s...
+
+[13:34:57] Сигналов: 0 | Открыто: 0/5
+[13:35:01]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:35:04] Sleep 60s...
+
+[13:36:11] Сигналов: 0 | Открыто: 0/5
+[13:36:13]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:36:18] Sleep 60s...
+
+[13:37:23] Сигналов: 0 | Открыто: 0/5
+[13:37:24]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:37:37] Sleep 60s...
+
+[13:38:43] Сигналов: 0 | Открыто: 0/5
+[13:38:45]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:38:48] Sleep 60s...
+
+[13:39:52] Сигналов: 0 | Открыто: 0/5
+[13:40:00]    [Бал: $0.00 | Маржа/поз: $5.00 | Можем открыть: 0]
+[13:40:06] Sleep 60s...
+
+[13:41:09] Сигналов: 0 | Открыто: 0/5
+[13:41:11]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:41:13] Sleep 60s...
+
+[13:42:21] Сигналов: 0 | Открыто: 0/5
+[13:42:23]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:42:24] Sleep 60s...
+
+[13:43:29] Сигналов: 0 | Открыто: 0/5
+[13:43:31]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:43:34] Sleep 60s...
+
+[13:44:43] Сигналов: 0 | Открыто: 0/5
+[13:44:45]    [Бал: $28.73 | Маржа/поз: $5.00 | Можем открыть: 4]
+[13:44:50] Sleep 60s...
+
