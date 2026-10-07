@@ -2954,21 +2954,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 4896,
-  "positions": {
-    "SOLUSDT": {
-      "symbol": "SOLUSDT",
-      "entry": 121.47,
-      "signal": "LONG",
-      "stop": 120.105,
-      "initial_stop": 120.105,
-      "take": 124.8825,
-      "size": 73.260073,
-      "entry_ts": "2026-10-06T15:27:17.528049+00:00",
-      "confidence": 91,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 4908,
+  "positions": {},
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -4214,6 +4201,22 @@
       "exit_price": 2692.004286,
       "exit_reason": "STOP",
       "pnl_pct": -0.77
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 121.47,
+      "signal": "LONG",
+      "stop": 120.105,
+      "initial_stop": 120.105,
+      "take": 124.8825,
+      "size": 73.260073,
+      "entry_ts": "2026-10-06T15:27:17.528049+00:00",
+      "confidence": 91,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-07T01:24:20.497800+00:00",
+      "exit_price": 120.105,
+      "exit_reason": "STOP",
+      "pnl_pct": -1.12
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
