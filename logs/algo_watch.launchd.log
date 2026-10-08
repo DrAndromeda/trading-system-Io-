@@ -37096,3 +37096,178 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fa
 2026-10-09 02:24:04 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-09 02:24:34 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-09 02:25:05 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:25:35 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:26:06 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:26:36 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:27:07 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:27:38 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:28:08 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:28:39 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:29:09 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:29:40 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:30:10 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:30:41 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:31:12 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:31:42 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:32:13 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:32:43 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:33:14 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:33:44 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:34:15 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:35:14 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791488085670&recvWindow=5000&signature=58b8cf0056914e02f67070c7881ab39b442301d38eff28a8f766105b380a73ab
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791488085670&recvWindow=5000&signature=58b8cf0056914e02f67070c7881ab39b442301d38eff28a8f766105b380a73ab
+2026-10-09 02:35:45 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:36:15 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:36:46 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:37:16 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:37:47 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:38:18 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:38:48 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:39:19 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:39:49 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:40:20 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:40:50 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:41:21 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:41:51 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:42:22 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:42:52 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:43:23 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:43:54 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:44:24 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:44:55 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:45:25 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:45:56 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:46:26 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:46:57 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:47:27 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:47:58 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:48:29 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:48:59 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:49:30 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:50:00 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:50:31 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:51:01 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:52:01 ERROR [watch] ошибка: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791489091925&recvWindow=5000&signature=783ad29741dfb5276b251de96eefc5098f993d0ab9223d56cc9b46397800d93c (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791489091925&recvWindow=5000&signature=783ad29741dfb5276b251de96eefc5098f993d0ab9223d56cc9b46397800d93c (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 48, in get_open_positions
+    r = signed("GET", "/fapi/v2/positionRisk")
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 44, in signed
+    return requests.request(method, url, headers=headers, timeout=15)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791489091925&recvWindow=5000&signature=783ad29741dfb5276b251de96eefc5098f993d0ab9223d56cc9b46397800d93c (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-10-09 02:52:32 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:53:03 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:53:33 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:54:04 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:54:34 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:55:05 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:55:35 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:56:06 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:56:37 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:57:07 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:57:38 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:58:08 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:58:39 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:59:09 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 02:59:40 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:00:10 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:00:41 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:01:12 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:01:42 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:02:13 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:02:43 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:03:14 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:03:44 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:04:15 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:04:45 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:05:16 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:05:46 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:06:17 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:06:47 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:07:18 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:07:48 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-09 03:08:19 INFO активных: 0 | ордеров: 0 | stale: 0
