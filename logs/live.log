@@ -72046,3 +72046,115 @@ Python(2463) MallocStackLogging: can't turn off malloc stack logging because it 
 [22:37:40]     SOLUSDT: WAIT         conf=52% RSI=65.3/52.0/47.2/22.6
 [22:37:45]     PAXGUSDT: WAIT         conf=59% RSI=57.0/58.2/54.1/42.0
 Python(4670) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(4671) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(4673) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[22:37:46] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[22:37:46] Sleep 180s...
+
+[22:40:51]     BTCUSDT: WAIT         conf=68% RSI=67.2/62.8/61.9/45.3
+[22:40:56]     ETHUSDT: WAIT         conf=44% RSI=76.3/63.1/61.2/32.0
+[22:41:01]     XRPUSDT: WAIT         conf=44% RSI=77.6/57.3/52.7/27.9
+[22:41:06]     BNBUSDT: WAIT         conf=68% RSI=66.0/60.5/61.1/40.7
+[22:41:11]     LINKUSDT: OVERBOUGHT   conf=58% RSI=84.4/62.6/61.7/43.4
+[22:41:16]     SOLUSDT: WAIT         conf=45% RSI=77.5/58.6/51.0/24.8
+[22:41:21]     PAXGUSDT: WAIT         conf=59% RSI=58.9/59.3/54.8/42.1
+[22:41:21] Sleep 180s...
+
+[22:44:26]     BTCUSDT: WAIT         conf=68% RSI=66.5/62.4/61.7/45.3
+[22:44:31]     ETHUSDT: WAIT         conf=44% RSI=75.0/62.0/60.4/31.7
+[22:44:36]     XRPUSDT: OVERBOUGHT   conf=44% RSI=78.8/58.3/53.4/28.3
+[22:44:41]     BNBUSDT: WAIT         conf=68% RSI=68.3/61.6/61.5/40.9
+[22:44:46]     LINKUSDT: OVERBOUGHT   conf=58% RSI=84.6/62.7/61.7/43.4
+[22:44:51]     SOLUSDT: WAIT         conf=45% RSI=75.4/57.1/50.1/24.2
+[22:44:56]     PAXGUSDT: WAIT         conf=59% RSI=55.0/57.2/53.6/41.9
+[22:44:56] Sleep 180s...
+
+[22:48:01]     BTCUSDT: OVERBOUGHT   conf=56% RSI=80.0/63.2/62.1/45.4
+[22:48:06]     ETHUSDT: OVERBOUGHT   conf=39% RSI=79.9/61.8/60.3/31.6
+[22:48:11]     XRPUSDT: OVERBOUGHT   conf=39% RSI=86.0/58.6/53.6/28.5
+[22:48:16]     BNBUSDT: WAIT         conf=56% RSI=76.1/61.3/61.3/40.8
+[22:48:22]     LINKUSDT: OVERBOUGHT   conf=53% RSI=86.1/63.5/62.3/43.6
+[22:48:27]     SOLUSDT: OVERBOUGHT   conf=40% RSI=87.2/58.8/51.1/24.9
+[22:48:32]     PAXGUSDT: WAIT         conf=59% RSI=51.5/58.2/54.2/42.0
+[22:48:32] Sleep 180s...
+
+[22:51:37]     BTCUSDT: OVERBOUGHT   conf=56% RSI=80.3/63.4/62.2/45.4
+[22:51:42]     ETHUSDT: OVERBOUGHT   conf=39% RSI=81.0/62.3/60.6/31.7
+[22:51:47]     XRPUSDT: OVERBOUGHT   conf=44% RSI=88.1/61.2/55.5/29.5
+[22:51:52]     BNBUSDT: WAIT         conf=56% RSI=76.9/61.8/61.6/40.9
+[22:51:57]     LINKUSDT: OVERBOUGHT   conf=58% RSI=87.0/64.9/63.2/43.9
+[22:52:02]     SOLUSDT: OVERBOUGHT   conf=45% RSI=88.4/60.1/52.0/25.4
+[22:52:07]     PAXGUSDT: WAIT         conf=59% RSI=48.0/56.7/53.3/41.9
+[22:52:07] Sleep 180s...
+
+[22:55:12]     BTCUSDT: OVERBOUGHT   conf=56% RSI=81.5/64.2/62.6/45.6
+[22:55:17]     ETHUSDT: OVERBOUGHT   conf=44% RSI=81.7/63.0/61.0/31.9
+[22:55:22]     XRPUSDT: OVERBOUGHT   conf=44% RSI=88.8/62.2/56.3/30.1
+[22:55:27]     BNBUSDT: OVERBOUGHT   conf=61% RSI=78.5/62.8/62.2/41.2
+[22:55:32]     LINKUSDT: OVERBOUGHT   conf=58% RSI=87.1/65.0/63.3/43.9
+[22:55:37]     SOLUSDT: OVERBOUGHT   conf=45% RSI=89.1/61.2/52.8/25.9
+[22:55:42]     PAXGUSDT: WAIT         conf=59% RSI=48.0/56.7/53.3/41.9
+[22:55:42] Sleep 180s...
+
+[22:58:47]     BTCUSDT: OVERBOUGHT   conf=53% RSI=89.7/72.0/67.0/47.6
+[22:58:52]     ETHUSDT: OVERBOUGHT   conf=52% RSI=84.5/66.2/63.4/33.0
+[22:58:57]     XRPUSDT: OVERBOUGHT   conf=44% RSI=91.8/67.3/60.3/32.7
+[22:59:02]     BNBUSDT: OVERBOUGHT   conf=61% RSI=83.0/66.3/64.2/42.0
+[22:59:07]     LINKUSDT: OVERBOUGHT   conf=50% RSI=89.0/68.2/65.5/44.6
+[22:59:12]     SOLUSDT: OVERBOUGHT   conf=49% RSI=92.1/66.4/56.4/28.3
+[22:59:17]     PAXGUSDT: WAIT         conf=59% RSI=52.8/58.8/54.5/42.0
+[22:59:17] Sleep 180s...
+
+[23:02:22]     BTCUSDT: WAIT         conf=52% RSI=77.0/65.9/57.9/46.9
+[23:02:27]     ETHUSDT: OVERBOUGHT   conf=43% RSI=78.3/63.4/60.9/32.5
+[23:02:32]     XRPUSDT: OVERBOUGHT   conf=43% RSI=82.4/63.2/59.0/31.4
+[23:02:37]     BNBUSDT: WAIT         conf=64% RSI=71.1/61.9/63.9/41.3
+[23:02:42]     LINKUSDT: OVERBOUGHT   conf=41% RSI=83.3/68.1/65.1/44.2
+[23:02:47]     SOLUSDT: OVERBOUGHT   conf=45% RSI=92.3/67.4/54.0/28.6
+[23:02:53]     PAXGUSDT: WAIT         conf=59% RSI=67.9/55.8/63.5/42.1
+[23:02:53] Sleep 180s...
+
+[23:05:58]     BTCUSDT: OVERBOUGHT   conf=57% RSI=81.0/67.7/58.9/47.2
+[23:06:03]     ETHUSDT: OVERBOUGHT   conf=48% RSI=81.6/64.8/61.9/32.7
+[23:06:08]     XRPUSDT: OVERBOUGHT   conf=48% RSI=85.1/64.3/59.7/31.7
+[23:06:13]     BNBUSDT: WAIT         conf=57% RSI=77.8/64.4/65.5/41.7
+[23:06:18]     LINKUSDT: OVERBOUGHT   conf=54% RSI=82.6/67.7/64.9/44.2
+[23:06:23]     SOLUSDT: OVERBOUGHT   conf=45% RSI=92.4/67.5/54.0/28.6
+[23:06:28]     PAXGUSDT: WAIT         conf=59% RSI=67.9/55.8/63.5/42.1
+[23:06:28] Sleep 180s...
+
+[23:09:33]     BTCUSDT: OVERBOUGHT   conf=57% RSI=79.0/66.8/58.4/47.1
+[23:09:38]     ETHUSDT: WAIT         conf=48% RSI=77.7/63.0/60.7/32.4
+[23:09:43]     XRPUSDT: OVERBOUGHT   conf=48% RSI=78.4/61.5/57.8/30.8
+[23:09:48]     BNBUSDT: WAIT         conf=57% RSI=73.9/63.0/64.6/41.5
+[23:09:53]     LINKUSDT: OVERBOUGHT   conf=50% RSI=83.3/68.0/65.1/44.2
+[23:09:58]     SOLUSDT: OVERBOUGHT   conf=45% RSI=86.3/64.8/52.5/27.8
+[23:10:05]     PAXGUSDT: WAIT         conf=59% RSI=60.9/52.9/61.8/41.9
+[23:10:05] Sleep 180s...
+
+[23:13:10]     BTCUSDT: OVERBOUGHT   conf=57% RSI=81.7/68.0/59.0/47.2
+[23:13:15]     ETHUSDT: OVERBOUGHT   conf=48% RSI=80.6/64.4/61.6/32.7
+[23:13:20]     XRPUSDT: OVERBOUGHT   conf=48% RSI=80.5/62.4/58.4/31.1
+[23:13:25]     BNBUSDT: WAIT         conf=57% RSI=77.8/64.4/65.5/41.7
+[23:13:30]     LINKUSDT: OVERBOUGHT   conf=50% RSI=87.0/69.9/66.3/44.5
+[23:13:35]     SOLUSDT: OVERBOUGHT   conf=49% RSI=92.1/67.0/53.6/28.4
+[23:13:40]     PAXGUSDT: WAIT         conf=59% RSI=60.9/52.9/61.8/41.9
+[23:13:40] Sleep 180s...
+
+[23:16:45]     BTCUSDT: OVERBOUGHT   conf=44% RSI=90.4/69.6/59.8/47.4
+[23:16:50]     ETHUSDT: OVERBOUGHT   conf=43% RSI=86.0/65.7/62.4/32.9
+[23:16:55]     XRPUSDT: OVERBOUGHT   conf=43% RSI=78.5/61.7/57.9/30.8
+[23:17:00]     BNBUSDT: OVERBOUGHT   conf=56% RSI=80.9/64.4/65.4/41.7
+[23:17:05]     LINKUSDT: OVERBOUGHT   conf=53% RSI=85.5/67.4/64.7/44.1
+[23:17:10]     SOLUSDT: OVERBOUGHT   conf=44% RSI=87.8/64.5/52.4/27.7
+[23:17:15]     PAXGUSDT: WAIT         conf=59% RSI=49.3/52.9/61.8/41.9
+[23:17:15] Sleep 180s...
+
+[23:20:20]     BTCUSDT: OVERBOUGHT   conf=56% RSI=85.4/67.5/58.8/47.1
+[23:20:25]     ETHUSDT: OVERBOUGHT   conf=43% RSI=82.8/64.2/61.4/32.7
+[23:20:30]     XRPUSDT: WAIT         conf=39% RSI=77.4/61.2/57.6/30.7
+[23:20:35]     BNBUSDT: OVERBOUGHT   conf=56% RSI=79.9/63.7/65.0/41.6
+[23:20:40]     LINKUSDT: OVERBOUGHT   conf=53% RSI=85.1/66.8/64.3/44.1
+[23:20:45]     SOLUSDT: OVERBOUGHT   conf=44% RSI=83.5/63.0/51.5/27.2
+[23:20:50]     PAXGUSDT: WAIT         conf=59% RSI=50.4/53.4/62.1/42.0
+Python(7029) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
