@@ -16,10 +16,10 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["XRPUSDT", "LINKUSDT", "DOGEUSDT", "ETHUSDT", "SOLUSDT", "BTCUSDT", "BNBUSDT", "PAXGUSDT"]
+ALLOWED_SYMBOLS = ["XRPUSDT","ETHUSDT","SOLUSDT","BNBUSDT","LINKUSDT","DOGEUSDT"]
 LEVERAGE = 5
-NOTIONAL_PER_TRADE_BASE = 25   # при балансе < $50
-NOTIONAL_PER_TRADE_BIG = 50    # при балансе >= $50
+NOTIONAL_PER_TRADE_BASE = 30   # при балансе < $50
+NOTIONAL_PER_TRADE_BIG = 60    # при балансе >= $50
 # NOTIONAL_PER_TRADE выбирается в рантайме
 POLL_SEC = 60
 STOP_LOSS_PCT = 0.10
@@ -35,7 +35,7 @@ COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
 REENTRY_COOLDOWN_H = 1     # не переоткрывать символ 1 час после стопа
 REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
-MAX_POSITIONS = 5
+MAX_POSITIONS = 2
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)

@@ -18,13 +18,13 @@ SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT", "P
 TIMEFRAMES = ["15m", "1h", "4h", "6h", "12h", "1d", "3d", "1w", "1M"]
 RR = 2.5
 SL_ATR = 3.0
-CAPITAL = 10000.0
-RISK_PCT = 1.0
-MAX_POSITIONS = 5
-MAX_NOTIONAL_PER_TRADE = 15000
+CAPITAL = 30.0
+RISK_PCT = 3.0
+MAX_POSITIONS = 2
+MAX_NOTIONAL_PER_TRADE = 60
 POLL_SEC = 180
 PUSH_EVERY_N = 12
-MIN_CONFIDENCE = 75
+MIN_CONFIDENCE = 45
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
@@ -126,10 +126,10 @@ def analyze_tf(df, tf_name):
     rsi_rising = last["rsi"] > prev_rsi
     atr_ok = last["atr_pct"] < 3.0
     volume_ok = last["volume"] > last["vol_sma20"]
-    bullish = trend_up and above_sma and rsi_ok
+    bullish = trend_up and above_sma
     if bullish and rsi_rising and volume_ok: sig = "STRONG"
     elif bullish: sig = "WEAK"
-    elif last["rsi"] > ob: sig = "OVERBOUGHT"
+    elif last["rsi"] > max(ob, 90): sig = "OVERBOUGHT"
     elif last["rsi"] < 30: sig = "OVERSOLD"
     else: sig = "WAIT"
     return {"signal": sig, "price": float(last["close"]),
@@ -186,11 +186,11 @@ def compute_mtf_signal(ex, sym):
     if funding * 3 * 365 * 100 > 10: conf += 3
 
     critical = [a15, a1h, a4h, a1d]
-    all_bullish = all(a["signal"] in ("STRONG","WEAK") for a in critical)
+    all_bullish = sum(1 for a in critical if a["signal"] in ("STRONG","WEAK")) >= 3
     all_bearish = all((not a["trend_up"]) and (not a["above_sma"]) for a in critical)
 
     if all_bullish and conf >= MIN_CONFIDENCE: signal = "LONG"
-    elif all_bullish and conf >= 60: signal = "WEAK_LONG"
+    elif all_bullish and conf >= 45: signal = "WEAK_LONG"
     elif all_bearish and conf >= MIN_CONFIDENCE: signal = "SHORT"
     elif all_bearish and conf >= 60: signal = "WEAK_SHORT"
     elif a15["signal"] == "OVERBOUGHT": signal = "OVERBOUGHT"
