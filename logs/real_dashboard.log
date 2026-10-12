@@ -1497,3 +1497,13 @@ err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceede
 [14:45:21 UTC] bal=$27.7704 pos=2 upnl=$-1.1513 closed=85 wr=21.2% total_pnl=$-7.0689
 [14:46:10 UTC] bal=$27.7704 pos=2 upnl=$-1.2712 closed=85 wr=21.2% total_pnl=$-7.0689
 [14:46:58 UTC] bal=$27.7704 pos=2 upnl=$-1.3281 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:47:47 UTC] bal=$27.7704 pos=2 upnl=$-1.2956 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:48:35 UTC] bal=$27.7704 pos=2 upnl=$-1.4238 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:49:24 UTC] bal=$27.7704 pos=2 upnl=$-1.4327 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:50:13 UTC] bal=$27.7704 pos=2 upnl=$-1.4597 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:51:02 UTC] bal=$27.7704 pos=2 upnl=$-1.4490 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:51:50 UTC] bal=$27.7704 pos=2 upnl=$-1.3057 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:52:39 UTC] bal=$27.7704 pos=2 upnl=$-1.2705 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:53:44 UTC] bal=$27.7704 pos=2 upnl=$-1.2717 closed=85 wr=21.2% total_pnl=$-6.9413
+[14:54:33 UTC] bal=$27.7704 pos=2 upnl=$-1.2087 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:55:22 UTC] bal=$27.7704 pos=2 upnl=$-1.2488 closed=85 wr=21.2% total_pnl=$-7.0689

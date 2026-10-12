@@ -52124,3 +52124,30 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 2026-10-12 21:46:18 INFO активных: 2 | ордеров: 4 | stale: 0
 2026-10-12 21:46:49 INFO активных: 2 | ордеров: 4 | stale: 0
 2026-10-12 21:47:19 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:47:50 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:48:20 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:48:51 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:49:21 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:49:52 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:50:23 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:50:53 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:51:24 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:51:54 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:52:25 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:52:56 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:53:32 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791816806263&recvWindow=5000&signature=75cd51b14adf125a43ab53e8eb16a6601d63042c52d528d2cee212298f8ec9b6
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791816806263&recvWindow=5000&signature=75cd51b14adf125a43ab53e8eb16a6601d63042c52d528d2cee212298f8ec9b6
+2026-10-12 21:54:02 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:54:33 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 21:55:04 INFO активных: 2 | ордеров: 4 | stale: 0
