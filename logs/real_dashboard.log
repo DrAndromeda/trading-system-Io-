@@ -1245,3 +1245,159 @@ err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboar
 [11:07:04 UTC] bal=$28.6718 pos=2 upnl=$-0.8204 closed=84 wr=21.4% total_pnl=$-6.1680
 [11:07:53 UTC] bal=$28.6718 pos=2 upnl=$-0.7671 closed=84 wr=21.4% total_pnl=$-6.1680
 [11:08:42 UTC] bal=$28.6718 pos=2 upnl=$-0.7810 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:09:31 UTC] bal=$28.6718 pos=2 upnl=$-0.7506 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:10:20 UTC] bal=$28.6718 pos=2 upnl=$-0.7232 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:11:09 UTC] bal=$28.6718 pos=2 upnl=$-0.7932 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:11:58 UTC] bal=$28.6718 pos=2 upnl=$-0.7906 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:12:46 UTC] bal=$28.6718 pos=2 upnl=$-0.7601 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:13:35 UTC] bal=$28.6718 pos=2 upnl=$-0.7571 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:14:23 UTC] bal=$28.6718 pos=2 upnl=$-0.7815 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:15:12 UTC] bal=$28.6718 pos=2 upnl=$-0.7899 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:16:01 UTC] bal=$28.6718 pos=2 upnl=$-0.7681 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:16:49 UTC] bal=$28.6718 pos=2 upnl=$-0.7530 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:17:38 UTC] bal=$28.6718 pos=2 upnl=$-0.8028 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:18:27 UTC] bal=$28.6718 pos=2 upnl=$-0.7746 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:19:16 UTC] bal=$28.6718 pos=2 upnl=$-0.7708 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:20:04 UTC] bal=$28.6718 pos=2 upnl=$-0.7772 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[11:24:57 UTC] bal=$28.6718 pos=2 upnl=$-0.8484 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:25:46 UTC] bal=$28.6718 pos=2 upnl=$-0.8444 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:26:34 UTC] bal=$28.6718 pos=2 upnl=$-0.7951 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:27:23 UTC] bal=$28.6718 pos=2 upnl=$-0.8261 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:28:18 UTC] bal=$28.6718 pos=2 upnl=$-0.8136 closed=84 wr=21.4% total_pnl=$-5.4616
+[11:29:07 UTC] bal=$28.6718 pos=2 upnl=$-0.7716 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:29:56 UTC] bal=$28.6718 pos=2 upnl=$-0.7342 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:30:45 UTC] bal=$28.6718 pos=2 upnl=$-0.7631 closed=84 wr=21.4% total_pnl=$-6.1680
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791804675124&recvWindow=5000&signature=dc4ae0859de4fb1a397560cb44fa18633258160ab4899943910d95101cc3038d (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791804735146&recvWindow=5000&signature=dd0f7c39f1d7e17e405253e384842ddd2b0b544515a28fe55ac85562af5b0ef1 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[11:33:33 UTC] bal=$28.6718 pos=2 upnl=$-0.7724 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:34:22 UTC] bal=$28.6718 pos=2 upnl=$-0.8185 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:35:11 UTC] bal=$28.6718 pos=2 upnl=$-0.8315 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:36:00 UTC] bal=$28.6718 pos=2 upnl=$-0.7922 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:36:48 UTC] bal=$28.6718 pos=2 upnl=$-0.7709 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:37:37 UTC] bal=$28.6718 pos=2 upnl=$-0.8201 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:38:25 UTC] bal=$28.6718 pos=2 upnl=$-0.8881 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:39:14 UTC] bal=$28.6718 pos=2 upnl=$-0.8926 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:40:03 UTC] bal=$28.6718 pos=2 upnl=$-0.9027 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:40:51 UTC] bal=$28.6718 pos=2 upnl=$-0.9222 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:41:40 UTC] bal=$28.6718 pos=2 upnl=$-0.9341 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:42:29 UTC] bal=$28.6718 pos=2 upnl=$-0.9228 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:47:07 UTC] bal=$28.6718 pos=2 upnl=$-0.9360 closed=84 wr=21.4% total_pnl=$-6.1549
+[11:47:55 UTC] bal=$28.6718 pos=2 upnl=$-1.0184 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:48:44 UTC] bal=$28.6718 pos=2 upnl=$-0.9855 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:49:32 UTC] bal=$28.6718 pos=2 upnl=$-1.0175 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:50:21 UTC] bal=$28.6718 pos=2 upnl=$-1.0355 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[11:56:54 UTC] bal=$28.6718 pos=2 upnl=$-0.8260 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:57:43 UTC] bal=$28.6718 pos=2 upnl=$-0.8021 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:58:32 UTC] bal=$28.6718 pos=2 upnl=$-0.8424 closed=84 wr=21.4% total_pnl=$-6.1680
+[11:59:20 UTC] bal=$28.6718 pos=2 upnl=$-0.8702 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:00:09 UTC] bal=$28.6718 pos=2 upnl=$-0.8741 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:00:58 UTC] bal=$28.6718 pos=2 upnl=$-0.9107 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:01:47 UTC] bal=$28.6718 pos=2 upnl=$-0.9134 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:02:35 UTC] bal=$28.6718 pos=2 upnl=$-0.8963 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:03:25 UTC] bal=$28.6718 pos=2 upnl=$-0.9036 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:04:13 UTC] bal=$28.6718 pos=2 upnl=$-0.9516 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:05:02 UTC] bal=$28.6718 pos=2 upnl=$-0.9622 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:05:50 UTC] bal=$28.6718 pos=2 upnl=$-0.9166 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:06:39 UTC] bal=$28.6718 pos=2 upnl=$-0.9036 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:07:28 UTC] bal=$28.6718 pos=2 upnl=$-0.9030 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:08:16 UTC] bal=$28.6718 pos=2 upnl=$-0.9650 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:09:05 UTC] bal=$28.6718 pos=2 upnl=$-0.9154 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:09:54 UTC] bal=$28.6718 pos=2 upnl=$-0.9245 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[12:13:57 UTC] bal=$28.6718 pos=2 upnl=$-0.8504 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:14:46 UTC] bal=$28.6718 pos=2 upnl=$-0.8067 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:15:34 UTC] bal=$28.6718 pos=2 upnl=$-0.8363 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:16:23 UTC] bal=$28.6718 pos=2 upnl=$-0.8664 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:17:12 UTC] bal=$28.6718 pos=2 upnl=$-0.8928 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:18:00 UTC] bal=$28.6718 pos=2 upnl=$-0.8836 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:18:50 UTC] bal=$28.6718 pos=2 upnl=$-0.8860 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:19:38 UTC] bal=$28.6718 pos=2 upnl=$-0.9243 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[12:22:33 UTC] bal=$28.6718 pos=2 upnl=$-1.0783 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791807930923&recvWindow=5000&signature=ff4f456d601461d7662635a8fd1ab512af4e29175e6b317f56baf73f72a60b37 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[12:28:56 UTC] bal=$28.6718 pos=2 upnl=$-1.1086 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:29:45 UTC] bal=$28.6718 pos=2 upnl=$-1.1481 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:30:33 UTC] bal=$28.6718 pos=2 upnl=$-1.1369 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[12:36:14 UTC] bal=$28.6718 pos=2 upnl=$-1.4695 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[12:47:35 UTC] bal=$28.6718 pos=2 upnl=$-1.4741 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:48:24 UTC] bal=$28.6718 pos=2 upnl=$-1.4647 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:49:12 UTC] bal=$28.6718 pos=2 upnl=$-1.4502 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:50:01 UTC] bal=$28.6718 pos=2 upnl=$-1.4461 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:50:50 UTC] bal=$28.6718 pos=2 upnl=$-1.5158 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:51:38 UTC] bal=$28.6718 pos=2 upnl=$-1.4740 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:52:27 UTC] bal=$28.6718 pos=2 upnl=$-1.4905 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:53:15 UTC] bal=$28.6718 pos=2 upnl=$-1.5405 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:54:03 UTC] bal=$28.6718 pos=2 upnl=$-1.5658 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:54:51 UTC] bal=$28.6718 pos=2 upnl=$-1.6063 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:55:40 UTC] bal=$28.6718 pos=2 upnl=$-1.7612 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:56:28 UTC] bal=$28.6718 pos=2 upnl=$-1.6857 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:57:18 UTC] bal=$28.6718 pos=2 upnl=$-1.6452 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:58:06 UTC] bal=$28.6718 pos=2 upnl=$-1.6927 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:58:54 UTC] bal=$28.6718 pos=2 upnl=$-1.7296 closed=84 wr=21.4% total_pnl=$-6.1680
+[12:59:43 UTC] bal=$28.6718 pos=2 upnl=$-1.7082 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:00:31 UTC] bal=$28.6718 pos=2 upnl=$-1.6985 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:01:20 UTC] bal=$28.6718 pos=2 upnl=$-1.7152 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:02:09 UTC] bal=$28.6718 pos=2 upnl=$-1.7430 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:02:57 UTC] bal=$28.6718 pos=2 upnl=$-1.6755 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:03:46 UTC] bal=$28.6718 pos=2 upnl=$-1.6650 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791810453751&recvWindow=5000&signature=a0abc82ed43d88b6cbada0b46ef0cb5b9e794c65ac8e7347a68497971205d01b (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[13:09:40 UTC] bal=$28.6718 pos=2 upnl=$-1.7583 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:10:30 UTC] bal=$28.6718 pos=2 upnl=$-1.7892 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:11:18 UTC] bal=$28.6718 pos=2 upnl=$-1.8236 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:12:07 UTC] bal=$28.6718 pos=2 upnl=$-1.8115 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:12:56 UTC] bal=$28.6718 pos=2 upnl=$-1.8445 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:13:44 UTC] bal=$28.6718 pos=2 upnl=$-1.8518 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:14:33 UTC] bal=$28.6718 pos=2 upnl=$-1.8483 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:15:22 UTC] bal=$28.6718 pos=2 upnl=$-1.9479 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:16:10 UTC] bal=$28.6718 pos=2 upnl=$-1.9141 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:16:59 UTC] bal=$28.6718 pos=2 upnl=$-1.8648 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:17:47 UTC] bal=$28.6718 pos=2 upnl=$-1.8780 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:18:36 UTC] bal=$28.6718 pos=2 upnl=$-1.9364 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:19:24 UTC] bal=$28.6718 pos=2 upnl=$-1.9636 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:20:13 UTC] bal=$28.6718 pos=2 upnl=$-2.0427 closed=84 wr=21.4% total_pnl=$-6.1680
+[13:21:02 UTC] bal=$28.6718 pos=2 upnl=$-2.0578 closed=84 wr=21.4% total_pnl=$-6.1680
