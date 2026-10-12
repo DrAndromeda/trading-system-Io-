@@ -1452,3 +1452,48 @@ err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceede
 [14:08:05 UTC] bal=$28.6718 pos=2 upnl=$-1.4593 closed=84 wr=21.4% total_pnl=$-6.1680
 [14:08:54 UTC] bal=$28.6718 pos=2 upnl=$-1.4385 closed=84 wr=21.4% total_pnl=$-6.1680
 [14:09:43 UTC] bal=$28.6718 pos=2 upnl=$-1.4232 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:10:31 UTC] bal=$28.6718 pos=2 upnl=$-1.3848 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:11:20 UTC] bal=$28.6718 pos=2 upnl=$-1.2532 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:12:09 UTC] bal=$28.6718 pos=2 upnl=$-1.4056 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:12:57 UTC] bal=$28.6718 pos=2 upnl=$-1.4213 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:13:46 UTC] bal=$28.6718 pos=2 upnl=$-1.4677 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:14:35 UTC] bal=$28.6718 pos=2 upnl=$-1.5265 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:15:23 UTC] bal=$28.6718 pos=2 upnl=$-1.5210 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:16:12 UTC] bal=$28.6718 pos=2 upnl=$-1.5297 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:17:01 UTC] bal=$28.6718 pos=2 upnl=$-1.6012 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:17:50 UTC] bal=$28.6718 pos=2 upnl=$-1.6412 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:18:39 UTC] bal=$28.6718 pos=2 upnl=$-1.7018 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:19:27 UTC] bal=$28.6718 pos=2 upnl=$-1.6637 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:20:16 UTC] bal=$28.6718 pos=2 upnl=$-1.5997 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:21:05 UTC] bal=$28.6718 pos=2 upnl=$-1.4801 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:21:53 UTC] bal=$28.6718 pos=2 upnl=$-1.5828 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:22:42 UTC] bal=$28.6718 pos=2 upnl=$-1.6131 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:23:30 UTC] bal=$28.6718 pos=2 upnl=$-1.5581 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:24:19 UTC] bal=$28.6718 pos=2 upnl=$-1.6763 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:25:08 UTC] bal=$28.6718 pos=2 upnl=$-1.6574 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:25:56 UTC] bal=$28.6718 pos=2 upnl=$-1.7152 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:26:46 UTC] bal=$28.6718 pos=2 upnl=$-1.6798 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:27:34 UTC] bal=$28.6718 pos=2 upnl=$-1.7138 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:28:23 UTC] bal=$28.6718 pos=2 upnl=$-1.6020 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:29:12 UTC] bal=$28.6718 pos=2 upnl=$-1.5338 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:30:00 UTC] bal=$28.6718 pos=2 upnl=$-1.5725 closed=84 wr=21.4% total_pnl=$-6.1680
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791815430996&recvWindow=5000&signature=44a3d98035d4f22222536e63c31eeffae300fbfc255b4b1e7d271fce7dc2b349 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[14:31:49 UTC] bal=$28.6718 pos=2 upnl=$-1.5065 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:32:38 UTC] bal=$28.6718 pos=2 upnl=$-1.5210 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:33:26 UTC] bal=$28.6718 pos=2 upnl=$-1.5096 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:34:15 UTC] bal=$28.6718 pos=2 upnl=$-1.5987 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:35:04 UTC] bal=$28.6718 pos=2 upnl=$-1.6056 closed=84 wr=21.4% total_pnl=$-6.1680
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[14:38:17 UTC] bal=$28.6718 pos=2 upnl=$-1.8183 closed=84 wr=21.4% total_pnl=$-6.1680
+[14:39:06 UTC] bal=$27.7704 pos=2 upnl=$-1.2691 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:39:55 UTC] bal=$27.7704 pos=2 upnl=$-1.2555 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:40:43 UTC] bal=$27.7704 pos=2 upnl=$-1.3265 closed=85 wr=21.2% total_pnl=$-7.0689
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791816073808&recvWindow=5000&signature=e9bb027a4e1a189222771c35f9aad761a5c96c0ac58c1762cc3a56ba70cf6d66 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791816133826&recvWindow=5000&signature=07606d98f7dc48af899123ca2425058ab5d7d7d8ef74212e84d047409a5225fe (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/positionRisk?timestamp=1791816193843&recvWindow=5000&signature=31c3d2ae12a7c05751bbfa05c333dc1a027bb310bb8337674ecd7ac41de4aae8 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[14:44:32 UTC] bal=$27.7704 pos=2 upnl=$-1.1077 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:45:21 UTC] bal=$27.7704 pos=2 upnl=$-1.1513 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:46:10 UTC] bal=$27.7704 pos=2 upnl=$-1.2712 closed=85 wr=21.2% total_pnl=$-7.0689
+[14:46:58 UTC] bal=$27.7704 pos=2 upnl=$-1.3281 closed=85 wr=21.2% total_pnl=$-7.0689
