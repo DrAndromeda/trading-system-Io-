@@ -73099,3 +73099,34 @@ Python(9207) MallocStackLogging: can't turn off malloc stack logging because it 
 [23:56:34]     LINKUSDT: OVERSOLD     conf=42% RSI=29.6/28.0/48.7/24.7
 [23:56:39]     SOLUSDT: OVERSOLD     conf=29% RSI=24.0/24.9/42.8/26.4
 [23:56:44]     PAXGUSDT: WAIT         conf=18% RSI=32.2/23.3/34.8/53.9
+[23:56:45] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[23:56:45] Sleep 180s...
+
+[23:59:50]     BTCUSDT: WAIT         conf=35% RSI=49.1/31.7/45.5/45.9
+[23:59:56]     ETHUSDT: WAIT         conf=31% RSI=39.7/37.5/55.5/31.5
+[00:00:01]     XRPUSDT: OVERSOLD     conf=28% RSI=25.7/22.1/33.7/25.1
+[00:00:10]     BNBUSDT: WAIT         conf=28% RSI=38.4/32.4/44.6/43.0
+[00:00:15]     LINKUSDT: OVERSOLD     conf=33% RSI=26.8/29.2/48.7/24.8
+[00:00:20]     SOLUSDT: OVERSOLD     conf=24% RSI=22.6/26.3/41.9/26.2
+[00:00:25]     PAXGUSDT: WAIT         conf=18% RSI=38.5/22.8/35.6/54.2
+[00:00:25] Sleep 180s...
+
+[00:03:30]     BTCUSDT: WAIT         conf=35% RSI=45.4/34.7/45.9/46.1
+[00:03:35]     ETHUSDT: WAIT         conf=31% RSI=36.8/38.8/56.5/31.6
+[00:03:40]     XRPUSDT: OVERSOLD     conf=19% RSI=28.9/26.7/35.0/25.6
+[00:03:45]     BNBUSDT: WAIT         conf=28% RSI=43.5/34.4/45.2/43.2
+[00:03:50]     LINKUSDT: WAIT         conf=33% RSI=30.2/30.7/49.3/24.9
+[00:03:55]     SOLUSDT: OVERSOLD     conf=24% RSI=23.3/26.7/42.0/26.2
+[00:04:00]     PAXGUSDT: WAIT         conf=18% RSI=40.2/23.7/35.9/54.3
+[00:04:00] Sleep 180s...
+
+[00:07:05]     BTCUSDT: WAIT         conf=35% RSI=46.0/35.0/46.1/46.1
+[00:07:10]     ETHUSDT: WAIT         conf=31% RSI=37.3/39.0/56.7/31.7
+[00:07:15]     XRPUSDT: WAIT         conf=19% RSI=30.3/27.6/35.3/25.7
+[00:07:20]     BNBUSDT: WAIT         conf=28% RSI=44.9/35.4/45.6/43.3
+[00:07:25]     LINKUSDT: WAIT         conf=33% RSI=31.2/31.5/49.7/24.9
+[00:07:30]     SOLUSDT: OVERSOLD     conf=24% RSI=22.0/26.0/41.7/26.1
+[00:07:35]     PAXGUSDT: WAIT         conf=18% RSI=42.3/24.8/36.7/54.4
+[00:07:35] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[00:07:35] Sleep 180s...
+

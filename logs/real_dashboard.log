@@ -1649,3 +1649,19 @@ err: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceede
 [16:55:05 UTC] bal=$27.7682 pos=2 upnl=$-1.3202 closed=85 wr=21.2% total_pnl=$-7.0689
 [16:55:53 UTC] bal=$27.7682 pos=2 upnl=$-1.3038 closed=85 wr=21.2% total_pnl=$-7.0689
 [16:56:42 UTC] bal=$27.7682 pos=2 upnl=$-1.3609 closed=85 wr=21.2% total_pnl=$-7.0689
+[16:57:30 UTC] bal=$27.7682 pos=2 upnl=$-1.3999 closed=85 wr=21.2% total_pnl=$-7.0689
+[16:58:18 UTC] bal=$27.7682 pos=2 upnl=$-1.4497 closed=85 wr=21.2% total_pnl=$-7.0689
+[16:59:07 UTC] bal=$27.7682 pos=2 upnl=$-1.4088 closed=85 wr=21.2% total_pnl=$-7.0689
+[16:59:56 UTC] bal=$27.7682 pos=2 upnl=$-1.4131 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:00:44 UTC] bal=$27.7682 pos=2 upnl=$-1.3633 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:01:32 UTC] bal=$27.7682 pos=2 upnl=$-1.4873 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:02:20 UTC] bal=$27.7682 pos=2 upnl=$-1.4155 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:03:09 UTC] bal=$27.7682 pos=2 upnl=$-1.3761 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:03:58 UTC] bal=$27.7682 pos=2 upnl=$-1.3838 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:04:47 UTC] bal=$27.7682 pos=2 upnl=$-1.3487 closed=85 wr=21.2% total_pnl=$-7.0689
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[17:08:49 UTC] bal=$27.7682 pos=2 upnl=$-1.3318 closed=85 wr=21.2% total_pnl=$-7.0689
+[17:09:38 UTC] bal=$27.7682 pos=2 upnl=$-1.3330 closed=85 wr=21.2% total_pnl=$-7.0689
