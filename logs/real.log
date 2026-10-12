@@ -11102,3 +11102,488 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 [23:24:36]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
 [23:24:36] Sleep 60s...
 
+[23:25:37] Сигналов: 0 | Открыто: 2/2
+[23:25:37]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:25:37]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:25:37] Sleep 60s...
+
+[23:26:38] Сигналов: 0 | Открыто: 2/2
+[23:26:38]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:26:38]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:26:38] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822458722&recvWindow=5000&signature=8a51c57bd1bcab4888a8b0870cbfc739042ee390a6fe4ac7a8f2a08a341595a5 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 323, in main
+    cur_bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822458722&recvWindow=5000&signature=8a51c57bd1bcab4888a8b0870cbfc739042ee390a6fe4ac7a8f2a08a341595a5 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[23:28:12] ============================================================
+[23:28:12]   BINANCE REAL PLACER — $15 MODE
+[23:28:12] ============================================================
+[23:28:12] Баланс: $27.77
+[23:28:12] Символы: ['XRPUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'LINKUSDT', 'DOGEUSDT']
+[23:28:12] Notional: $30 | Плечо: 5x | Max: 2
+[23:28:12] Стоп при -10% ($24.99)
+[23:28:12] 
+[23:28:13] Сигналов: 0 | Открыто: 2/2
+[23:28:13]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:28:13]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:28:13] Sleep 60s...
+
+[23:29:13] Сигналов: 0 | Открыто: 2/2
+[23:29:14]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:29:14]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:29:14] Sleep 60s...
+
+[23:30:14] Сигналов: 0 | Открыто: 2/2
+[23:30:14]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:30:15]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:30:15] Sleep 60s...
+
+[23:31:15] Сигналов: 0 | Открыто: 2/2
+[23:31:15]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:31:16]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:31:16] Sleep 60s...
+
+[23:32:16] Сигналов: 0 | Открыто: 2/2
+[23:32:16]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:32:16]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:32:16] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822796923&recvWindow=5000&signature=d5af14f9a909d66866074b598a8f9b9bcab39a704727fc5261eedc77da120db1 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 323, in main
+    cur_bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822796923&recvWindow=5000&signature=d5af14f9a909d66866074b598a8f9b9bcab39a704727fc5261eedc77da120db1 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[23:34:13] ============================================================
+[23:34:13]   BINANCE REAL PLACER — $15 MODE
+[23:34:13] ============================================================
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822853181&recvWindow=5000&signature=6f2d5541dc0cbcf933210bebdc014fa07896ddc2eb82f9ed2a6dd0d280a532cf (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 307, in main
+    bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822853181&recvWindow=5000&signature=6f2d5541dc0cbcf933210bebdc014fa07896ddc2eb82f9ed2a6dd0d280a532cf (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[23:35:13] ============================================================
+[23:35:13]   BINANCE REAL PLACER — $15 MODE
+[23:35:13] ============================================================
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822913316&recvWindow=5000&signature=ee41303f2892c874a6ef93847158c7465f405417a9398dbef339e9af319ae1d3 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 307, in main
+    bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791822913316&recvWindow=5000&signature=ee41303f2892c874a6ef93847158c7465f405417a9398dbef339e9af319ae1d3 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[23:36:13] ============================================================
+[23:36:13]   BINANCE REAL PLACER — $15 MODE
+[23:36:13] ============================================================
+[23:36:13] Баланс: $27.77
+[23:36:13] Символы: ['XRPUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'LINKUSDT', 'DOGEUSDT']
+[23:36:13] Notional: $30 | Плечо: 5x | Max: 2
+[23:36:13] Стоп при -10% ($24.99)
+[23:36:13] 
+[23:36:14] Сигналов: 0 | Открыто: 2/2
+[23:36:14]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:36:14]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:36:14] Sleep 60s...
+
+[23:37:15] Сигналов: 0 | Открыто: 2/2
+[23:37:15]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:37:15]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:37:15] Sleep 60s...
+
+[23:38:15] Сигналов: 0 | Открыто: 2/2
+[23:38:16]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:38:16]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:38:16] Sleep 60s...
+
+[23:39:16] Сигналов: 0 | Открыто: 2/2
+[23:39:17]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:39:17]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:39:17] Sleep 60s...
+
+[23:40:17] Сигналов: 0 | Открыто: 2/2
+[23:40:17]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:40:18]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:40:18] Sleep 60s...
+
+[23:41:18] Сигналов: 0 | Открыто: 2/2
+[23:41:18]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:41:19]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:41:19] Sleep 60s...
+
+[23:42:19] Сигналов: 0 | Открыто: 2/2
+[23:42:19]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:42:19]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:42:19] Sleep 60s...
+
+[23:43:20] Сигналов: 0 | Открыто: 2/2
+[23:43:20]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:43:20]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:43:20] Sleep 60s...
+
+[23:44:21] Сигналов: 0 | Открыто: 2/2
+[23:44:21]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:44:21]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:44:21] Sleep 60s...
+
+[23:45:22] Сигналов: 0 | Открыто: 2/2
+[23:45:22]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:45:22]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:45:22] Sleep 60s...
+
+[23:46:23] Сигналов: 0 | Открыто: 2/2
+[23:46:23]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:46:23]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:46:23] Sleep 60s...
+
+[23:47:23] Сигналов: 0 | Открыто: 2/2
+[23:47:24]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:47:24]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:47:24] Sleep 60s...
+
+[23:48:30] Сигналов: 0 | Открыто: 2/2
+[23:48:31]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:48:31]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:48:31] Sleep 60s...
+
+[23:49:31] Сигналов: 0 | Открыто: 2/2
+[23:49:31]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:49:32]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:49:32] Sleep 60s...
+
+[23:50:50] Сигналов: 0 | Открыто: 2/2
+[23:50:50]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:50:50]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:50:50] Sleep 60s...
+
+[23:51:51] Сигналов: 0 | Открыто: 2/2
+[23:51:51]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:51:51]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:51:51] Sleep 60s...
+
+[23:52:52] Сигналов: 0 | Открыто: 2/2
+[23:52:52]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:52:52]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:52:52] Sleep 60s...
+
+[23:53:53] Сигналов: 0 | Открыто: 2/2
+[23:53:53]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:53:53]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:53:53] Sleep 60s...
+
+[23:54:54] Сигналов: 0 | Открыто: 2/2
+[23:54:54]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:54:54]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:54:54] Sleep 60s...
+
+[23:55:54] Сигналов: 0 | Открыто: 2/2
+[23:55:55]    [Бал: $27.77 | Маржа/поз: $6.00 | Можем открыть: 2]
+[23:55:55]    [Открыто на Binance: ['ETHUSDT', 'BTCUSDT']]
+[23:55:55] Sleep 60s...
+
