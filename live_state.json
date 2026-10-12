@@ -36254,7 +36254,7 @@
     }
   ],
   "pushes": 0,
-  "cycle": 336,
+  "cycle": 348,
   "positions": {},
   "closed": [
     {
@@ -36316,7 +36316,7 @@
       "entry_ts": "2026-10-12T11:53:39.065554+00:00",
       "confidence": 62,
       "trail_updates": 0,
-      "exit_ts": "2026-10-12T13:21:38.716975+00:00",
+      "exit_ts": "2026-10-12T13:21:22.430195+00:00",
       "exit_price": 13.166,
       "exit_reason": "STOP",
       "pnl_pct": -1.19
@@ -36332,7 +36332,7 @@
       "entry_ts": "2026-10-12T11:49:54.497585+00:00",
       "confidence": 51,
       "trail_updates": 0,
-      "exit_ts": "2026-10-12T14:40:26.203856+00:00",
+      "exit_ts": "2026-10-12T14:40:21.769617+00:00",
       "exit_price": 2520.675,
       "exit_reason": "STOP",
       "pnl_pct": -0.81
