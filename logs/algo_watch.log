@@ -52322,3 +52322,34 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fa
 2026-10-12 22:29:16 INFO активных: 2 | ордеров: 4 | stale: 0
 2026-10-12 22:29:47 INFO активных: 2 | ордеров: 4 | stale: 0
 2026-10-12 22:30:17 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:30:48 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:31:18 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:31:49 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:32:20 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:32:50 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:33:21 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:33:51 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:34:22 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:34:53 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:35:23 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:35:54 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:36:24 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:36:55 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:37:25 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:37:56 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:38:27 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:39:08 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791819537299&recvWindow=5000&signature=7f2c5358f531a1714b7f4f66920cf91d3ea562165c889977658655997ea20f1e
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 48, in run_once
+    positions = get_open_positions()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 49, in get_open_positions
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v2/positionRisk?timestamp=1791819537299&recvWindow=5000&signature=7f2c5358f531a1714b7f4f66920cf91d3ea562165c889977658655997ea20f1e
+2026-10-12 22:39:39 INFO активных: 2 | ордеров: 4 | stale: 0
+2026-10-12 22:40:09 INFO активных: 2 | ордеров: 4 | stale: 0
