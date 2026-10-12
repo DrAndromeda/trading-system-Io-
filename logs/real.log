@@ -3437,3 +3437,434 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 [10:39:13] BNBUSDT: лимит по балансу
 [10:39:13] Sleep 60s...
 
+[10:40:13] Сигналов: 3 | Открыто: 2/2
+[10:40:14]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:40:14]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:40:14] BNBUSDT: лимит по балансу
+[10:40:14] Sleep 60s...
+
+[10:41:14] Сигналов: 3 | Открыто: 2/2
+[10:41:14]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:41:15]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:41:15] BNBUSDT: лимит по балансу
+[10:41:15] Sleep 60s...
+
+[10:42:15] Сигналов: 3 | Открыто: 2/2
+[10:42:15]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:42:16]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:42:16] BNBUSDT: лимит по балансу
+[10:42:16] Sleep 60s...
+
+[10:43:16] Сигналов: 3 | Открыто: 2/2
+[10:43:16]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:43:16]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:43:16] BNBUSDT: лимит по балансу
+[10:43:16] Sleep 60s...
+
+[10:44:17] Сигналов: 3 | Открыто: 2/2
+[10:44:17]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:44:17]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:44:17] BNBUSDT: лимит по балансу
+[10:44:17] Sleep 60s...
+
+[10:45:18] Сигналов: 3 | Открыто: 2/2
+[10:45:18]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:45:18]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:45:18] BNBUSDT: лимит по балансу
+[10:45:18] Sleep 60s...
+
+[10:46:19] Сигналов: 3 | Открыто: 2/2
+[10:46:19]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:46:19]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:46:19] BNBUSDT: лимит по балансу
+[10:46:19] Sleep 60s...
+
+[10:47:20] Сигналов: 3 | Открыто: 2/2
+[10:47:20]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:47:20]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:47:20] BNBUSDT: лимит по балансу
+[10:47:20] Sleep 60s...
+
+[10:48:20] Сигналов: 3 | Открыто: 2/2
+[10:48:21]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:48:21]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:48:21] BNBUSDT: лимит по балансу
+[10:48:21] Sleep 60s...
+
+[10:49:21] Сигналов: 3 | Открыто: 2/2
+[10:49:21]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:49:22]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:49:22] BNBUSDT: лимит по балансу
+[10:49:22] Sleep 60s...
+
+[10:50:22] Сигналов: 3 | Открыто: 2/2
+[10:50:22]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:50:23]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:50:23] BNBUSDT: лимит по балансу
+[10:50:23] Sleep 60s...
+
+[10:51:23] Сигналов: 3 | Открыто: 2/2
+[10:51:23]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:51:24]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:51:24] BNBUSDT: лимит по балансу
+[10:51:24] Sleep 60s...
+
+[10:52:24] Сигналов: 3 | Открыто: 2/2
+[10:52:24]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:52:24]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:52:24] BNBUSDT: лимит по балансу
+[10:52:24] Sleep 60s...
+
+[10:53:25] Сигналов: 3 | Открыто: 2/2
+[10:53:25]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:53:25]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:53:25] BNBUSDT: лимит по балансу
+[10:53:25] Sleep 60s...
+
+[10:54:26] Сигналов: 3 | Открыто: 2/2
+[10:54:26]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:54:26]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:54:26] BNBUSDT: лимит по балансу
+[10:54:26] Sleep 60s...
+
+[10:55:27] Сигналов: 3 | Открыто: 2/2
+[10:55:27]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:55:27]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:55:27] BNBUSDT: лимит по балансу
+[10:55:27] Sleep 60s...
+
+[10:56:28] Сигналов: 3 | Открыто: 2/2
+[10:56:28]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:56:28]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:56:28] BNBUSDT: лимит по балансу
+[10:56:28] Sleep 60s...
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791777448537&recvWindow=5000&signature=60ccafec68e46c9914c6b79593ecee69a1e71b491f2f41c0b5f47d49b2badb42 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 323, in main
+    cur_bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791777448537&recvWindow=5000&signature=60ccafec68e46c9914c6b79593ecee69a1e71b491f2f41c0b5f47d49b2badb42 (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[10:58:05] ============================================================
+[10:58:05]   BINANCE REAL PLACER — $15 MODE
+[10:58:05] ============================================================
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791777485310&recvWindow=5000&signature=693e7f19cf5a408e512fe602304a705c16c6efdca32f7eb6eddf67d30b907a6b (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 511, in <module>
+    main()
+    ~~~~^^
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 307, in main
+    bal = get_balance(ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 65, in get_balance
+    r = signed("GET", "/fapi/v2/balance", ak, sk)
+  File "/Users/andromeda/crypto-carry/place_order_real.py", line 61, in signed
+    if method == "GET": return requests.get(url, headers=h, timeout=10)
+                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v2/balance?timestamp=1791777485310&recvWindow=5000&signature=693e7f19cf5a408e512fe602304a705c16c6efdca32f7eb6eddf67d30b907a6b (Caused by NameResolutionError("HTTPSConnection(host='fapi.binance.com', port=443): Failed to resolve 'fapi.binance.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[10:59:05] ============================================================
+[10:59:05]   BINANCE REAL PLACER — $15 MODE
+[10:59:05] ============================================================
+[10:59:26] Не могу получить баланс
+[10:59:35] ============================================================
+[10:59:35]   BINANCE REAL PLACER — $15 MODE
+[10:59:35] ============================================================
+[10:59:35] Баланс: $28.67
+[10:59:35] Символы: ['XRPUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'LINKUSDT', 'DOGEUSDT']
+[10:59:35] Notional: $30 | Плечо: 5x | Max: 2
+[10:59:35] Стоп при -10% ($25.81)
+[10:59:35] 
+[10:59:36] Сигналов: 3 | Открыто: 2/2
+[10:59:36]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[10:59:36]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[10:59:36] BNBUSDT: лимит по балансу
+[10:59:36] Sleep 60s...
+
+[11:00:37] Сигналов: 3 | Открыто: 2/2
+[11:00:37]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:00:37]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:00:37] BNBUSDT: лимит по балансу
+[11:00:37] Sleep 60s...
+
+[11:01:38] Сигналов: 3 | Открыто: 2/2
+[11:01:38]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:01:38]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:01:38] BNBUSDT: лимит по балансу
+[11:01:38] Sleep 60s...
+
+[11:02:38] Сигналов: 3 | Открыто: 2/2
+[11:02:39]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:02:39]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:02:39] BNBUSDT: лимит по балансу
+[11:02:39] Sleep 60s...
+
+[11:03:39] Сигналов: 3 | Открыто: 2/2
+[11:03:40]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:03:40]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:03:40] BNBUSDT: лимит по балансу
+[11:03:40] Sleep 60s...
+
+[11:04:40] Сигналов: 3 | Открыто: 2/2
+[11:04:40]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:04:41]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:04:41] BNBUSDT: лимит по балансу
+[11:04:41] Sleep 60s...
+
+[11:05:41] Сигналов: 3 | Открыто: 2/2
+[11:05:41]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:05:41]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:05:41] BNBUSDT: лимит по балансу
+[11:05:41] Sleep 60s...
+
+[11:06:42] Сигналов: 3 | Открыто: 2/2
+[11:06:42]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:06:42]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:06:42] BNBUSDT: лимит по балансу
+[11:06:42] Sleep 60s...
+
+[11:07:43] Сигналов: 3 | Открыто: 2/2
+[11:07:43]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:07:43]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:07:43] BNBUSDT: лимит по балансу
+[11:07:43] Sleep 60s...
+
+[11:08:44] Сигналов: 3 | Открыто: 2/2
+[11:08:44]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:08:44]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:08:44] BNBUSDT: лимит по балансу
+[11:08:44] Sleep 60s...
+
+[11:09:45] Сигналов: 3 | Открыто: 2/2
+[11:09:45]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:09:45]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:09:45] BNBUSDT: лимит по балансу
+[11:09:45] Sleep 60s...
+
+[11:10:46] Сигналов: 3 | Открыто: 2/2
+[11:10:46]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:10:46]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:10:46] BNBUSDT: лимит по балансу
+[11:10:46] Sleep 60s...
+
+[11:11:47] Сигналов: 3 | Открыто: 2/2
+[11:11:47]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:11:47]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:11:47] BNBUSDT: лимит по балансу
+[11:11:47] Sleep 60s...
+
+[11:12:48] Сигналов: 3 | Открыто: 2/2
+[11:12:48]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:12:48]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:12:48] BNBUSDT: лимит по балансу
+[11:12:48] Sleep 60s...
+
+[11:13:48] Сигналов: 3 | Открыто: 2/2
+[11:13:49]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:13:49]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:13:49] BNBUSDT: лимит по балансу
+[11:13:49] Sleep 60s...
+
+[11:14:49] Сигналов: 3 | Открыто: 2/2
+[11:14:50]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:14:50]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:14:50] BNBUSDT: лимит по балансу
+[11:14:50] Sleep 60s...
+
+[11:15:50] Сигналов: 3 | Открыто: 2/2
+[11:15:50]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:15:51]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:15:51] BNBUSDT: лимит по балансу
+[11:15:51] Sleep 60s...
+
+[11:16:51] Сигналов: 3 | Открыто: 2/2
+[11:16:51]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:16:52]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:16:52] BNBUSDT: лимит по балансу
+[11:16:52] Sleep 60s...
+
+[11:17:52] Сигналов: 3 | Открыто: 2/2
+[11:17:52]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:17:52]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:17:52] BNBUSDT: лимит по балансу
+[11:17:52] Sleep 60s...
+
+[11:18:53] Сигналов: 3 | Открыто: 2/2
+[11:18:53]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:18:53]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:18:53] BNBUSDT: лимит по балансу
+[11:18:53] Sleep 60s...
+
+[11:19:54] Сигналов: 3 | Открыто: 2/2
+[11:19:54]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:19:54]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:19:54] BNBUSDT: лимит по балансу
+[11:19:54] Sleep 60s...
+
+[11:20:55] Сигналов: 3 | Открыто: 2/2
+[11:20:55]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:20:55]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:20:55] BNBUSDT: лимит по балансу
+[11:20:55] Sleep 60s...
+
+[11:21:56] Сигналов: 3 | Открыто: 2/2
+[11:21:56]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:21:56]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:21:56] BNBUSDT: лимит по балансу
+[11:21:56] Sleep 60s...
+
+[11:22:56] Сигналов: 3 | Открыто: 2/2
+[11:22:57]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:22:57]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:22:57] BNBUSDT: лимит по балансу
+[11:22:57] Sleep 60s...
+
+[11:23:57] Сигналов: 3 | Открыто: 2/2
+[11:23:58]    [Бал: $28.67 | Маржа/поз: $6.00 | Можем открыть: 2]
+[11:23:58]    [Открыто на Binance: ['XRPUSDT', 'BTCUSDT']]
+[11:23:58] BNBUSDT: лимит по балансу
+[11:23:58] Sleep 60s...
+
