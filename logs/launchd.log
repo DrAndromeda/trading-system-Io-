@@ -5079,3 +5079,42 @@
 [06:08:05]     LINKUSDT: OVERSOLD     conf=30% RSI=27.6/21.2/37.7/23.8
 [06:08:11]     SOLUSDT: OVERSOLD     conf=29% RSI=20.8/15.5/32.6/24.2
 [06:08:17]     PAXGUSDT: WAIT         conf=30% RSI=53.1/48.3/37.9/54.7
+[06:08:19] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[06:08:19] Sleep 180s...
+
+[06:11:25]     BTCUSDT: OVERSOLD     conf=33% RSI=28.4/28.4/38.8/44.1
+[06:11:31]     ETHUSDT: OVERSOLD     conf=24% RSI=16.0/17.1/36.2/28.4
+[06:11:38]     XRPUSDT: OVERSOLD     conf=24% RSI=25.1/17.0/28.9/24.0
+[06:11:44]     BNBUSDT: OVERSOLD     conf=29% RSI=22.2/17.6/33.7/40.4
+[06:11:50]     LINKUSDT: OVERSOLD     conf=30% RSI=28.9/21.7/38.3/23.9
+[06:11:56]     SOLUSDT: OVERSOLD     conf=29% RSI=20.8/15.4/32.5/24.1
+[06:12:03]     PAXGUSDT: WAIT         conf=30% RSI=52.5/48.1/37.7/54.6
+[06:12:03] Sleep 180s...
+
+[06:15:09]     BTCUSDT: OVERSOLD     conf=28% RSI=25.7/28.5/38.8/44.1
+[06:15:15]     ETHUSDT: OVERSOLD     conf=19% RSI=13.5/17.2/36.4/28.4
+[06:15:22]     XRPUSDT: OVERSOLD     conf=19% RSI=25.3/17.1/29.0/24.0
+[06:15:28]     BNBUSDT: OVERSOLD     conf=28% RSI=20.4/17.5/33.6/40.4
+[06:15:34]     LINKUSDT: OVERSOLD     conf=29% RSI=28.6/21.8/38.4/23.9
+[06:15:41]     SOLUSDT: OVERSOLD     conf=24% RSI=19.0/15.4/32.6/24.2
+[06:15:47]     PAXGUSDT: WAIT         conf=18% RSI=42.2/48.1/37.8/54.6
+[06:15:47] Sleep 180s...
+
+[06:18:53]     BTCUSDT: OVERSOLD     conf=28% RSI=28.7/29.0/39.4/44.4
+[06:19:00]     ETHUSDT: OVERSOLD     conf=23% RSI=16.9/17.6/37.1/28.6
+[06:19:06]     XRPUSDT: OVERSOLD     conf=19% RSI=29.7/17.6/29.5/24.3
+[06:19:12]     BNBUSDT: OVERSOLD     conf=28% RSI=26.2/18.7/34.7/40.8
+[06:19:19]     LINKUSDT: WAIT         conf=29% RSI=34.0/22.8/39.5/24.1
+[06:19:25]     SOLUSDT: OVERSOLD     conf=24% RSI=22.9/15.8/33.1/24.4
+[06:19:31]     PAXGUSDT: WAIT         conf=33% RSI=50.2/50.3/39.0/55.0
+[06:19:31] Sleep 180s...
+
+[06:22:38]     BTCUSDT: OVERSOLD     conf=28% RSI=29.7/29.2/39.6/44.5
+[06:22:44]     ETHUSDT: OVERSOLD     conf=23% RSI=17.0/17.7/37.2/28.6
+[06:22:50]     XRPUSDT: OVERSOLD     conf=19% RSI=27.7/17.3/29.3/24.2
+[06:22:57]     BNBUSDT: OVERSOLD     conf=28% RSI=25.7/18.5/34.6/40.7
+[06:23:03]     LINKUSDT: WAIT         conf=29% RSI=33.2/22.6/39.3/24.1
+[06:23:10]     SOLUSDT: OVERSOLD     conf=24% RSI=19.4/15.5/32.7/24.2
+[06:23:16]     PAXGUSDT: WAIT         conf=38% RSI=60.6/54.2/42.3/55.8
+[06:23:16] Sleep 180s...
+
