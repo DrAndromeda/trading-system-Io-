@@ -72990,3 +72990,33 @@ Python(9207) MallocStackLogging: can't turn off malloc stack logging because it 
 [23:13:31]     LINKUSDT: WAIT         conf=42% RSI=33.7/34.0/53.2/25.5
 [23:13:36]     SOLUSDT: OVERSOLD     conf=24% RSI=26.6/28.2/45.9/27.3
 [23:13:41]     PAXGUSDT: WAIT         conf=25% RSI=53.5/23.9/35.7/54.2
+[23:13:42] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[23:13:42] Sleep 180s...
+
+[23:16:47]     BTCUSDT: WAIT         conf=47% RSI=54.6/36.7/50.2/47.4
+[23:16:52]     ETHUSDT: WAIT         conf=38% RSI=49.9/43.5/63.2/32.8
+[23:16:57]     XRPUSDT: WAIT         conf=19% RSI=38.4/32.0/40.6/27.3
+[23:17:02]     BNBUSDT: WAIT         conf=39% RSI=48.1/34.2/48.2/43.9
+[23:17:07]     LINKUSDT: WAIT         conf=37% RSI=34.7/33.6/53.1/25.5
+[23:17:12]     SOLUSDT: OVERSOLD     conf=24% RSI=29.3/28.5/46.0/27.4
+[23:17:17]     PAXGUSDT: WAIT         conf=25% RSI=53.1/24.0/35.7/54.2
+[23:17:17] Sleep 180s...
+
+[23:20:22]     BTCUSDT: WAIT         conf=47% RSI=55.8/37.4/50.7/47.5
+[23:20:27]     ETHUSDT: WAIT         conf=38% RSI=51.3/44.2/63.6/32.9
+[23:20:32]     XRPUSDT: WAIT         conf=19% RSI=39.8/32.8/41.1/27.4
+[23:20:37]     BNBUSDT: WAIT         conf=39% RSI=47.8/34.1/48.1/43.9
+[23:20:42]     LINKUSDT: WAIT         conf=37% RSI=37.7/35.2/53.7/25.6
+[23:20:47]     SOLUSDT: WAIT         conf=28% RSI=32.5/29.9/46.7/27.5
+[23:20:52]     PAXGUSDT: WAIT         conf=25% RSI=53.1/24.0/35.7/54.2
+[23:20:52] Sleep 180s...
+
+[23:23:57]     BTCUSDT: WAIT         conf=47% RSI=55.7/37.4/50.7/47.5
+[23:24:02]     ETHUSDT: WAIT         conf=38% RSI=51.3/44.2/63.6/32.9
+[23:24:07]     XRPUSDT: WAIT         conf=19% RSI=37.0/31.1/40.3/27.2
+[23:24:12]     BNBUSDT: WAIT         conf=39% RSI=47.1/33.7/48.0/43.8
+[23:24:17]     LINKUSDT: WAIT         conf=37% RSI=36.7/34.7/53.5/25.6
+[23:24:22]     SOLUSDT: WAIT         conf=24% RSI=30.9/29.2/46.4/27.5
+[23:24:27]     PAXGUSDT: WAIT         conf=25% RSI=53.7/24.1/35.9/54.3
+[23:24:27] Sleep 180s...
+
