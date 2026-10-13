@@ -75710,3 +75710,11 @@ Python(30841) MallocStackLogging: can't turn off malloc stack logging because it
 [16:24:47]   L PAXGUSDT: LONG         conf=52% RSI=40.7/61.3/49.6/49.2
 [16:24:47] Sleep 180s...
 
+[16:27:52]   L BTCUSDT: LONG         conf=56% RSI=42.3/56.4/54.8/49.3
+[16:27:57]     ETHUSDT: WAIT         conf=27% RSI=30.9/47.5/51.8/35.8
+[16:28:02]     XRPUSDT: WAIT         conf=27% RSI=34.3/49.7/43.2/29.7
+[16:28:07]     BNBUSDT: WAIT         conf=27% RSI=33.6/43.8/46.6/44.2
+[16:28:12]     LINKUSDT: OVERSOLD     conf=38% RSI=25.6/48.4/51.3/32.4
+[16:28:17]     SOLUSDT: WAIT         conf=27% RSI=31.8/45.6/43.8/27.3
+[16:28:22]   L PAXGUSDT: LONG         conf=52% RSI=39.0/59.9/48.7/48.9
+Python(37872) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.

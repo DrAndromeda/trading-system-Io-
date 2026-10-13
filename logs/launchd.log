@@ -6463,3 +6463,6 @@
 [16:26:22]     LINKUSDT: OVERSOLD     conf=38% RSI=26.0/48.6/51.4/32.5
 [16:26:28]     SOLUSDT: WAIT         conf=27% RSI=32.4/45.9/44.0/27.5
 [16:26:35]   L PAXGUSDT: LONG         conf=52% RSI=40.5/61.1/49.5/49.2
+[16:26:36] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[16:26:36] Sleep 180s...
+
