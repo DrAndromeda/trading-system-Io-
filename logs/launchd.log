@@ -5529,3 +5529,15 @@
 [09:12:22]     LINKUSDT: WAIT         conf=25% RSI=40.4/34.5/40.5/29.3
 [09:12:28]     SOLUSDT: WAIT         conf=19% RSI=41.1/31.6/31.4/22.9
 [09:12:35]     PAXGUSDT: WAIT         conf=33% RSI=47.4/54.4/39.1/45.9
+[09:12:36] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[09:12:36] Sleep 180s...
+
+[09:15:43]     BTCUSDT: WAIT         conf=35% RSI=63.5/49.8/46.9/46.5
+[09:15:49]     ETHUSDT: WAIT         conf=26% RSI=55.0/37.2/41.8/32.0
+[09:15:55]     XRPUSDT: WAIT         conf=26% RSI=55.5/38.2/35.5/28.1
+[09:16:02]     BNBUSDT: WAIT         conf=26% RSI=47.6/38.1/38.0/43.0
+[09:16:08]     LINKUSDT: WAIT         conf=32% RSI=46.1/35.2/41.0/29.6
+[09:16:14]     SOLUSDT: WAIT         conf=26% RSI=45.5/32.4/32.0/23.2
+[09:16:21]     PAXGUSDT: WAIT         conf=33% RSI=48.6/53.8/38.7/45.8
+[09:16:21] Sleep 180s...
+
