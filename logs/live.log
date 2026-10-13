@@ -77438,3 +77438,38 @@ Python(72457) MallocStackLogging: can't turn off malloc stack logging because it
 [03:00:42]     PAXGUSDT: WAIT         conf=25% RSI=57.0/30.2/39.8/45.5
 [03:00:42] Sleep 180s...
 
+[03:03:47]     BTCUSDT: WAIT         conf=40% RSI=43.6/36.7/45.1/48.8
+[03:03:52]     ETHUSDT: WAIT         conf=19% RSI=43.4/36.1/45.5/35.9
+[03:03:57]     XRPUSDT: WAIT         conf=34% RSI=54.4/47.5/34.9/31.9
+[03:04:02]     BNBUSDT: WAIT         conf=19% RSI=38.4/40.8/38.8/44.7
+[03:04:07]     LINKUSDT: WAIT         conf=32% RSI=48.6/40.8/38.7/32.6
+[03:04:12]     SOLUSDT: WAIT         conf=34% RSI=50.8/41.1/35.9/28.4
+[03:04:17]     PAXGUSDT: WAIT         conf=25% RSI=55.5/29.6/39.4/45.3
+[03:04:17] Sleep 180s...
+
+[03:07:22]     BTCUSDT: WAIT         conf=40% RSI=41.6/35.5/44.8/48.6
+[03:07:27]     ETHUSDT: WAIT         conf=19% RSI=41.9/35.3/45.3/35.7
+[03:07:32]     XRPUSDT: WAIT         conf=34% RSI=55.1/47.8/35.1/32.0
+[03:07:37]     BNBUSDT: WAIT         conf=19% RSI=37.8/40.5/38.7/44.7
+[03:07:42]     LINKUSDT: WAIT         conf=32% RSI=47.8/40.5/38.5/32.5
+[03:07:47]     SOLUSDT: WAIT         conf=34% RSI=49.5/40.6/35.7/28.3
+[03:07:52]     PAXGUSDT: WAIT         conf=25% RSI=55.5/29.7/39.4/45.3
+[03:07:52] Sleep 180s...
+
+[03:10:57]     BTCUSDT: WAIT         conf=40% RSI=42.7/36.1/45.0/48.7
+[03:11:02]     ETHUSDT: WAIT         conf=19% RSI=44.4/36.8/45.7/36.0
+[03:11:07]     XRPUSDT: WAIT         conf=34% RSI=55.1/47.8/35.1/31.9
+[03:11:12]     BNBUSDT: WAIT         conf=19% RSI=39.8/41.6/39.0/44.8
+[03:11:17]     LINKUSDT: WAIT         conf=32% RSI=48.6/40.8/38.7/32.6
+[03:11:22]     SOLUSDT: WAIT         conf=34% RSI=48.9/40.4/35.6/28.2
+[03:11:27]     PAXGUSDT: WAIT         conf=25% RSI=55.5/29.6/39.4/45.3
+[03:11:27] Sleep 180s...
+
+[03:14:32]     BTCUSDT: WAIT         conf=40% RSI=42.5/35.9/44.9/48.7
+[03:14:37]     ETHUSDT: WAIT         conf=19% RSI=42.4/35.6/45.4/35.8
+[03:14:42]     XRPUSDT: WAIT         conf=34% RSI=52.4/46.5/34.4/31.6
+[03:14:47]     BNBUSDT: WAIT         conf=19% RSI=37.1/40.2/38.6/44.7
+[03:14:52]     LINKUSDT: WAIT         conf=32% RSI=46.2/40.0/38.3/32.4
+[03:14:57]     SOLUSDT: WAIT         conf=27% RSI=44.0/39.0/35.1/27.6
+[03:15:05]     PAXGUSDT: WAIT         conf=25% RSI=54.5/29.3/39.1/45.2
+Python(74536) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
