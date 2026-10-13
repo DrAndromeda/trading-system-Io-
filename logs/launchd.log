@@ -5189,3 +5189,36 @@
 [06:52:59]     LINKUSDT: OVERSOLD     conf=29% RSI=10.5/20.5/36.9/23.6
 [06:53:05]     SOLUSDT: OVERSOLD     conf=28% RSI=9.3/14.4/31.1/23.6
 [06:53:12]     PAXGUSDT: WAIT         conf=42% RSI=55.6/53.4/41.6/55.6
+[06:53:13] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[06:53:13] Sleep 180s...
+
+[06:56:20]     BTCUSDT: OVERSOLD     conf=32% RSI=13.9/26.9/37.1/43.4
+[06:56:26]     ETHUSDT: OVERSOLD     conf=28% RSI=8.0/15.6/33.6/27.6
+[06:56:32]     XRPUSDT: OVERSOLD     conf=28% RSI=13.2/16.2/28.1/23.6
+[06:56:39]     BNBUSDT: OVERSOLD     conf=33% RSI=12.4/15.4/31.5/39.5
+[06:56:45]     LINKUSDT: OVERSOLD     conf=34% RSI=10.1/20.2/36.4/23.5
+[06:56:51]     SOLUSDT: OVERSOLD     conf=28% RSI=9.7/14.6/31.4/23.7
+[06:56:58]     PAXGUSDT: WAIT         conf=42% RSI=51.9/52.1/40.5/55.3
+[06:56:58] Sleep 180s...
+
+[07:00:09]     BTCUSDT: OVERSOLD     conf=37% RSI=14.0/26.9/36.7/42.9
+[07:00:16]     ETHUSDT: OVERSOLD     conf=19% RSI=9.2/17.0/33.8/28.5
+[07:00:22]     XRPUSDT: OVERSOLD     conf=19% RSI=15.6/17.3/29.2/24.5
+[07:00:28]     BNBUSDT: OVERSOLD     conf=19% RSI=14.9/17.9/32.5/41.2
+[07:00:35]     LINKUSDT: OVERSOLD     conf=25% RSI=10.1/16.6/37.5/27.9
+[07:00:41]     SOLUSDT: OVERSOLD     conf=19% RSI=10.8/16.2/32.3/23.3
+[07:00:47]     PAXGUSDT: WAIT         conf=18% RSI=44.6/43.3/39.3/46.0
+[07:00:47] Sleep 180s...
+
+[07:03:54]     BTCUSDT: OVERSOLD     conf=28% RSI=13.3/28.1/37.2/42.8
+[07:04:00]     ETHUSDT: OVERSOLD     conf=19% RSI=8.9/16.4/33.2/28.3
+[07:04:06]     XRPUSDT: OVERSOLD     conf=19% RSI=19.2/18.6/29.9/24.8
+[07:04:13]     BNBUSDT: OVERSOLD     conf=24% RSI=14.7/17.5/32.2/41.2
+[07:04:19]     LINKUSDT: OVERSOLD     conf=25% RSI=9.7/16.2/36.9/27.7
+[07:04:25]     SOLUSDT: OVERSOLD     conf=19% RSI=9.8/15.7/32.0/23.2
+[07:04:32]     PAXGUSDT: WAIT         conf=30% RSI=46.7/44.2/39.4/46.0
+[07:04:32] Sleep 180s...
+
+[07:07:38]     BTCUSDT: OVERSOLD     conf=33% RSI=8.8/24.6/33.7/41.3
+[07:07:45]     ETHUSDT: OVERSOLD     conf=24% RSI=6.5/14.0/29.5/27.1
+[07:07:51]     XRPUSDT: OVERSOLD     conf=24% RSI=11.5/15.1/27.2/23.5
