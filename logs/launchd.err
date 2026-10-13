@@ -20,3 +20,5 @@ Python(9538) MallocStackLogging: can't turn off malloc stack logging because it 
 Python(9539) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
 Python(9541) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
 Python(12095) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(12096) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(12098) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
