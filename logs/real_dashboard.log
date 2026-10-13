@@ -2597,3 +2597,94 @@ Traceback (most recent call last):
     print(f"err: {e}")
     ~~~~~^^^^^^^^^^^^^
 OSError: [Errno 28] No space left on device
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[08:49:39 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[08:50:28 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[09:12:46 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:13:35 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:14:25 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:15:14 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:16:03 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:16:52 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:17:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:18:30 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:19:20 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:20:09 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:20:58 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:21:47 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:22:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:23:26 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:24:15 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:25:05 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:25:56 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:26:45 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:27:35 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:28:24 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:29:13 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:30:02 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:30:52 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:31:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:32:31 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:33:20 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:34:09 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:34:58 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:35:47 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:36:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:37:26 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:38:16 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:39:05 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:39:54 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:40:43 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:41:33 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:42:22 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:43:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:44:00 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:44:49 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:45:38 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:46:28 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:47:17 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:48:06 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:48:55 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:49:44 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:50:34 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:51:23 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:52:12 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:53:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:53:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:54:40 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:55:29 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:56:19 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:57:08 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:57:57 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:58:46 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[09:59:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[10:00:25 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
