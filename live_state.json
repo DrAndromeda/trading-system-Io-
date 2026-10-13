@@ -36323,10 +36323,46 @@
       "size": 0.000715,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-13T10:43:20.071208+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 56,
+      "price": 83323.72,
+      "rsi": {
+        "15m": 36.7,
+        "1h": 52.4,
+        "4h": 53.6,
+        "6h": 55.6,
+        "12h": 36.8,
+        "1d": 48.7,
+        "3d": 61.4,
+        "1w": 74.0,
+        "1M": 38.2
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.25,
+      "entry": 83323.72,
+      "stop": 82702.3,
+      "take": 84877.27,
+      "size": 0.00072,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 660,
+  "cycle": 672,
   "positions": {
     "PAXGUSDT": {
       "symbol": "PAXGUSDT",
@@ -36342,13 +36378,13 @@
     },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "entry": 83933.19,
+      "entry": 83323.72,
       "signal": "LONG",
-      "stop": 83405.618571,
-      "initial_stop": 83405.618571,
-      "take": 85252.118571,
-      "size": 0.000715,
-      "entry_ts": "2026-10-13T08:02:09.179273+00:00",
+      "stop": 82702.3,
+      "initial_stop": 82702.3,
+      "take": 84877.27,
+      "size": 0.00072,
+      "entry_ts": "2026-10-13T10:43:50.232428+00:00",
       "confidence": 56,
       "trail_updates": 0
     }
@@ -36433,6 +36469,22 @@
       "exit_price": 2520.675,
       "exit_reason": "STOP",
       "pnl_pct": -0.81
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 83933.19,
+      "signal": "LONG",
+      "stop": 83405.618571,
+      "initial_stop": 83405.618571,
+      "take": 85252.118571,
+      "size": 0.000715,
+      "entry_ts": "2026-10-13T08:02:09.179273+00:00",
+      "confidence": 56,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-13T10:40:15.042491+00:00",
+      "exit_price": 83405.618571,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.63
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
