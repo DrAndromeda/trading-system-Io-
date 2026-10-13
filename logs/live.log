@@ -77817,3 +77817,35 @@ Python(78859) MallocStackLogging: can't turn off malloc stack logging because it
 [05:24:17]     SOLUSDT: OVERSOLD     conf=19% RSI=17.2/42.7/34.1/26.4
 [05:24:22]     PAXGUSDT: WAIT         conf=25% RSI=45.3/32.8/38.9/45.1
 Python(80790) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(80791) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(80793) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[05:24:23] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[05:24:23] Sleep 180s...
+
+[05:27:28]   L BTCUSDT: LONG         conf=55% RSI=64.9/46.0/46.3/49.3
+[05:27:33]     ETHUSDT: WAIT         conf=34% RSI=52.7/44.5/45.5/35.9
+[05:27:39]     XRPUSDT: WAIT         conf=27% RSI=38.1/46.5/33.5/30.7
+[05:27:44]     BNBUSDT: WAIT         conf=26% RSI=57.3/46.2/38.5/44.6
+[05:27:49]     LINKUSDT: WAIT         conf=25% RSI=41.9/43.6/38.1/32.3
+[05:27:54]     SOLUSDT: OVERSOLD     conf=19% RSI=16.9/42.5/34.1/26.3
+[05:27:59]     PAXGUSDT: WAIT         conf=25% RSI=45.3/32.8/38.9/45.1
+[05:27:59] Sleep 180s...
+
+[05:31:04]   L BTCUSDT: LONG         conf=55% RSI=64.9/46.7/46.6/49.3
+[05:31:09]     ETHUSDT: WAIT         conf=34% RSI=54.4/45.4/45.8/36.0
+[05:31:14]     XRPUSDT: WAIT         conf=27% RSI=38.5/47.5/33.7/31.0
+[05:31:19]     BNBUSDT: WAIT         conf=26% RSI=61.0/48.2/39.2/44.9
+[05:31:24]     LINKUSDT: WAIT         conf=32% RSI=49.1/45.2/38.7/32.6
+[05:31:29]     SOLUSDT: OVERSOLD     conf=19% RSI=16.6/43.2/34.2/26.5
+[05:31:34]     PAXGUSDT: WAIT         conf=25% RSI=47.0/32.8/38.9/45.1
+[05:31:34] Sleep 180s...
+
+[05:34:39]   L BTCUSDT: LONG         conf=55% RSI=64.7/46.5/46.5/49.3
+[05:34:44]     ETHUSDT: WAIT         conf=34% RSI=55.5/45.8/45.9/36.1
+[05:34:49]     XRPUSDT: WAIT         conf=27% RSI=37.2/47.2/33.6/30.9
+[05:34:54]     BNBUSDT: WAIT         conf=26% RSI=60.5/47.9/39.1/44.8
+[05:34:59]     LINKUSDT: WAIT         conf=32% RSI=48.1/44.9/38.5/32.5
+[05:35:05]     SOLUSDT: OVERSOLD     conf=19% RSI=12.9/42.6/34.1/26.2
+[05:35:10]     PAXGUSDT: WAIT         conf=25% RSI=47.0/32.8/38.9/45.1
+[05:35:10] Sleep 180s...
+
