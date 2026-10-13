@@ -74319,3 +74319,38 @@ Python(7967) MallocStackLogging: can't turn off malloc stack logging because it 
 [07:36:39]     PAXGUSDT: WAIT         conf=18% RSI=40.3/40.8/37.8/45.5
 [07:36:39] Sleep 180s...
 
+[07:39:44]     BTCUSDT: OVERSOLD     conf=32% RSI=12.8/25.1/34.2/41.5
+[07:39:49]     ETHUSDT: OVERSOLD     conf=23% RSI=10.9/14.5/30.3/27.3
+[07:39:54]     XRPUSDT: OVERSOLD     conf=28% RSI=13.6/14.7/26.7/23.3
+[07:39:59]     BNBUSDT: OVERSOLD     conf=23% RSI=11.9/13.1/28.4/39.5
+[07:40:05]     LINKUSDT: OVERSOLD     conf=25% RSI=8.9/14.5/34.3/26.9
+[07:40:10]     SOLUSDT: OVERSOLD     conf=28% RSI=5.8/12.4/27.8/21.5
+[07:40:15]     PAXGUSDT: WAIT         conf=23% RSI=34.1/38.0/36.0/44.9
+[07:40:15] Sleep 180s...
+
+[07:43:21]     BTCUSDT: OVERSOLD     conf=32% RSI=11.1/24.9/34.0/41.5
+[07:43:26]     ETHUSDT: OVERSOLD     conf=28% RSI=10.8/14.5/30.3/27.3
+[07:43:31]     XRPUSDT: OVERSOLD     conf=28% RSI=11.6/14.4/26.3/23.1
+[07:43:36]     BNBUSDT: OVERSOLD     conf=28% RSI=10.4/12.9/28.1/39.3
+[07:43:41]     LINKUSDT: OVERSOLD     conf=30% RSI=8.6/14.3/33.9/26.7
+[07:43:46]     SOLUSDT: OVERSOLD     conf=28% RSI=5.4/12.0/27.2/21.2
+[07:43:51]     PAXGUSDT: WAIT         conf=23% RSI=34.5/38.2/36.2/44.9
+[07:43:51] Sleep 180s...
+
+[07:46:56]     BTCUSDT: OVERSOLD     conf=32% RSI=8.3/23.8/32.8/40.9
+[07:47:01]     ETHUSDT: OVERSOLD     conf=23% RSI=5.2/13.9/29.2/26.9
+[07:47:06]     XRPUSDT: OVERSOLD     conf=23% RSI=7.7/13.7/25.6/22.7
+[07:47:11]     BNBUSDT: OVERSOLD     conf=23% RSI=6.9/12.3/27.4/39.0
+[07:47:16]     LINKUSDT: OVERSOLD     conf=25% RSI=4.8/13.8/33.1/26.4
+[07:47:21]     SOLUSDT: OVERSOLD     conf=23% RSI=3.9/12.0/27.2/21.1
+[07:47:26]     PAXGUSDT: WAIT         conf=18% RSI=36.3/38.5/36.4/45.0
+[07:47:26] Sleep 180s...
+
+[07:50:31]     BTCUSDT: OVERSOLD     conf=32% RSI=8.0/23.5/32.5/40.7
+[07:50:36]     ETHUSDT: OVERSOLD     conf=23% RSI=5.1/13.8/29.1/26.8
+[07:50:41]     XRPUSDT: OVERSOLD     conf=23% RSI=7.2/13.4/25.0/22.5
+[07:50:46]     BNBUSDT: OVERSOLD     conf=23% RSI=6.6/11.9/26.9/38.7
+[07:50:51]     LINKUSDT: OVERSOLD     conf=25% RSI=4.5/13.4/32.4/26.2
+[07:50:56]     SOLUSDT: OVERSOLD     conf=23% RSI=2.7/11.6/26.5/20.9
+[07:51:01]     PAXGUSDT: WAIT         conf=18% RSI=32.2/36.9/35.3/44.6
+Python(10339) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
