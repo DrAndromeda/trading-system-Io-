@@ -75388,3 +75388,325 @@ Python(30841) MallocStackLogging: can't turn off malloc stack logging because it
 [14:26:12]   L PAXGUSDT: LONG         conf=59% RSI=53.8/65.9/54.1/50.3
 [14:26:12] Sleep 180s...
 
+[14:29:17]     BTCUSDT: WAIT         conf=60% RSI=69.2/62.7/55.6/50.2
+[14:29:22]     ETHUSDT: WAIT         conf=46% RSI=68.7/53.0/53.6/37.5
+[14:29:27]     XRPUSDT: WAIT         conf=42% RSI=59.5/54.5/41.7/31.5
+[14:29:32]     BNBUSDT: WAIT         conf=34% RSI=56.1/49.5/45.0/45.3
+[14:29:37]     LINKUSDT: WAIT         conf=48% RSI=53.0/52.1/49.2/33.1
+[14:29:42]     SOLUSDT: WAIT         conf=42% RSI=61.2/50.9/43.0/29.5
+[14:29:47]   L PAXGUSDT: LONG         conf=68% RSI=52.5/65.0/53.6/50.1
+[14:29:47] Sleep 180s...
+
+[14:32:53]     BTCUSDT: WAIT         conf=48% RSI=75.3/64.0/56.5/50.6
+[14:32:58]     ETHUSDT: WAIT         conf=46% RSI=71.6/54.1/54.4/38.0
+[14:33:03]     XRPUSDT: WAIT         conf=42% RSI=68.2/55.8/42.6/32.1
+[14:33:08]     BNBUSDT: WAIT         conf=42% RSI=60.6/50.5/46.0/45.7
+[14:33:13]     LINKUSDT: WAIT         conf=48% RSI=55.4/53.3/50.1/33.7
+[14:33:18]     SOLUSDT: WAIT         conf=42% RSI=65.2/52.7/44.6/30.6
+[14:33:23]     PAXGUSDT: WAIT         conf=55% RSI=49.6/63.8/52.9/49.9
+[14:33:23] Sleep 180s...
+
+[14:36:28]     BTCUSDT: WAIT         conf=53% RSI=78.9/65.3/57.6/51.2
+[14:36:33]     ETHUSDT: WAIT         conf=39% RSI=74.4/55.3/55.3/38.5
+[14:36:38]     XRPUSDT: WAIT         conf=42% RSI=71.7/57.2/43.6/32.7
+[14:36:43]     BNBUSDT: WAIT         conf=42% RSI=64.6/51.7/46.9/46.0
+[14:36:48]     LINKUSDT: WAIT         conf=52% RSI=59.3/54.9/51.3/34.3
+[14:36:53]     SOLUSDT: WAIT         conf=42% RSI=68.7/53.9/45.7/31.3
+[14:36:58]     PAXGUSDT: WAIT         conf=55% RSI=50.7/64.5/53.3/50.0
+[14:36:58] Sleep 180s...
+
+[14:40:05]     BTCUSDT: WAIT         conf=57% RSI=79.3/65.4/57.7/51.2
+[14:40:10]     ETHUSDT: WAIT         conf=39% RSI=74.9/55.5/55.5/38.6
+[14:40:16]     XRPUSDT: WAIT         conf=42% RSI=71.9/57.3/43.7/32.8
+[14:40:21]     BNBUSDT: WAIT         conf=42% RSI=65.7/52.0/47.1/46.1
+[14:40:26]     LINKUSDT: WAIT         conf=52% RSI=60.0/55.2/51.5/34.5
+[14:40:31]     SOLUSDT: WAIT         conf=47% RSI=70.7/54.6/46.3/31.7
+[14:40:36]   L PAXGUSDT: LONG         conf=63% RSI=53.1/66.1/54.2/50.3
+[14:40:36] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:40:36] Sleep 180s...
+
+[14:43:41]     BTCUSDT: WAIT         conf=57% RSI=76.7/64.4/56.9/50.8
+[14:43:46]     ETHUSDT: WAIT         conf=44% RSI=72.2/54.4/54.6/38.1
+[14:43:51]     XRPUSDT: WAIT         conf=47% RSI=71.1/57.0/43.4/32.7
+[14:43:56]     BNBUSDT: WAIT         conf=47% RSI=65.0/51.8/47.0/46.1
+[14:44:01]     LINKUSDT: WAIT         conf=52% RSI=59.0/54.7/51.2/34.3
+[14:44:06]     SOLUSDT: WAIT         conf=47% RSI=67.6/53.5/45.3/31.1
+[14:44:11]     PAXGUSDT: WAIT         conf=53% RSI=43.9/60.1/50.5/49.1
+[14:44:11] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:44:11] Sleep 180s...
+
+[14:47:16]     BTCUSDT: WAIT         conf=52% RSI=76.8/65.0/57.3/51.0
+[14:47:21]     ETHUSDT: WAIT         conf=39% RSI=72.4/55.0/55.0/38.5
+[14:47:26]     XRPUSDT: WAIT         conf=35% RSI=72.4/57.8/44.0/33.1
+[14:47:31]     BNBUSDT: WAIT         conf=42% RSI=63.6/52.6/47.6/46.3
+[14:47:37]     LINKUSDT: WAIT         conf=52% RSI=65.4/55.7/51.9/34.7
+[14:47:42]     SOLUSDT: WAIT         conf=42% RSI=69.2/54.6/46.3/31.7
+[14:47:47]     PAXGUSDT: WAIT         conf=55% RSI=46.8/63.6/52.8/49.9
+[14:47:47] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:47:47] Sleep 180s...
+
+[14:50:52]     BTCUSDT: WAIT         conf=52% RSI=77.4/65.2/57.5/51.1
+[14:50:57]     ETHUSDT: WAIT         conf=39% RSI=73.2/55.3/55.3/38.5
+[14:51:02]     XRPUSDT: WAIT         conf=35% RSI=72.2/57.7/44.0/33.0
+[14:51:07]     BNBUSDT: WAIT         conf=42% RSI=60.6/51.8/46.9/46.1
+[14:51:12]     LINKUSDT: WAIT         conf=52% RSI=65.4/55.7/51.9/34.7
+[14:51:17]     SOLUSDT: WAIT         conf=42% RSI=67.9/54.1/45.9/31.4
+[14:51:22]     PAXGUSDT: WAIT         conf=48% RSI=44.1/61.9/51.7/49.5
+[14:51:22] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:51:22] Sleep 180s...
+
+[14:54:27]     BTCUSDT: WAIT         conf=52% RSI=77.2/65.1/57.5/51.1
+[14:54:32]     ETHUSDT: WAIT         conf=39% RSI=73.1/55.2/55.2/38.4
+[14:54:37]     XRPUSDT: WAIT         conf=35% RSI=73.1/58.0/44.2/33.2
+[14:54:42]     BNBUSDT: WAIT         conf=42% RSI=61.3/51.9/47.1/46.1
+[14:54:47]     LINKUSDT: WAIT         conf=52% RSI=65.8/55.9/52.0/34.8
+[14:54:52]     SOLUSDT: WAIT         conf=42% RSI=67.9/54.1/45.9/31.5
+[14:54:58]     PAXGUSDT: WAIT         conf=55% RSI=47.7/64.3/53.2/50.0
+[14:54:58] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:54:58] Sleep 180s...
+
+[14:58:03]     BTCUSDT: WAIT         conf=57% RSI=75.8/64.7/57.1/50.9
+[14:58:08]     ETHUSDT: WAIT         conf=46% RSI=71.8/54.7/54.8/38.2
+[14:58:13]     XRPUSDT: WAIT         conf=42% RSI=71.0/57.2/43.6/32.8
+[14:58:18]     BNBUSDT: WAIT         conf=42% RSI=57.9/51.3/46.5/45.9
+[14:58:23]     LINKUSDT: WAIT         conf=52% RSI=64.5/55.3/51.6/34.5
+[14:58:28]     SOLUSDT: WAIT         conf=42% RSI=65.8/53.6/45.3/31.1
+[14:58:33]     PAXGUSDT: WAIT         conf=55% RSI=46.8/63.6/52.8/49.9
+[14:58:33] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[14:58:33] Sleep 180s...
+
+[15:01:38]   L BTCUSDT: LONG         conf=56% RSI=74.0/65.5/58.6/50.9
+[15:01:43]     ETHUSDT: WAIT         conf=46% RSI=65.6/53.4/55.7/37.9
+[15:01:48]     XRPUSDT: WAIT         conf=42% RSI=68.5/58.2/46.7/32.6
+[15:01:53]     BNBUSDT: WAIT         conf=42% RSI=55.7/52.5/50.5/45.9
+[15:01:59]     LINKUSDT: WAIT         conf=52% RSI=61.0/55.0/54.7/34.3
+[15:02:04]     SOLUSDT: WAIT         conf=42% RSI=59.8/53.8/47.7/30.7
+[15:02:09]   L PAXGUSDT: LONG         conf=52% RSI=39.5/63.3/50.4/49.5
+[15:02:09]   BTCUSDT OPENED LONG @ $83933.19 | SL $83405.618571 | TP $85252.118571
+[15:02:09] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:02:09] Sleep 180s...
+
+[15:05:14]   L BTCUSDT: LONG         conf=56% RSI=74.6/65.7/58.8/51.0
+[15:05:19]     ETHUSDT: WAIT         conf=46% RSI=66.7/53.7/55.9/38.0
+[15:05:24]     XRPUSDT: WAIT         conf=42% RSI=69.5/58.6/47.0/32.8
+[15:05:29]     BNBUSDT: WAIT         conf=42% RSI=56.2/52.6/50.6/45.9
+[15:05:34]     LINKUSDT: WAIT         conf=52% RSI=61.4/55.2/55.0/34.5
+[15:05:39]     SOLUSDT: WAIT         conf=42% RSI=62.0/54.3/48.1/30.9
+[15:05:44]   L PAXGUSDT: LONG         conf=52% RSI=39.6/63.5/50.5/49.5
+[15:05:44] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:05:44] Sleep 180s...
+
+[15:08:49]   L BTCUSDT: LONG         conf=56% RSI=77.0/66.4/59.4/51.4
+[15:08:54]     ETHUSDT: WAIT         conf=46% RSI=67.4/53.9/56.1/38.1
+[15:08:59]     XRPUSDT: WAIT         conf=42% RSI=71.5/59.3/47.5/33.2
+[15:09:04]     BNBUSDT: WAIT         conf=42% RSI=59.3/53.4/51.2/46.2
+[15:09:10]     LINKUSDT: WAIT         conf=52% RSI=63.0/55.7/55.4/34.8
+[15:09:15]     SOLUSDT: WAIT         conf=42% RSI=62.6/54.4/48.2/31.0
+[15:09:20]   L PAXGUSDT: LONG         conf=52% RSI=39.7/63.5/50.5/49.5
+[15:09:20] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:09:20] Sleep 180s...
+
+[15:12:25]   L BTCUSDT: LONG         conf=61% RSI=77.6/66.6/59.6/51.5
+[15:12:30]     ETHUSDT: WAIT         conf=46% RSI=68.2/54.2/56.3/38.2
+[15:12:35]     XRPUSDT: WAIT         conf=35% RSI=72.1/59.5/47.7/33.3
+[15:12:40]     BNBUSDT: WAIT         conf=42% RSI=61.0/53.8/51.6/46.3
+[15:12:45]     LINKUSDT: WAIT         conf=52% RSI=63.2/55.8/55.5/34.8
+[15:12:50]     SOLUSDT: WAIT         conf=42% RSI=63.6/54.8/48.6/31.3
+[15:12:55]   L PAXGUSDT: LONG         conf=52% RSI=44.5/65.4/52.3/50.1
+[15:12:55] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:12:55] Sleep 180s...
+
+[15:16:00]   L BTCUSDT: LONG         conf=56% RSI=73.6/66.4/59.5/51.4
+[15:16:05]     ETHUSDT: WAIT         conf=46% RSI=64.2/54.2/56.3/38.3
+[15:16:10]     XRPUSDT: WAIT         conf=42% RSI=69.1/59.3/47.6/33.2
+[15:16:15]     BNBUSDT: WAIT         conf=42% RSI=58.3/53.5/51.3/46.2
+[15:16:20]     LINKUSDT: WAIT         conf=52% RSI=56.5/55.5/55.2/34.6
+[15:16:26]     SOLUSDT: WAIT         conf=42% RSI=61.1/54.8/48.5/31.2
+[15:16:31]   L PAXGUSDT: LONG         conf=59% RSI=45.3/65.9/52.8/50.2
+[15:16:31] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:16:31] Sleep 180s...
+
+[15:19:36]   L BTCUSDT: LONG         conf=63% RSI=69.9/66.0/59.0/51.2
+[15:19:41]     ETHUSDT: WAIT         conf=46% RSI=62.9/54.0/56.1/38.1
+[15:19:46]     XRPUSDT: WAIT         conf=42% RSI=67.0/58.9/47.2/33.0
+[15:19:51]     BNBUSDT: WAIT         conf=42% RSI=54.9/52.7/50.7/45.9
+[15:19:56]     LINKUSDT: WAIT         conf=52% RSI=54.4/54.9/54.7/34.3
+[15:20:02]     SOLUSDT: WAIT         conf=42% RSI=59.1/54.4/48.2/31.0
+[15:20:07]   L PAXGUSDT: LONG         conf=68% RSI=46.4/66.2/53.1/50.3
+[15:20:07] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:20:07] Sleep 180s...
+
+[15:23:12]   L BTCUSDT: LONG         conf=68% RSI=71.0/66.1/59.2/51.2
+[15:23:17]     ETHUSDT: WAIT         conf=46% RSI=64.4/54.2/56.3/38.3
+[15:23:22]     XRPUSDT: WAIT         conf=42% RSI=67.2/58.9/47.2/33.0
+[15:23:27]     BNBUSDT: WAIT         conf=42% RSI=56.3/53.1/50.9/46.0
+[15:23:33]     LINKUSDT: WAIT         conf=52% RSI=54.4/54.9/54.7/34.3
+[15:23:38]     SOLUSDT: WAIT         conf=42% RSI=61.3/54.8/48.6/31.3
+[15:23:43]   L PAXGUSDT: LONG         conf=68% RSI=45.3/65.9/52.8/50.2
+[15:23:43] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:23:43] Sleep 180s...
+
+[15:26:48]   L BTCUSDT: LONG         conf=68% RSI=66.4/65.5/58.6/50.9
+[15:26:53]     ETHUSDT: WAIT         conf=46% RSI=62.5/53.9/56.1/38.1
+[15:26:58]     XRPUSDT: WAIT         conf=47% RSI=65.0/58.5/46.9/32.8
+[15:27:03]     BNBUSDT: WAIT         conf=42% RSI=53.5/52.4/50.4/45.8
+[15:27:08]     LINKUSDT: WAIT         conf=52% RSI=52.6/54.3/54.2/34.1
+[15:27:13]     SOLUSDT: WAIT         conf=42% RSI=59.1/54.4/48.2/31.0
+[15:27:18]   L PAXGUSDT: LONG         conf=61% RSI=44.8/65.7/52.6/50.2
+[15:27:18] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:27:18] Sleep 180s...
+
+[15:30:23]   L BTCUSDT: LONG         conf=63% RSI=58.9/65.5/58.6/50.9
+[15:30:28]     ETHUSDT: WAIT         conf=46% RSI=59.0/54.1/56.3/38.2
+[15:30:33]     XRPUSDT: WAIT         conf=42% RSI=58.5/58.4/46.8/32.7
+[15:30:38]     BNBUSDT: WAIT         conf=35% RSI=44.4/52.2/50.3/45.8
+[15:30:43]     LINKUSDT: WAIT         conf=45% RSI=43.0/53.6/53.6/33.8
+[15:30:48]     SOLUSDT: WAIT         conf=42% RSI=49.6/53.7/47.6/30.6
+[15:30:54]   L PAXGUSDT: LONG         conf=63% RSI=46.9/67.5/54.6/50.9
+[15:30:54] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:30:54] Sleep 180s...
+
+[15:33:59]   L BTCUSDT: LONG         conf=63% RSI=58.9/65.5/58.6/50.9
+[15:34:04]     ETHUSDT: WAIT         conf=51% RSI=60.2/54.4/56.5/38.3
+[15:34:09]     XRPUSDT: WAIT         conf=42% RSI=59.5/58.6/47.0/32.8
+[15:34:14]     BNBUSDT: WAIT         conf=35% RSI=44.2/52.2/50.2/45.8
+[15:34:19]     LINKUSDT: WAIT         conf=41% RSI=42.8/53.5/53.5/33.7
+[15:34:24]     SOLUSDT: WAIT         conf=42% RSI=49.6/53.7/47.6/30.6
+[15:34:29]   L PAXGUSDT: LONG         conf=68% RSI=47.5/67.7/54.8/50.9
+[15:34:29] Sleep 180s...
+
+[15:37:34]   L BTCUSDT: LONG         conf=63% RSI=56.6/65.1/58.3/50.8
+[15:37:39]     ETHUSDT: WAIT         conf=55% RSI=56.8/53.7/55.9/38.0
+[15:37:44]     XRPUSDT: WAIT         conf=42% RSI=57.0/58.1/46.6/32.5
+[15:37:49]     BNBUSDT: WAIT         conf=35% RSI=41.9/51.5/49.7/45.5
+[15:37:54]     LINKUSDT: WAIT         conf=46% RSI=41.6/53.0/53.1/33.5
+[15:38:00]     SOLUSDT: WAIT         conf=42% RSI=47.4/53.2/47.2/30.3
+[15:38:05]   L PAXGUSDT: LONG         conf=61% RSI=41.2/65.0/51.8/49.9
+[15:38:05] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:38:05] Sleep 180s...
+
+[15:41:10]   L BTCUSDT: LONG         conf=72% RSI=52.4/63.9/57.5/50.4
+[15:41:15]     ETHUSDT: WAIT         conf=55% RSI=54.5/53.3/55.6/37.8
+[15:41:20]     XRPUSDT: WAIT         conf=47% RSI=56.6/58.0/46.5/32.5
+[15:41:25]     BNBUSDT: WAIT         conf=40% RSI=41.2/51.3/49.5/45.5
+[15:41:30]     LINKUSDT: WAIT         conf=46% RSI=41.6/53.0/53.1/33.5
+[15:41:35]     SOLUSDT: WAIT         conf=42% RSI=46.3/52.9/47.0/30.1
+[15:41:40]   L PAXGUSDT: LONG         conf=61% RSI=41.3/65.0/51.9/49.9
+[15:41:40] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:41:40] Sleep 180s...
+
+[15:44:45]   L BTCUSDT: LONG         conf=72% RSI=52.5/64.0/57.5/50.4
+[15:44:50]     ETHUSDT: WAIT         conf=55% RSI=54.1/53.2/55.5/37.8
+[15:44:55]     XRPUSDT: WAIT         conf=47% RSI=58.7/58.4/46.8/32.7
+[15:45:00]     BNBUSDT: WAIT         conf=40% RSI=41.8/51.5/49.7/45.5
+[15:45:06]     LINKUSDT: WAIT         conf=45% RSI=39.5/53.6/53.6/33.6
+[15:45:11]     SOLUSDT: WAIT         conf=42% RSI=48.8/52.9/47.0/30.1
+[15:45:17]   L PAXGUSDT: LONG         conf=56% RSI=43.2/63.5/50.5/49.5
+[15:45:17] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:45:17] Sleep 180s...
+
+[15:48:22]   L BTCUSDT: LONG         conf=67% RSI=48.7/62.8/56.7/50.1
+[15:48:27]     ETHUSDT: WAIT         conf=50% RSI=46.7/52.5/54.9/37.5
+[15:48:32]     XRPUSDT: WAIT         conf=42% RSI=57.3/57.8/46.4/32.4
+[15:48:37]     BNBUSDT: WAIT         conf=35% RSI=40.7/50.8/49.2/45.3
+[15:48:42]     LINKUSDT: WAIT         conf=45% RSI=39.4/53.5/53.5/33.7
+[15:48:47]     SOLUSDT: WAIT         conf=42% RSI=46.4/52.3/46.5/29.7
+[15:48:52]   L PAXGUSDT: LONG         conf=63% RSI=46.5/65.2/52.1/50.0
+[15:48:52] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:48:52] Sleep 180s...
+
+[15:51:57]   L BTCUSDT: LONG         conf=67% RSI=45.8/61.7/56.0/49.8
+[15:52:02]     ETHUSDT: WAIT         conf=43% RSI=45.0/52.1/54.5/37.3
+[15:52:07]     XRPUSDT: WAIT         conf=42% RSI=55.3/57.2/46.1/32.2
+[15:52:12]     BNBUSDT: WAIT         conf=35% RSI=39.6/50.5/48.9/45.2
+[15:52:17]     LINKUSDT: WAIT         conf=54% RSI=39.5/53.6/53.6/33.8
+[15:52:22]     SOLUSDT: WAIT         conf=35% RSI=42.5/51.1/45.7/29.0
+[15:52:27]   L PAXGUSDT: LONG         conf=56% RSI=42.8/63.2/50.3/49.4
+[15:52:27] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:52:27] Sleep 180s...
+
+[15:55:32]   L BTCUSDT: LONG         conf=72% RSI=47.8/62.5/56.5/50.1
+[15:55:38]     ETHUSDT: WAIT         conf=43% RSI=44.6/52.0/54.4/37.2
+[15:55:43]     XRPUSDT: WAIT         conf=47% RSI=55.0/57.1/46.1/32.2
+[15:55:48]     BNBUSDT: WAIT         conf=40% RSI=40.8/50.9/49.2/45.4
+[15:55:53]     LINKUSDT: WAIT         conf=54% RSI=39.5/53.6/53.6/33.8
+[15:55:58]     SOLUSDT: WAIT         conf=40% RSI=43.2/51.3/45.8/29.1
+[15:56:03]   L PAXGUSDT: LONG         conf=56% RSI=44.4/64.4/51.2/49.7
+[15:56:03] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[15:56:03] Sleep 180s...
+
+[15:59:08]   L BTCUSDT: LONG         conf=72% RSI=46.2/61.7/56.0/49.8
+[15:59:13]     ETHUSDT: WAIT         conf=43% RSI=41.6/51.1/53.6/36.8
+[15:59:18]     XRPUSDT: WAIT         conf=47% RSI=52.0/56.2/45.6/31.8
+[15:59:23]     BNBUSDT: WAIT         conf=44% RSI=39.6/50.5/48.9/45.2
+[15:59:28]     LINKUSDT: WAIT         conf=50% RSI=39.1/53.4/53.5/33.7
+[15:59:33]     SOLUSDT: WAIT         conf=40% RSI=40.7/50.5/45.2/28.6
+[15:59:38]   L PAXGUSDT: LONG         conf=56% RSI=43.6/63.9/50.8/49.6
+[15:59:38] Sleep 180s...
+
+[16:02:43]   L BTCUSDT: LONG         conf=56% RSI=44.8/56.0/54.5/49.1
+[16:02:48]     ETHUSDT: WAIT         conf=31% RSI=38.8/47.9/52.2/36.0
+[16:02:53]     XRPUSDT: WAIT         conf=40% RSI=44.2/50.6/43.7/30.1
+[16:02:59]     BNBUSDT: WAIT         conf=27% RSI=38.3/44.9/47.5/44.6
+[16:03:04]     LINKUSDT: WAIT         conf=33% RSI=32.8/48.3/51.2/32.4
+[16:03:09]     SOLUSDT: WAIT         conf=27% RSI=38.1/45.9/44.1/27.5
+[16:03:14]   L PAXGUSDT: LONG         conf=59% RSI=46.7/62.8/50.7/49.5
+[16:03:14] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[16:03:14] Sleep 180s...
+
+[16:06:19]   L BTCUSDT: LONG         conf=63% RSI=45.1/56.1/54.5/49.2
+[16:06:24]     ETHUSDT: WAIT         conf=27% RSI=37.5/47.5/51.8/35.8
+[16:06:29]     XRPUSDT: WAIT         conf=40% RSI=44.7/50.8/43.9/30.3
+[16:06:34]     BNBUSDT: WAIT         conf=27% RSI=38.8/45.1/47.6/44.7
+[16:06:39]     LINKUSDT: WAIT         conf=38% RSI=33.6/48.7/51.5/32.6
+[16:06:44]     SOLUSDT: WAIT         conf=27% RSI=38.8/46.2/44.3/27.7
+[16:06:49]   L PAXGUSDT: LONG         conf=59% RSI=48.5/63.6/51.4/49.8
+[16:06:49] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[16:06:49] Sleep 180s...
+
+[16:09:54]   L BTCUSDT: LONG         conf=68% RSI=48.6/57.4/55.4/49.6
+[16:09:59]     ETHUSDT: WAIT         conf=31% RSI=41.5/48.8/52.9/36.4
+[16:10:05]     XRPUSDT: WAIT         conf=47% RSI=50.4/52.8/44.9/31.3
+[16:10:10]     BNBUSDT: WAIT         conf=32% RSI=44.1/46.6/48.7/45.2
+[16:10:15]     LINKUSDT: WAIT         conf=38% RSI=36.3/49.9/52.4/33.1
+[16:10:20]     SOLUSDT: WAIT         conf=32% RSI=42.2/47.2/45.1/28.4
+[16:10:25]   L PAXGUSDT: LONG         conf=59% RSI=48.1/63.4/51.3/49.7
+[16:10:25] CYCLE ERROR: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/live_stats.html'
+[16:10:25] Sleep 180s...
+
+[16:13:31]   L BTCUSDT: LONG         conf=68% RSI=47.9/57.2/55.3/49.5
+[16:13:36]     ETHUSDT: WAIT         conf=36% RSI=39.5/48.1/52.3/36.0
+[16:13:41]     XRPUSDT: WAIT         conf=47% RSI=46.6/51.5/44.2/30.6
+[16:13:46]     BNBUSDT: WAIT         conf=32% RSI=39.6/45.4/47.8/44.8
+[16:13:51]     LINKUSDT: WAIT         conf=38% RSI=33.8/48.8/51.6/32.6
+[16:13:56]     SOLUSDT: WAIT         conf=32% RSI=39.8/46.5/44.5/27.9
+[16:14:01]   L PAXGUSDT: LONG         conf=59% RSI=46.3/62.6/50.5/49.5
+[16:14:01] Sleep 180s...
+
+[16:17:06]   L BTCUSDT: LONG         conf=56% RSI=43.0/56.7/55.0/49.4
+[16:17:11]     ETHUSDT: WAIT         conf=31% RSI=31.9/47.8/52.1/36.0
+[16:17:16]     XRPUSDT: WAIT         conf=35% RSI=38.6/51.4/44.2/30.6
+[16:17:21]     BNBUSDT: WAIT         conf=27% RSI=37.3/45.2/47.7/44.7
+[16:17:26]     LINKUSDT: OVERSOLD     conf=33% RSI=26.3/48.8/51.6/32.6
+[16:17:31]     SOLUSDT: WAIT         conf=27% RSI=33.9/46.4/44.4/27.9
+[16:17:36]   L PAXGUSDT: LONG         conf=52% RSI=41.8/62.2/50.2/49.4
+[16:17:36] Sleep 180s...
+
+[16:20:41]   L BTCUSDT: LONG         conf=56% RSI=43.7/57.0/55.1/49.5
+[16:20:46]     ETHUSDT: WAIT         conf=31% RSI=32.4/48.0/52.3/36.1
+[16:20:51]     XRPUSDT: WAIT         conf=35% RSI=37.9/51.2/44.0/30.4
+[16:20:56]     BNBUSDT: WAIT         conf=27% RSI=36.1/44.8/47.4/44.6
+[16:21:01]     LINKUSDT: OVERSOLD     conf=33% RSI=27.2/49.0/51.7/32.7
+[16:21:06]     SOLUSDT: WAIT         conf=27% RSI=34.0/46.4/44.4/27.9
+[16:21:12]   L PAXGUSDT: LONG         conf=52% RSI=41.2/61.7/49.9/49.3
+[16:21:12] Sleep 180s...
+
+[16:24:17]   L BTCUSDT: LONG         conf=56% RSI=43.4/56.9/55.1/49.4
+[16:24:22]     ETHUSDT: WAIT         conf=31% RSI=32.2/47.9/52.2/36.0
+[16:24:27]     XRPUSDT: WAIT         conf=35% RSI=35.7/50.3/43.5/30.1
+[16:24:32]     BNBUSDT: WAIT         conf=27% RSI=35.7/44.6/47.2/44.5
+[16:24:37]     LINKUSDT: OVERSOLD     conf=38% RSI=26.8/48.9/51.6/32.7
+[16:24:42]     SOLUSDT: WAIT         conf=27% RSI=33.8/46.3/44.4/27.8
+[16:24:47]   L PAXGUSDT: LONG         conf=52% RSI=40.7/61.3/49.6/49.2
+[16:24:47] Sleep 180s...
+
