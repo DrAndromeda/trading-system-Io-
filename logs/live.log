@@ -75831,3 +75831,5 @@ Python(37875) MallocStackLogging: can't turn off malloc stack logging because it
 [17:11:24]     SOLUSDT: WAIT         conf=27% RSI=30.4/45.0/43.7/27.2
 [17:11:29]   L PAXGUSDT: LONG         conf=59% RSI=51.0/60.4/50.2/49.4
 Python(39817) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(39818) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(39820) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
