@@ -36251,11 +36251,60 @@
       "size": 4.502814,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-13T07:00:51.900475+00:00",
+      "symbol": "PAXGUSDT",
+      "signal": "LONG",
+      "confidence": 59,
+      "price": 4194.15,
+      "rsi": {
+        "15m": 62.3,
+        "1h": 66.3,
+        "4h": 54.4,
+        "6h": 54.2,
+        "12h": 54.0,
+        "1d": 50.3,
+        "3d": 41.0,
+        "1w": 54.3,
+        "1M": 59.1
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "down",
+        "12h": "down",
+        "1d": "down",
+        "3d": "down",
+        "1w": "up",
+        "1M": "up"
+      },
+      "atr_pct": 0.1,
+      "entry": 4194.15,
+      "stop": 4181.556429,
+      "take": 4225.633929,
+      "size": 0.014306,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 576,
-  "positions": {},
+  "cycle": 612,
+  "positions": {
+    "PAXGUSDT": {
+      "symbol": "PAXGUSDT",
+      "entry": 4194.15,
+      "signal": "LONG",
+      "stop": 4181.556429,
+      "initial_stop": 4181.556429,
+      "take": 4225.633929,
+      "size": 0.014306,
+      "entry_ts": "2026-10-13T07:00:51.906106+00:00",
+      "confidence": 59,
+      "trail_updates": 0
+    }
+  },
   "closed": [
     {
       "symbol": "XRPUSDT",
