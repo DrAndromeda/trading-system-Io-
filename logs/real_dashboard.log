@@ -2687,4 +2687,21 @@ err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboar
 [09:57:57 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
 [09:58:46 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
 [09:59:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
-[10:00:25 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[10:00:25 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/real_dashboard.py", line 340, in <module>
+    render()
+    ~~~~~~^^
+  File "/Users/andromeda/crypto-carry/real_dashboard.py", line 334, in render
+    (DASH / "real_binance.html").write_text(html)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+object address  : 0x104909340
+object refcount : 3
+object type     : 0x105c80ea0
+object type name: OSError
+object repr     : 
+lost sys.stderr
+
+
+
+
+
