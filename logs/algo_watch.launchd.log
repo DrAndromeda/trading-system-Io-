@@ -54359,3 +54359,5 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 2026-10-13 10:41:08 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-13 10:41:39 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-13 10:42:09 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-13 10:42:40 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-13 10:43:10 INFO активных: 0 | ордеров: 0 | stale: 0

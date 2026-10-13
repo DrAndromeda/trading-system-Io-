@@ -5747,3 +5747,6 @@
 [10:42:19]     LINKUSDT: WAIT         conf=25% RSI=79.7/42.9/46.6/32.5
 [10:42:25]     SOLUSDT: WAIT         conf=19% RSI=73.1/38.8/39.3/27.7
 [10:42:32]     PAXGUSDT: WAIT         conf=52% RSI=65.7/58.3/47.7/48.3
+[10:42:33] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[10:42:33] Sleep 180s...
+
