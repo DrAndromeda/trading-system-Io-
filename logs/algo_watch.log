@@ -57422,3 +57422,62 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='fapi.binance.com'
 2026-10-14 14:43:42 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-14 14:44:13 INFO активных: 0 | ордеров: 0 | stale: 0
 2026-10-14 14:44:43 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:45:14 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:45:44 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:46:15 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:46:46 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:47:16 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:47:47 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:48:17 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:48:48 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:49:19 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:49:49 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:50:20 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:50:50 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:51:21 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:51:51 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:52:22 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:52:53 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:53:23 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:53:54 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:54:24 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:54:55 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:55:26 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:55:56 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:56:27 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:56:57 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:57:28 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:57:58 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:58:29 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:59:00 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 14:59:30 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:00:06 ERROR [watch] ошибка: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791964801145&recvWindow=5000&signature=9285e267032993a3a158359957e9abe53af47bf2fa4104ea1e22dea06f140d54
+Traceback (most recent call last):
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 83, in main
+    run_once(dry_run=dry_run)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/andromeda/crypto-carry/algo_watch.py", line 50, in run_once
+    orders = get_open_algo_orders()
+  File "/Users/andromeda/crypto-carry/algo_tools.py", line 66, in get_open_algo_orders
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/andromeda/crypto-carry/.venv/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://fapi.binance.com/fapi/v1/openAlgoOrders?timestamp=1791964801145&recvWindow=5000&signature=9285e267032993a3a158359957e9abe53af47bf2fa4104ea1e22dea06f140d54
+2026-10-14 15:00:37 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:01:07 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:01:38 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:02:09 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:02:39 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:03:10 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:03:41 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:04:11 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:04:42 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:05:12 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:05:43 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:06:14 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:06:44 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:07:15 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:07:45 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:08:16 INFO активных: 0 | ордеров: 0 | stale: 0
+2026-10-14 15:08:46 INFO активных: 0 | ордеров: 0 | stale: 0
