@@ -78629,3 +78629,17 @@ Python(85232) MallocStackLogging: can't turn off malloc stack logging because it
 [10:26:17]     SOLUSDT: WAIT         conf=42% RSI=68.1/61.6/39.1/29.9
 [10:26:22]     PAXGUSDT: WAIT         conf=31% RSI=57.5/48.1/39.7/50.8
 Python(97424) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(97425) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(97427) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[10:26:23] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[10:26:23] Sleep 180s...
+
+[10:29:29]   L BTCUSDT: LONG         conf=56% RSI=73.6/60.9/50.8/50.5
+[10:29:34]     ETHUSDT: WAIT         conf=47% RSI=67.7/56.8/46.3/35.4
+[10:29:39]     XRPUSDT: WAIT         conf=47% RSI=63.3/60.0/38.7/31.6
+[10:29:44]     BNBUSDT: WAIT         conf=47% RSI=69.8/61.2/43.5/41.8
+[10:29:49]     LINKUSDT: WAIT         conf=48% RSI=64.3/59.9/42.5/35.2
+[10:29:54]     SOLUSDT: WAIT         conf=42% RSI=68.1/61.6/39.1/29.9
+[10:29:59]     PAXGUSDT: WAIT         conf=31% RSI=56.9/47.5/39.4/50.7
+[10:29:59] Sleep 180s...
+
