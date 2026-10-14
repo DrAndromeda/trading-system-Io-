@@ -79902,3 +79902,8 @@ Python(19400) MallocStackLogging: can't turn off malloc stack logging because it
 [18:20:48]     SOLUSDT: WAIT         conf=34% RSI=45.2/50.1/36.3/28.2
 [18:20:53]     PAXGUSDT: WAIT         conf=10% RSI=34.0/31.3/28.0/46.3
 Python(21442) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(21443) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(21445) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[18:20:54] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[18:20:54] Sleep 180s...
+
