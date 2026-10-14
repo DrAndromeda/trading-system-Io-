@@ -3251,3 +3251,96 @@ Traceback (most recent call last):
     print(f"err: {e}")
     ~~~~~^^^^^^^^^^^^^
 OSError: [Errno 28] No space left on device
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[05:33:00 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:33:50 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:34:39 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:35:29 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:36:18 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:37:08 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:37:57 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:38:47 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:39:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:40:26 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:41:16 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:42:05 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:42:54 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:43:44 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:44:34 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:45:24 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:46:14 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:47:03 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:47:53 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:48:42 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:49:32 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:50:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:51:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:52:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:52:50 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:53:40 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:54:29 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:55:19 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:56:08 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:56:58 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:57:47 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:58:37 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[05:59:27 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:00:17 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:01:06 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:01:56 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:02:45 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:03:35 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:04:24 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:05:14 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:06:03 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:06:53 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:07:42 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:08:32 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:09:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:10:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:11:00 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:11:50 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:12:39 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:13:29 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:14:18 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:15:08 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:15:57 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:16:46 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:17:36 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:18:25 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:19:15 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:20:05 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:20:54 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:21:44 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:22:33 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:23:23 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:24:12 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:25:02 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:25:52 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:26:42 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:27:32 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:28:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:29:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:30:00 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:30:50 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:31:39 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:32:29 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:33:18 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:34:08 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:34:58 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:35:55 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:36:45 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:37:35 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[06:38:24 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
