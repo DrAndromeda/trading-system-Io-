@@ -3751,3 +3751,91 @@ Traceback (most recent call last):
     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 object repr     : 
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[14:38:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:39:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:39:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:40:40 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:41:30 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:42:20 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:43:10 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:44:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:44:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:45:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:46:31 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:47:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:48:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:49:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:49:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:50:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:51:31 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:52:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:53:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:54:02 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[14:54:52 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+err: [Errno 28] No space left on device: '/Users/andromeda/crypto-carry/dashboard/real_binance.html'
+[15:00:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:01:30 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:02:20 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:03:10 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:04:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:04:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:05:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:06:30 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:07:20 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:08:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:09:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:09:51 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:10:41 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:11:31 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:12:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:13:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:14:01 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:14:50 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:15:40 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:16:30 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:17:21 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
+[15:18:11 UTC] bal=$24.9141 pos=0 upnl=$+0.0000 closed=87 wr=20.7% total_pnl=$-9.9812
