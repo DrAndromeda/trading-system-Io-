@@ -36431,10 +36431,118 @@
       "size": 0.563275,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-16T11:07:17.998218+00:00",
+      "symbol": "ETHUSDT",
+      "signal": "LONG",
+      "confidence": 54,
+      "price": 2469.46,
+      "rsi": {
+        "15m": 68.9,
+        "1h": 54.9,
+        "4h": 43.2,
+        "6h": 52.7,
+        "12h": 46.2,
+        "1d": 34.4,
+        "3d": 50.8,
+        "1w": 71.3,
+        "1M": 29.7
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.26,
+      "entry": 2469.46,
+      "stop": 2450.208571,
+      "take": 2517.588571,
+      "size": 0.024297,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-16T11:15:05.378261+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 56,
+      "price": 12.722,
+      "rsi": {
+        "15m": 70.5,
+        "1h": 66.8,
+        "4h": 43.3,
+        "6h": 51.8,
+        "12h": 47.2,
+        "1d": 38.5,
+        "3d": 53.8,
+        "1w": 67.0,
+        "1M": 29.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.45,
+      "entry": 12.722,
+      "stop": 12.548643,
+      "take": 13.155393,
+      "size": 4.71624,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-16T11:22:33.151058+00:00",
+      "symbol": "LINKUSDT",
+      "signal": "LONG",
+      "confidence": 56,
+      "price": 12.715,
+      "rsi": {
+        "15m": 65.7,
+        "1h": 66.3,
+        "4h": 43.1,
+        "6h": 51.6,
+        "12h": 47.0,
+        "1d": 38.3,
+        "3d": 53.7,
+        "1w": 66.9,
+        "1M": 29.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "down"
+      },
+      "atr_pct": 0.46,
+      "entry": 12.715,
+      "stop": 12.541214,
+      "take": 13.149464,
+      "size": 4.718836,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 1848,
+  "cycle": 1860,
   "positions": {
     "SOLUSDT": {
       "symbol": "SOLUSDT",
@@ -36446,6 +36554,18 @@
       "size": 0.563275,
       "entry_ts": "2026-10-16T07:13:16.981242+00:00",
       "confidence": 47,
+      "trail_updates": 0
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "entry": 2469.46,
+      "signal": "LONG",
+      "stop": 2450.208571,
+      "initial_stop": 2450.208571,
+      "take": 2517.588571,
+      "size": 0.024297,
+      "entry_ts": "2026-10-16T11:07:48.598458+00:00",
+      "confidence": 54,
       "trail_updates": 0
     }
   },
