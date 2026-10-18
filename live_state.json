@@ -36938,21 +36938,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 2664,
-  "positions": {
-    "BTCUSDT": {
-      "symbol": "BTCUSDT",
-      "entry": 82150.43,
-      "signal": "LONG",
-      "stop": 81833.400714,
-      "initial_stop": 81833.400714,
-      "take": 82943.003214,
-      "size": 0.00073,
-      "entry_ts": "2026-10-18T10:04:02.251359+00:00",
-      "confidence": 47,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 2676,
+  "positions": {},
   "closed": [
     {
       "symbol": "XRPUSDT",
@@ -37129,6 +37116,22 @@
       "exit_price": 2450.208571,
       "exit_reason": "STOP",
       "pnl_pct": -0.78
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 82150.43,
+      "signal": "LONG",
+      "stop": 81833.400714,
+      "initial_stop": 81833.400714,
+      "take": 82943.003214,
+      "size": 0.00073,
+      "entry_ts": "2026-10-18T10:04:02.251359+00:00",
+      "confidence": 47,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-18T13:25:09.160374+00:00",
+      "exit_price": 81833.400714,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.39
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
