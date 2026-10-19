@@ -36971,10 +36971,82 @@
       "size": 0.000728,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-19T04:34:07.768703+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 46,
+      "price": 727.33,
+      "rsi": {
+        "15m": 61.5,
+        "1h": 70.8,
+        "4h": 55.0,
+        "6h": 44.1,
+        "12h": 36.5,
+        "1d": 27.5,
+        "3d": 47.4,
+        "1w": 69.1,
+        "1M": 44.7
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.15,
+      "entry": 727.33,
+      "stop": 724.012857,
+      "take": 735.622857,
+      "size": 0.082494,
+      "rr": 2.5,
+      "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-19T05:00:23.171238+00:00",
+      "symbol": "SOLUSDT",
+      "signal": "LONG",
+      "confidence": 46,
+      "price": 105.64,
+      "rsi": {
+        "15m": 64.7,
+        "1h": 73.9,
+        "4h": 54.2,
+        "6h": 48.9,
+        "12h": 37.7,
+        "1d": 23.3,
+        "3d": 52.3,
+        "1w": 66.4,
+        "1M": 26.4
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.34,
+      "entry": 105.64,
+      "stop": 104.577143,
+      "take": 108.297143,
+      "size": 0.567967,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 2904,
+  "cycle": 2916,
   "positions": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -36986,6 +37058,18 @@
       "size": 0.000728,
       "entry_ts": "2026-10-19T01:10:58.588299+00:00",
       "confidence": 47,
+      "trail_updates": 0
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "entry": 727.33,
+      "signal": "LONG",
+      "stop": 724.012857,
+      "initial_stop": 724.012857,
+      "take": 735.622857,
+      "size": 0.082494,
+      "entry_ts": "2026-10-19T04:34:25.391674+00:00",
+      "confidence": 46,
       "trail_updates": 0
     }
   },
