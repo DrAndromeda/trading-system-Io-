@@ -88490,21 +88490,8 @@
     }
   ],
   "pushes": 0,
-  "cycle": 4728,
-  "positions": {
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "entry": 744.76,
-      "signal": "LONG",
-      "stop": 739.357857,
-      "initial_stop": 739.357857,
-      "take": 758.265357,
-      "size": 0.080563,
-      "entry_ts": "2026-10-23T14:21:40.338135+00:00",
-      "confidence": 62,
-      "trail_updates": 0
-    }
-  },
+  "cycle": 4740,
+  "positions": {},
   "closed": [
     {
       "symbol": "XRPUSDT",
@@ -89017,6 +89004,22 @@
       "exit_price": 743.688571,
       "exit_reason": "STOP",
       "pnl_pct": -0.6
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 744.76,
+      "signal": "LONG",
+      "stop": 739.357857,
+      "initial_stop": 739.357857,
+      "take": 758.265357,
+      "size": 0.080563,
+      "entry_ts": "2026-10-23T14:21:40.338135+00:00",
+      "confidence": 62,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-23T22:43:19.080722+00:00",
+      "exit_price": 739.357857,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.73
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
