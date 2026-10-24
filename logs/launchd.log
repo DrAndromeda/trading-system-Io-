@@ -46284,3 +46284,112 @@
 [23:47:40]     LINKUSDT: WAIT         conf=16% RSI=35.2/15.0/24.2/29.4
 [23:47:47]     SOLUSDT: WAIT         conf=19% RSI=36.4/19.7/21.8/29.2
 [23:47:53]     PAXGUSDT: WAIT         conf=14% RSI=32.0/34.2/15.3/21.5
+[23:47:55] git: fatal: could not read Password for 'https://DrAndromeda@github.com': Device not configured
+[23:47:55] Sleep 180s...
+
+[23:51:02]     BTCUSDT: WAIT         conf=19% RSI=39.4/30.9/28.6/39.9
+[23:51:08]     ETHUSDT: OVERSOLD     conf=15% RSI=28.6/16.1/23.7/32.3
+[23:51:15]     XRPUSDT: WAIT         conf=15% RSI=42.8/33.4/24.2/31.6
+[23:51:20]     BNBUSDT: WAIT         conf=19% RSI=33.1/13.2/40.9/39.5
+[23:51:27]     LINKUSDT: WAIT         conf=20% RSI=38.0/18.7/26.0/29.6
+[23:51:33]     SOLUSDT: WAIT         conf=23% RSI=39.8/24.5/24.4/29.6
+[23:51:40]     PAXGUSDT: WAIT         conf=14% RSI=36.4/38.0/16.7/21.7
+[23:51:40] Sleep 180s...
+
+[23:54:46]     BTCUSDT: WAIT         conf=23% RSI=39.0/30.6/28.4/39.8
+[23:54:52]     ETHUSDT: OVERSOLD     conf=15% RSI=28.8/16.5/24.4/32.4
+[23:54:58]     XRPUSDT: WAIT         conf=15% RSI=42.3/32.9/24.1/31.6
+[23:55:06]     BNBUSDT: WAIT         conf=19% RSI=34.9/15.5/41.7/39.8
+[23:55:12]     LINKUSDT: WAIT         conf=20% RSI=38.9/19.9/26.6/29.7
+[23:55:18]     SOLUSDT: WAIT         conf=23% RSI=41.0/26.1/25.4/29.7
+[23:55:24]     PAXGUSDT: WAIT         conf=14% RSI=37.0/38.5/16.9/21.7
+[23:55:24] Sleep 180s...
+
+[23:58:31]     BTCUSDT: WAIT         conf=23% RSI=40.0/32.1/29.3/39.9
+[23:58:37]     ETHUSDT: WAIT         conf=15% RSI=30.0/18.2/25.4/32.5
+[23:58:43]     XRPUSDT: WAIT         conf=15% RSI=44.7/35.8/25.9/31.8
+[23:58:50]     BNBUSDT: WAIT         conf=19% RSI=35.8/16.6/41.9/39.8
+[23:58:56]     LINKUSDT: WAIT         conf=20% RSI=39.2/20.4/26.9/29.7
+[23:59:02]     SOLUSDT: WAIT         conf=23% RSI=40.6/25.4/25.1/29.6
+[23:59:09]     PAXGUSDT: WAIT         conf=14% RSI=37.0/38.5/16.9/21.7
+[23:59:09] Sleep 180s...
+
+[00:02:15]     BTCUSDT: WAIT         conf=19% RSI=40.4/31.3/28.5/39.8
+[00:02:22]     ETHUSDT: OVERSOLD     conf=11% RSI=29.7/18.0/24.2/32.4
+[00:02:28]     XRPUSDT: WAIT         conf=11% RSI=43.7/36.1/24.7/31.7
+[00:02:34]     BNBUSDT: WAIT         conf=19% RSI=34.4/16.4/41.6/39.7
+[00:02:40]     LINKUSDT: WAIT         conf=16% RSI=40.7/21.6/27.1/29.7
+[00:02:47]     SOLUSDT: WAIT         conf=19% RSI=40.7/26.2/24.9/29.6
+[00:02:53]     PAXGUSDT: WAIT         conf=10% RSI=36.4/36.3/16.2/21.6
+[00:02:53] Sleep 180s...
+
+[00:05:59]     BTCUSDT: WAIT         conf=19% RSI=41.1/31.7/28.9/39.9
+[00:06:05]     ETHUSDT: OVERSOLD     conf=11% RSI=29.7/18.0/24.2/32.4
+[00:06:12]     XRPUSDT: WAIT         conf=11% RSI=43.4/35.7/24.4/31.6
+[00:06:18]     BNBUSDT: WAIT         conf=19% RSI=33.6/16.0/41.0/39.6
+[00:06:24]     LINKUSDT: WAIT         conf=16% RSI=40.0/21.2/26.3/29.6
+[00:06:30]     SOLUSDT: WAIT         conf=19% RSI=39.9/25.7/24.0/29.5
+[00:06:37]     PAXGUSDT: WAIT         conf=10% RSI=36.4/36.3/16.2/21.6
+[00:06:37] Sleep 180s...
+
+[00:09:43]     BTCUSDT: WAIT         conf=19% RSI=39.7/30.5/27.5/39.7
+[00:09:50]     ETHUSDT: OVERSOLD     conf=11% RSI=29.8/18.1/24.6/32.4
+[00:09:56]     XRPUSDT: WAIT         conf=11% RSI=43.2/35.5/24.1/31.6
+[00:10:04]     BNBUSDT: WAIT         conf=19% RSI=33.6/16.0/41.0/39.6
+[00:10:11]     LINKUSDT: WAIT         conf=16% RSI=39.1/20.8/25.4/29.5
+[00:10:17]     SOLUSDT: WAIT         conf=19% RSI=39.1/25.2/23.0/29.3
+[00:10:23]     PAXGUSDT: WAIT         conf=10% RSI=36.4/36.3/16.2/21.6
+[00:10:23] Sleep 180s...
+
+[00:13:30]     BTCUSDT: WAIT         conf=19% RSI=39.2/30.1/26.9/39.6
+[00:13:36]     ETHUSDT: OVERSOLD     conf=11% RSI=29.7/18.0/24.3/32.4
+[00:13:43]     XRPUSDT: WAIT         conf=11% RSI=42.5/35.0/23.4/31.5
+[00:13:49]     BNBUSDT: WAIT         conf=19% RSI=33.4/15.9/40.8/39.5
+[00:13:55]     LINKUSDT: WAIT         conf=16% RSI=39.6/21.0/25.9/29.6
+[00:14:01]     SOLUSDT: WAIT         conf=19% RSI=39.9/25.7/23.9/29.5
+[00:14:08]     PAXGUSDT: WAIT         conf=10% RSI=36.5/36.4/16.3/21.6
+[00:14:08] Sleep 180s...
+
+[00:17:14]     BTCUSDT: WAIT         conf=19% RSI=39.6/30.3/27.1/39.6
+[00:17:21]     ETHUSDT: WAIT         conf=11% RSI=30.1/18.4/25.3/32.5
+[00:17:27]     XRPUSDT: WAIT         conf=11% RSI=42.5/35.0/23.5/31.5
+[00:17:33]     BNBUSDT: WAIT         conf=19% RSI=34.9/16.2/41.3/39.7
+[00:17:40]     LINKUSDT: WAIT         conf=16% RSI=41.5/21.7/27.3/29.7
+[00:17:46]     SOLUSDT: WAIT         conf=19% RSI=41.5/26.4/25.2/29.7
+[00:17:52]     PAXGUSDT: WAIT         conf=10% RSI=34.1/36.0/16.0/21.6
+[00:17:52] Sleep 180s...
+
+[00:20:59]     BTCUSDT: WAIT         conf=19% RSI=41.0/31.3/28.6/39.8
+[00:21:05]     ETHUSDT: WAIT         conf=11% RSI=31.1/19.8/26.1/32.6
+[00:21:11]     XRPUSDT: WAIT         conf=11% RSI=42.7/35.1/23.6/31.6
+[00:21:18]     BNBUSDT: WAIT         conf=19% RSI=36.1/16.5/41.7/39.8
+[00:21:24]     LINKUSDT: WAIT         conf=16% RSI=39.5/20.9/25.9/29.6
+[00:21:30]     SOLUSDT: WAIT         conf=19% RSI=40.5/26.0/24.4/29.5
+[00:21:37]     PAXGUSDT: WAIT         conf=10% RSI=36.3/37.3/16.9/21.7
+[00:21:37] Sleep 180s...
+
+[00:24:43]     BTCUSDT: WAIT         conf=19% RSI=42.0/32.7/29.5/40.0
+[00:24:49]     ETHUSDT: WAIT         conf=11% RSI=31.1/19.8/26.1/32.6
+[00:24:56]     XRPUSDT: WAIT         conf=11% RSI=44.3/36.3/25.1/31.7
+[00:25:03]     BNBUSDT: WAIT         conf=19% RSI=37.7/18.5/42.5/40.0
+[00:25:09]     LINKUSDT: WAIT         conf=16% RSI=40.3/21.3/26.5/29.6
+[00:25:16]     SOLUSDT: WAIT         conf=19% RSI=41.7/26.8/25.4/29.6
+[00:25:22]     PAXGUSDT: WAIT         conf=10% RSI=36.3/37.3/16.9/21.7
+[00:25:22] Sleep 180s...
+
+[00:28:29]     BTCUSDT: WAIT         conf=19% RSI=41.5/31.9/29.0/39.9
+[00:28:35]     ETHUSDT: WAIT         conf=11% RSI=30.4/18.9/25.6/32.6
+[00:28:41]     XRPUSDT: WAIT         conf=11% RSI=43.9/35.9/24.6/31.7
+[00:28:47]     BNBUSDT: WAIT         conf=19% RSI=37.0/17.6/42.1/39.9
+[00:28:54]     LINKUSDT: WAIT         conf=16% RSI=39.4/20.9/25.7/29.6
+[00:29:00]     SOLUSDT: WAIT         conf=19% RSI=41.1/26.3/25.0/29.6
+[00:29:06]     PAXGUSDT: WAIT         conf=10% RSI=36.2/37.3/16.8/21.7
+[00:29:06] Sleep 180s...
+
+[00:32:12]     BTCUSDT: WAIT         conf=19% RSI=42.5/30.5/27.5/39.8
+[00:32:19]     ETHUSDT: WAIT         conf=11% RSI=31.6/18.1/24.6/32.4
+[00:32:25]     XRPUSDT: WAIT         conf=18% RSI=47.1/35.8/24.4/31.7
+[00:32:31]     BNBUSDT: WAIT         conf=19% RSI=40.5/17.4/42.0/39.8
+[00:32:37]     LINKUSDT: WAIT         conf=16% RSI=40.4/20.4/24.7/29.4
+[00:32:43]     SOLUSDT: WAIT         conf=19% RSI=43.0/25.3/23.2/29.4
+[00:32:50]     PAXGUSDT: WAIT         conf=10% RSI=36.8/37.3/16.8/21.7
