@@ -88559,21 +88559,57 @@
       "size": 0.081464,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-25T02:21:42.049695+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 53,
+      "price": 743.57,
+      "rsi": {
+        "15m": 80.8,
+        "1h": 67.3,
+        "4h": 58.6,
+        "6h": 45.3,
+        "12h": 61.2,
+        "1d": 45.1,
+        "3d": 56.0,
+        "1w": 70.3,
+        "1M": 45.3
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "down",
+        "4h": "up",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.21,
+      "entry": 743.57,
+      "stop": 738.821429,
+      "take": 755.441429,
+      "size": 0.080692,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 5172,
+  "cycle": 5184,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
-      "entry": 736.52,
+      "entry": 743.57,
       "signal": "LONG",
-      "stop": 732.74,
-      "initial_stop": 732.74,
-      "take": 745.97,
-      "size": 0.081464,
-      "entry_ts": "2026-10-24T22:40:07.213482+00:00",
-      "confidence": 49,
+      "stop": 738.821429,
+      "initial_stop": 738.821429,
+      "take": 755.441429,
+      "size": 0.080692,
+      "entry_ts": "2026-10-25T02:22:01.217895+00:00",
+      "confidence": 53,
       "trail_updates": 0
     }
   },
@@ -89121,6 +89157,22 @@
       "exit_price": 733.78,
       "exit_reason": "STOP",
       "pnl_pct": -0.8
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 736.52,
+      "signal": "LONG",
+      "stop": 743.849828,
+      "initial_stop": 732.74,
+      "take": 745.97,
+      "size": 0.081464,
+      "entry_ts": "2026-10-24T22:40:07.213482+00:00",
+      "confidence": 49,
+      "trail_updates": 3,
+      "exit_ts": "2026-10-25T02:18:15.953705+00:00",
+      "exit_price": 743.849828,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.0
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
