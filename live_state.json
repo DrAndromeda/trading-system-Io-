@@ -88703,21 +88703,57 @@
       "size": 0.080707,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-27T15:36:07.507871+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 89,
+      "price": 748.65,
+      "rsi": {
+        "15m": 71.3,
+        "1h": 58.9,
+        "4h": 55.6,
+        "6h": 58.5,
+        "12h": 54.0,
+        "1d": 54.0,
+        "3d": 55.1,
+        "1w": 70.3,
+        "1M": 45.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "up",
+        "1M": "up"
+      },
+      "atr_pct": 0.34,
+      "entry": 748.65,
+      "stop": 740.937857,
+      "take": 767.930357,
+      "size": 0.080144,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6156,
+  "cycle": 6168,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
-      "entry": 743.43,
+      "entry": 748.65,
       "signal": "LONG",
-      "stop": 738.445714,
-      "initial_stop": 738.445714,
-      "take": 755.890714,
-      "size": 0.080707,
-      "entry_ts": "2026-10-27T12:49:04.981159+00:00",
-      "confidence": 68,
+      "stop": 740.937857,
+      "initial_stop": 740.937857,
+      "take": 767.930357,
+      "size": 0.080144,
+      "entry_ts": "2026-10-27T15:36:25.774342+00:00",
+      "confidence": 89,
       "trail_updates": 0
     }
   },
@@ -89329,6 +89365,22 @@
       "exit_price": 735.502857,
       "exit_reason": "STOP",
       "pnl_pct": -1.14
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 743.43,
+      "signal": "LONG",
+      "stop": 751.560512,
+      "initial_stop": 738.445714,
+      "take": 755.890714,
+      "size": 0.080707,
+      "entry_ts": "2026-10-27T12:49:04.981159+00:00",
+      "confidence": 68,
+      "trail_updates": 1,
+      "exit_ts": "2026-10-27T15:32:42.993319+00:00",
+      "exit_price": 751.560512,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.09
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
