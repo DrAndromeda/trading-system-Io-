@@ -88775,10 +88775,46 @@
       "size": 0.000743,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-28T08:50:41.853919+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 48,
+      "price": 81513.23,
+      "rsi": {
+        "15m": 73.3,
+        "1h": 74.3,
+        "4h": 77.0,
+        "6h": 58.8,
+        "12h": 37.7,
+        "1d": 49.1,
+        "3d": 60.8,
+        "1w": 68.5,
+        "1M": 37.5
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.15,
+      "entry": 81513.23,
+      "stop": 81137.263571,
+      "take": 82453.146071,
+      "size": 0.000736,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6432,
+  "cycle": 6444,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
@@ -88794,14 +88830,14 @@
     },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "entry": 80793.79,
+      "entry": 81513.23,
       "signal": "LONG",
-      "stop": 80345.131429,
-      "initial_stop": 80345.131429,
-      "take": 81915.436429,
-      "size": 0.000743,
-      "entry_ts": "2026-10-27T19:45:06.864174+00:00",
-      "confidence": 54,
+      "stop": 81137.263571,
+      "initial_stop": 81137.263571,
+      "take": 82453.146071,
+      "size": 0.000736,
+      "entry_ts": "2026-10-28T08:51:17.743106+00:00",
+      "confidence": 48,
       "trail_updates": 0
     }
   },
@@ -89429,6 +89465,22 @@
       "exit_price": 751.560512,
       "exit_reason": "STOP",
       "pnl_pct": 1.09
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 80793.79,
+      "signal": "LONG",
+      "stop": 81630.104347,
+      "initial_stop": 80345.131429,
+      "take": 81915.436429,
+      "size": 0.000743,
+      "entry_ts": "2026-10-27T19:45:06.864174+00:00",
+      "confidence": 54,
+      "trail_updates": 2,
+      "exit_ts": "2026-10-28T08:47:35.527926+00:00",
+      "exit_price": 81630.104347,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.04
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
