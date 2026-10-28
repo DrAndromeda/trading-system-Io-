@@ -88811,23 +88811,47 @@
       "size": 0.000736,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-28T10:35:03.464571+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 69,
+      "price": 755.72,
+      "rsi": {
+        "15m": 86.7,
+        "1h": 69.0,
+        "4h": 69.7,
+        "6h": 66.3,
+        "12h": 55.1,
+        "1d": 65.2,
+        "3d": 56.5,
+        "1w": 70.8,
+        "1M": 45.8
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "up",
+        "1M": "up"
+      },
+      "atr_pct": 0.24,
+      "entry": 755.72,
+      "stop": 750.384286,
+      "take": 769.059286,
+      "size": 0.079394,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6468,
+  "cycle": 6480,
   "positions": {
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "entry": 748.65,
-      "signal": "LONG",
-      "stop": 756.409053,
-      "initial_stop": 740.937857,
-      "take": 767.930357,
-      "size": 0.080144,
-      "entry_ts": "2026-10-27T15:36:25.774342+00:00",
-      "confidence": 89,
-      "trail_updates": 2
-    },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "entry": 81513.23,
@@ -88838,6 +88862,18 @@
       "size": 0.000736,
       "entry_ts": "2026-10-28T08:51:17.743106+00:00",
       "confidence": 48,
+      "trail_updates": 0
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "entry": 755.72,
+      "signal": "LONG",
+      "stop": 750.384286,
+      "initial_stop": 750.384286,
+      "take": 769.059286,
+      "size": 0.079394,
+      "entry_ts": "2026-10-28T10:35:21.924202+00:00",
+      "confidence": 69,
       "trail_updates": 0
     }
   },
@@ -89479,6 +89515,22 @@
       "trail_updates": 2,
       "exit_ts": "2026-10-28T08:47:35.527926+00:00",
       "exit_price": 81630.104347,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.04
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 748.65,
+      "signal": "LONG",
+      "stop": 756.409053,
+      "initial_stop": 740.937857,
+      "take": 767.930357,
+      "size": 0.080144,
+      "entry_ts": "2026-10-27T15:36:25.774342+00:00",
+      "confidence": 89,
+      "trail_updates": 2,
+      "exit_ts": "2026-10-28T10:31:37.437695+00:00",
+      "exit_price": 756.409053,
       "exit_reason": "STOP",
       "pnl_pct": 1.04
     }
