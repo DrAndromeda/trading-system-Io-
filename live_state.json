@@ -88847,23 +88847,47 @@
       "size": 0.079394,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-28T12:17:52.969565+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 47,
+      "price": 81030.01,
+      "rsi": {
+        "15m": 29.6,
+        "1h": 53.0,
+        "4h": 65.2,
+        "6h": 56.0,
+        "12h": 29.9,
+        "1d": 46.3,
+        "3d": 60.0,
+        "1w": 68.1,
+        "1M": 37.3
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.16,
+      "entry": 81030.01,
+      "stop": 80634.515714,
+      "take": 82018.745714,
+      "size": 0.00074,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6492,
+  "cycle": 6504,
   "positions": {
-    "BTCUSDT": {
-      "symbol": "BTCUSDT",
-      "entry": 81513.23,
-      "signal": "LONG",
-      "stop": 81137.263571,
-      "initial_stop": 81137.263571,
-      "take": 82453.146071,
-      "size": 0.000736,
-      "entry_ts": "2026-10-28T08:51:17.743106+00:00",
-      "confidence": 48,
-      "trail_updates": 0
-    },
     "BNBUSDT": {
       "symbol": "BNBUSDT",
       "entry": 755.72,
@@ -88874,6 +88898,18 @@
       "size": 0.079394,
       "entry_ts": "2026-10-28T10:35:21.924202+00:00",
       "confidence": 69,
+      "trail_updates": 0
+    },
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "entry": 81030.01,
+      "signal": "LONG",
+      "stop": 80634.515714,
+      "initial_stop": 80634.515714,
+      "take": 82018.745714,
+      "size": 0.00074,
+      "entry_ts": "2026-10-28T12:18:28.576207+00:00",
+      "confidence": 47,
       "trail_updates": 0
     }
   },
@@ -89533,6 +89569,22 @@
       "exit_price": 756.409053,
       "exit_reason": "STOP",
       "pnl_pct": 1.04
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 81513.23,
+      "signal": "LONG",
+      "stop": 81137.263571,
+      "initial_stop": 81137.263571,
+      "take": 82453.146071,
+      "size": 0.000736,
+      "entry_ts": "2026-10-28T08:51:17.743106+00:00",
+      "confidence": 48,
+      "trail_updates": 0,
+      "exit_ts": "2026-10-28T12:14:46.753618+00:00",
+      "exit_price": 81137.263571,
+      "exit_reason": "STOP",
+      "pnl_pct": -0.46
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
