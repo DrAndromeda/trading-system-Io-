@@ -92303,22 +92303,58 @@
       "size": 0.080352,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-29T05:29:26.772595+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 81,
+      "price": 756.7,
+      "rsi": {
+        "15m": 69.0,
+        "1h": 57.7,
+        "4h": 57.9,
+        "6h": 59.2,
+        "12h": 64.2,
+        "1d": 65.1,
+        "3d": 48.7,
+        "1w": 70.9,
+        "1M": 45.8
+      },
+      "trend": {
+        "15m": "down",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "up",
+        "1d": "up",
+        "3d": "up",
+        "1w": "up",
+        "1M": "up"
+      },
+      "atr_pct": 0.41,
+      "entry": 756.7,
+      "stop": 747.494286,
+      "take": 779.714286,
+      "size": 0.079292,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6768,
+  "cycle": 6780,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
-      "entry": 746.71,
+      "entry": 756.7,
       "signal": "LONG",
-      "stop": 753.149903,
-      "initial_stop": 740.028571,
-      "take": 763.413571,
-      "size": 0.080352,
-      "entry_ts": "2026-10-29T01:53:46.136685+00:00",
-      "confidence": 74,
-      "trail_updates": 1
+      "stop": 747.494286,
+      "initial_stop": 747.494286,
+      "take": 779.714286,
+      "size": 0.079292,
+      "entry_ts": "2026-10-29T05:29:44.835841+00:00",
+      "confidence": 81,
+      "trail_updates": 0
     }
   },
   "closed": [
@@ -93089,6 +93125,22 @@
       "exit_price": 748.03,
       "exit_reason": "STOP",
       "pnl_pct": -0.73
+    },
+    {
+      "symbol": "BNBUSDT",
+      "entry": 746.71,
+      "signal": "LONG",
+      "stop": 757.459902,
+      "initial_stop": 740.028571,
+      "take": 763.413571,
+      "size": 0.080352,
+      "entry_ts": "2026-10-29T01:53:46.136685+00:00",
+      "confidence": 74,
+      "trail_updates": 5,
+      "exit_ts": "2026-10-29T05:26:01.998695+00:00",
+      "exit_price": 757.459902,
+      "exit_reason": "STOP",
+      "pnl_pct": 1.44
     }
   ],
   "started": "2026-09-22T20:53:53.238638+00:00"
