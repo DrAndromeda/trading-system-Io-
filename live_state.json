@@ -92306,19 +92306,19 @@
     }
   ],
   "pushes": 0,
-  "cycle": 6756,
+  "cycle": 6768,
   "positions": {
     "BNBUSDT": {
       "symbol": "BNBUSDT",
       "entry": 746.71,
       "signal": "LONG",
-      "stop": 740.028571,
+      "stop": 753.149903,
       "initial_stop": 740.028571,
       "take": 763.413571,
       "size": 0.080352,
       "entry_ts": "2026-10-29T01:53:46.136685+00:00",
       "confidence": 74,
-      "trail_updates": 0
+      "trail_updates": 1
     }
   },
   "closed": [
