@@ -92339,11 +92339,60 @@
       "size": 0.079292,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-10-29T13:59:36.531742+00:00",
+      "symbol": "BNBUSDT",
+      "signal": "LONG",
+      "confidence": 68,
+      "price": 745.25,
+      "rsi": {
+        "15m": 66.3,
+        "1h": 37.4,
+        "4h": 55.1,
+        "6h": 51.8,
+        "12h": 56.7,
+        "1d": 57.7,
+        "3d": 46.0,
+        "1w": 70.1,
+        "1M": 45.4
+      },
+      "trend": {
+        "15m": "down",
+        "1h": "up",
+        "4h": "up",
+        "6h": "up",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "up",
+        "1M": "up"
+      },
+      "atr_pct": 0.27,
+      "entry": 745.25,
+      "stop": 739.245714,
+      "take": 760.260714,
+      "size": 0.08051,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 6912,
-  "positions": {},
+  "cycle": 6924,
+  "positions": {
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "entry": 745.25,
+      "signal": "LONG",
+      "stop": 739.245714,
+      "initial_stop": 739.245714,
+      "take": 760.260714,
+      "size": 0.08051,
+      "entry_ts": "2026-10-29T13:59:55.782023+00:00",
+      "confidence": 68,
+      "trail_updates": 0
+    }
+  },
   "closed": [
     {
       "symbol": "XRPUSDT",
