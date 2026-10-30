@@ -67776,3 +67776,112 @@
 [02:15:15]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
 [02:15:22]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
 [02:15:30]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[02:15:30] git: fatal: unable to access 'https://github.com/DrAndromeda/trading-system-Io-.git/': Could not resolve 
+[02:15:30] Sleep 180s...
+
+[02:18:38]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[02:18:45]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[02:18:53]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[02:19:01]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[02:19:08]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[02:19:16]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[02:19:24]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[02:19:24] Sleep 180s...
+
+[02:22:31]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[02:22:39]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[02:22:47]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[02:22:55]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[02:23:02]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[02:23:10]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[02:23:18]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[02:23:18] Sleep 180s...
+
+[02:26:26]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[02:26:33]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[02:26:41]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[02:26:49]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[02:26:56]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[02:27:04]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[02:27:11]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[02:27:12] Sleep 180s...
+
+[02:30:17]     BTCUSDT: OVERSOLD     conf=19% RSI=11.2/21.7/29.4/30.5
+[02:30:22]     ETHUSDT: WAIT         conf=18% RSI=47.4/47.1/30.3/26.5
+[02:30:28]     XRPUSDT: WAIT         conf=11% RSI=36.0/42.0/31.1/38.8
+[02:30:33]     BNBUSDT: WAIT         conf=19% RSI=36.0/12.7/28.9/41.4
+[02:30:39]     LINKUSDT: WAIT         conf=31% RSI=45.1/54.2/41.0/35.3
+[02:30:44]     SOLUSDT: WAIT         conf=11% RSI=34.1/24.2/30.9/25.0
+[02:30:49]     PAXGUSDT: OVERSOLD     conf=10% RSI=27.8/13.5/14.6/20.7
+[02:30:50] Sleep 180s...
+
+[02:33:55]     BTCUSDT: OVERSOLD     conf=19% RSI=10.4/21.1/29.2/30.3
+[02:34:01]     ETHUSDT: WAIT         conf=11% RSI=43.4/45.6/29.5/26.2
+[02:34:06]     XRPUSDT: WAIT         conf=11% RSI=34.3/41.1/30.9/38.6
+[02:34:12]     BNBUSDT: WAIT         conf=19% RSI=35.1/12.5/28.8/41.3
+[02:34:17]     LINKUSDT: WAIT         conf=24% RSI=44.9/54.0/40.9/35.3
+[02:34:22]     SOLUSDT: WAIT         conf=11% RSI=33.3/23.8/30.9/24.9
+[02:34:28]     PAXGUSDT: OVERSOLD     conf=10% RSI=27.8/13.5/14.6/20.7
+[02:34:28] Sleep 180s...
+
+[02:37:34]     BTCUSDT: OVERSOLD     conf=19% RSI=15.1/22.3/29.7/30.8
+[02:37:39]     ETHUSDT: WAIT         conf=18% RSI=49.1/47.6/30.7/26.6
+[02:37:45]     XRPUSDT: WAIT         conf=11% RSI=40.3/43.4/31.4/39.2
+[02:37:51]     BNBUSDT: WAIT         conf=19% RSI=41.1/14.5/29.2/41.8
+[02:37:58]     LINKUSDT: WAIT         conf=31% RSI=45.7/54.3/41.0/35.2
+[02:38:04]     SOLUSDT: WAIT         conf=11% RSI=34.7/24.5/31.0/25.0
+[02:38:10]     PAXGUSDT: WAIT         conf=10% RSI=33.1/15.0/14.8/20.8
+[02:38:10] Sleep 180s...
+
+[02:41:15]     BTCUSDT: OVERSOLD     conf=19% RSI=18.3/23.3/29.8/30.9
+[02:41:21]     ETHUSDT: WAIT         conf=18% RSI=50.7/48.0/30.9/26.7
+[02:41:26]     XRPUSDT: WAIT         conf=11% RSI=43.4/44.5/31.6/39.6
+[02:41:32]     BNBUSDT: WAIT         conf=19% RSI=38.5/13.0/29.0/41.6
+[02:41:37]     LINKUSDT: WAIT         conf=24% RSI=44.0/53.6/40.8/35.0
+[02:41:43]     SOLUSDT: WAIT         conf=11% RSI=35.8/25.0/31.0/25.1
+[02:41:48]     PAXGUSDT: OVERSOLD     conf=10% RSI=29.1/13.6/14.6/20.7
+[02:41:49] Sleep 180s...
+
+[02:44:55]     BTCUSDT: OVERSOLD     conf=19% RSI=16.3/22.6/29.8/30.8
+[02:45:01]     ETHUSDT: WAIT         conf=18% RSI=50.5/48.1/31.0/26.7
+[02:45:08]     XRPUSDT: WAIT         conf=11% RSI=43.1/45.9/32.0/40.0
+[02:45:14]     BNBUSDT: WAIT         conf=19% RSI=37.8/13.7/29.1/41.7
+[02:45:20]     LINKUSDT: WAIT         conf=24% RSI=36.0/53.7/40.8/35.1
+[02:45:26]     SOLUSDT: WAIT         conf=11% RSI=32.6/26.4/31.2/25.2
+[02:45:33]     PAXGUSDT: OVERSOLD     conf=10% RSI=17.5/13.3/14.4/20.6
+[02:45:33] Sleep 180s...
+
+[02:48:39]     BTCUSDT: OVERSOLD     conf=19% RSI=22.8/25.5/30.1/31.1
+[02:48:45]     ETHUSDT: WAIT         conf=18% RSI=49.5/49.6/31.8/27.0
+[02:48:51]     XRPUSDT: WAIT         conf=11% RSI=44.9/46.5/32.2/40.3
+[02:48:57]     BNBUSDT: WAIT         conf=19% RSI=43.0/18.0/29.4/42.2
+[02:49:03]     LINKUSDT: WAIT         conf=24% RSI=40.4/55.2/41.3/35.5
+[02:49:10]     SOLUSDT: WAIT         conf=11% RSI=36.1/27.6/31.4/25.4
+[02:49:16]     PAXGUSDT: OVERSOLD     conf=10% RSI=20.9/13.4/14.5/20.6
+[02:49:16] Sleep 180s...
+
+[02:52:21]     BTCUSDT: OVERSOLD     conf=19% RSI=29.9/28.5/30.5/31.5
+[02:52:27]     ETHUSDT: WAIT         conf=26% RSI=52.7/50.8/32.4/27.2
+[02:52:32]     XRPUSDT: WAIT         conf=18% RSI=45.1/46.5/32.2/40.2
+[02:52:38]     BNBUSDT: WAIT         conf=26% RSI=45.4/20.1/29.5/42.5
+[02:52:43]     LINKUSDT: WAIT         conf=24% RSI=43.9/56.6/41.6/35.8
+[02:52:48]     SOLUSDT: WAIT         conf=11% RSI=40.1/29.1/31.7/25.6
+[02:52:54]     PAXGUSDT: WAIT         conf=10% RSI=32.4/16.7/15.0/21.0
+[02:52:54] Sleep 180s...
+
+[02:56:00]     BTCUSDT: WAIT         conf=19% RSI=32.5/29.7/30.7/31.7
+[02:56:05]     ETHUSDT: WAIT         conf=26% RSI=53.0/50.9/32.5/27.2
+[02:56:11]     XRPUSDT: WAIT         conf=18% RSI=46.0/46.9/32.2/40.4
+[02:56:16]     BNBUSDT: WAIT         conf=26% RSI=46.8/21.3/29.7/42.7
+[02:56:21]     LINKUSDT: WAIT         conf=24% RSI=43.7/56.5/41.6/35.7
+[02:56:27]     SOLUSDT: WAIT         conf=11% RSI=40.6/29.2/31.7/25.6
+[02:56:32]     PAXGUSDT: WAIT         conf=10% RSI=30.4/15.9/14.9/20.9
+[02:56:32] Sleep 180s...
+
+[02:59:39]     BTCUSDT: WAIT         conf=19% RSI=30.6/28.8/30.6/31.6
+[02:59:45]     ETHUSDT: WAIT         conf=26% RSI=50.6/50.0/32.0/27.1
+[02:59:51]     XRPUSDT: WAIT         conf=18% RSI=46.4/47.0/32.3/40.4
+[02:59:57]     BNBUSDT: WAIT         conf=26% RSI=46.5/21.1/29.7/42.6
+[03:00:13]     LINKUSDT: WAIT         conf=24% RSI=37.4/54.3/41.0/35.2
+[03:00:19]     SOLUSDT: WAIT         conf=11% RSI=41.2/24.4/34.0/25.3
+[03:00:25]     PAXGUSDT: WAIT         conf=10% RSI=38.2/19.0/15.5/21.0
