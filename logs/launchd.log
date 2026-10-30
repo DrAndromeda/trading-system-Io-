@@ -66904,3 +66904,112 @@
 [20:00:13]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
 [20:00:21]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
 [20:00:29]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:00:29] git: fatal: unable to access 'https://github.com/DrAndromeda/trading-system-Io-.git/': Could not resolve 
+[20:00:29] Sleep 180s...
+
+[20:03:37]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:03:45]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:03:53]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:04:01]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:04:09]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:04:16]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:04:24]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:04:24] Sleep 180s...
+
+[20:07:32]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:07:40]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:07:48]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:07:55]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:08:03]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:08:11]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:08:19]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:08:19] Sleep 180s...
+
+[20:11:26]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:11:34]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:11:42]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:11:49]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:11:57]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:12:04]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:12:12]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:12:12] Sleep 180s...
+
+[20:15:20]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:15:28]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:15:36]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:15:44]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:15:52]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:16:00]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:16:07]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:16:07] Sleep 180s...
+
+[20:19:16]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:19:23]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:19:31]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:19:39]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:19:47]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:19:55]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:20:03]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:20:03] Sleep 180s...
+
+[20:23:11]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:23:18]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:23:26]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:23:34]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:23:42]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:23:50]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:23:58]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:23:58] Sleep 180s...
+
+[20:27:05]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:27:13]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:27:21]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:27:28]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:27:36]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:27:44]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:27:51]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:27:51] Sleep 180s...
+
+[20:30:59]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:31:07]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:31:14]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:31:22]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:31:29]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:31:37]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:31:45]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:31:45] Sleep 180s...
+
+[20:34:53]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:35:01]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:35:08]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:35:16]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:35:24]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:35:31]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:35:39]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:35:39] Sleep 180s...
+
+[20:38:47]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:38:55]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:39:02]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:39:10]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:39:18]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:39:26]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:39:34]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:39:34] Sleep 180s...
+
+[20:42:42]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:42:49]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:42:57]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:43:05]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:43:12]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:43:20]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:43:28]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
+[20:43:28] Sleep 180s...
+
+[20:46:35]   BTCUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BTCUSDT
+[20:46:43]   ETHUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=ETHUSDT
+[20:46:51]   XRPUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=XRPUSDT
+[20:46:58]   BNBUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=BNBUSDT
+[20:47:06]   LINKUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=LINKUSDT
+[20:47:14]   SOLUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=SOLUSDT
+[20:47:21]   PAXGUSDT 15m err: binance GET https://api.binance.com/api/v3/klines?interval=15m&limit=200&symbol=PAXGUSDT
