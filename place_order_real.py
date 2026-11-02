@@ -17,7 +17,7 @@ KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
 ALLOWED_SYMBOLS = ["XRPUSDT","ETHUSDT","SOLUSDT","BNBUSDT","LINKUSDT","DOGEUSDT"]
-LEVERAGE = 5
+LEVERAGE = 3
 NOTIONAL_PER_TRADE_BASE = 30   # при балансе < $50
 NOTIONAL_PER_TRADE_BIG = 60    # при балансе >= $50
 # NOTIONAL_PER_TRADE выбирается в рантайме
@@ -108,6 +108,8 @@ def get_symbol_info(sym):
 from decimal import Decimal, ROUND_CEILING, ROUND_DOWN
 from notifier import send as tg_send
 
+BASE = "https://fapi.binance.com"
+
 def _decimals(s):
     s_str = f"{s:.10f}".rstrip('0')
     return len(s_str.split('.')[1]) if '.' in s_str else 0
@@ -136,22 +138,7 @@ def market_order(sym, side, qty, ak, sk):
     return r.json()
 
 def stop_market(sym, side, stop, qty, ak, sk):
-    """TRAILING_STOP_MARKET (callback 1.5%) с fallback на STOP_MARKET."""
-    # 1. TRAILING
-    r = signed("POST", "/fapi/v1/algoOrder", ak, sk, {
-        "algoType": "CONDITIONAL",
-        "symbol": sym,
-        "side": side,
-        "type": "TRAILING_STOP_MARKET",
-        "callbackRate": "3.0",
-        "quantity": qty,
-        "reduceOnly": "true",
-        "workingType": "CONTRACT_PRICE",
-    })
-    if r.status_code == 200:
-        return r.json()
-    log(f"   trailing err: {r.text[:150]} — fallback STOP_MARKET")
-    # 2. Fallback — обычный STOP_MARKET
+    """Жёсткий STOP_MARKET. stop — цена срабатывания (entry * 0.985 для LONG)."""
     stop_price = float(f"{stop:.8f}".rstrip('0').rstrip('.'))
     r = signed("POST", "/fapi/v1/algoOrder", ak, sk, {
         "algoType": "CONDITIONAL",
