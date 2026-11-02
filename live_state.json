@@ -92447,11 +92447,60 @@
       "size": 0.000737,
       "rr": 2.5,
       "funding_ann": 0
+    },
+    {
+      "ts": "2026-11-02T03:35:48.334492+00:00",
+      "symbol": "BTCUSDT",
+      "signal": "LONG",
+      "confidence": 58,
+      "price": 78671.4,
+      "rsi": {
+        "15m": 70.4,
+        "1h": 65.4,
+        "4h": 82.7,
+        "6h": 33.6,
+        "12h": 38.0,
+        "1d": 37.0,
+        "3d": 30.3,
+        "1w": 67.7,
+        "1M": 33.4
+      },
+      "trend": {
+        "15m": "up",
+        "1h": "up",
+        "4h": "down",
+        "6h": "down",
+        "12h": "down",
+        "1d": "up",
+        "3d": "up",
+        "1w": "down",
+        "1M": "up"
+      },
+      "atr_pct": 0.23,
+      "entry": 78671.4,
+      "stop": 78128.455714,
+      "take": 80028.760714,
+      "size": 0.000763,
+      "rr": 2.5,
+      "funding_ann": 0
     }
   ],
   "pushes": 0,
-  "cycle": 8280,
-  "positions": {},
+  "cycle": 8292,
+  "positions": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "entry": 78671.4,
+      "signal": "LONG",
+      "stop": 78128.455714,
+      "initial_stop": 78128.455714,
+      "take": 80028.760714,
+      "size": 0.000763,
+      "entry_ts": "2026-11-02T03:36:24.248759+00:00",
+      "confidence": 58,
+      "trail_updates": 0
+    }
+  },
   "closed": [
     {
       "symbol": "XRPUSDT",
