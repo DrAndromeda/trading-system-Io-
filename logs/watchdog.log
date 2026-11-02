@@ -1,5 +1,0 @@
-./run_all.sh: line 15: 94004 Terminated: 15          nohup python3 real_dashboard.py >> logs/real_dashboard.log 2>&1
-./run_all.sh: line 15: 94000 Terminated: 15          nohup python3 live_collector.py >> logs/live.log 2>&1
-./run_all.sh: line 15: 74353 Terminated: 15          nohup python3 live_collector.py >> logs/live.log 2>&1
-./run_all.sh: line 15: 74378 Terminated: 15          nohup python3 live_collector.py >> logs/live.log 2>&1
-./run_all.sh: line 15: 64293 Terminated: 15          nohup python3 place_order_real.py >> logs/real.log 2>&1
