@@ -13,3 +13,5 @@ STOP_TRADING
 .env.telegram
 .env.telegram
 logs/
+live_state.json
+*.bak*

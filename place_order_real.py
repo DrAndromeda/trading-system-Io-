@@ -50,16 +50,27 @@ def load_env():
             env[k.strip()] = v.strip()
     return env["BINANCE_REAL_API_KEY"], env["BINANCE_REAL_SECRET_KEY"]
 
-def signed(method, path, ak, sk, params=None):
-    params = params or {}
+def signed(method, path, ak, sk, params=None, retries=3):
+    params = dict(params or {})
     params["timestamp"] = int(time.time() * 1000)
     params["recvWindow"] = 5000
     q = urlencode(params)
     sig = hmac.new(sk.encode(), q.encode(), hashlib.sha256).hexdigest()
-    url = f"{BASE_URL}{path}?{q}&signature={sig}"
+    url = f"{BASE}{path}?{q}&signature={sig}"
     h = {"X-MBX-APIKEY": ak}
-    if method == "GET": return requests.get(url, headers=h, timeout=10)
-    if method == "POST": return requests.post(url, headers=h, timeout=10)
+    last_err = None
+    for attempt in range(retries):
+        try:
+            if method == "GET":
+                return requests.get(url, headers=h, timeout=10)
+            return requests.post(url, headers=h, timeout=10)
+        except (requests.exceptions.ConnectionError,
+                requests.exceptions.Timeout) as e:
+            last_err = e
+            wait = 2 ** attempt
+            print(f"[retry {attempt+1}/{retries}] {path}: {type(e).__name__}, sleep {wait}s", flush=True)
+            time.sleep(wait)
+    raise last_err
 
 def get_balance(ak, sk):
     r = signed("GET", "/fapi/v2/balance", ak, sk)
@@ -320,7 +331,12 @@ def main():
         if KILL_SWITCH.exists():
             log("KILL SWITCH — остановка"); return
 
-        cur_bal = get_balance(ak, sk)
+        try:
+            cur_bal = get_balance(ak, sk)
+        except Exception as e:
+            print(f"[main] balance fail: {e}, sleep 60s", flush=True)
+            time.sleep(60)
+            continue
         if cur_bal:
             _stopped, _mins = check_daily_stop(cur_bal)
             if _stopped:

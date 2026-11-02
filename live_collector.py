@@ -65,6 +65,9 @@ def load_state():
             "started": datetime.now(timezone.utc).isoformat()}
 
 def save_state(s):
+    # обрезаем историю, чтобы файл не рос бесконечно
+    s["signals"] = s.get("signals", [])[-500:]
+    s["closed"] = s.get("closed", [])[-500:]
     STATE.write_text(json.dumps(s, indent=2, default=str))
 
 def git_push():
