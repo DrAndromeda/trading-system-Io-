@@ -6,6 +6,7 @@ import json, time, hmac, hashlib, requests
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlencode
+import uuid
 
 ROOT = Path("/Users/andromeda/crypto-carry")
 ENV_FILE = ROOT / ".env.real"
@@ -16,13 +17,13 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["XRPUSDT","ETHUSDT","SOLUSDT","BNBUSDT","LINKUSDT","DOGEUSDT"]
-LEVERAGE = 3
-NOTIONAL_PER_TRADE_BASE = 30   # при балансе < $50
-NOTIONAL_PER_TRADE_BIG = 60    # при балансе >= $50
+ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT"]
+LEVERAGE = 2
+NOTIONAL_PER_TRADE_BASE = 15
+NOTIONAL_PER_TRADE_BIG = 30
 # NOTIONAL_PER_TRADE выбирается в рантайме
 POLL_SEC = 60
-STOP_LOSS_PCT = 0.10
+STOP_LOSS_PCT = 0.05
 DAILY_STOP_PCT = 0.05
 # === Smart Entry ===
 PENDING_FILE = ROOT / "logs" / "pending_signals.json"
@@ -131,10 +132,15 @@ def market_order(sym, side, qty, ak, sk):
     # Округляем до 8 знаков максимум
     qty = float(f"{qty:.8f}".rstrip('0').rstrip('.'))
     r = signed("POST", "/fapi/v1/order", ak, sk, {
+        "newClientOrderId": f"{sym}_{int(time.time()*1000)}_{uuid.uuid4().hex[:6]}",
         "symbol": sym, "side": side, "type": "MARKET", "quantity": qty,
     })
     if r.status_code != 200:
-        log(f"   market err: {r.text[:150]}"); return None
+        _txt = r.text
+        if '"code":-4015' in _txt or 'Duplicate client order id' in _txt:
+            log(f"   market: -4015 duplicate (ордер уже на бирже)")
+            return {"orderId": None, "duplicate": True}
+        log(f"   market err: {_txt[:150]}"); return None
     return r.json()
 
 def stop_market(sym, side, stop, qty, ak, sk):
@@ -393,7 +399,7 @@ def main():
 
             for sym, pos in positions.items():
                 if sym not in ALLOWED_SYMBOLS: continue
-                key = f"{sym}_{pos['entry_ts']}"
+                key = f"{sym}_{pos.get('entry_ts') or pos.get('ts') or ''}"
                 if key in placed: continue
                 if sym in open_positions:
                     log(f"{sym}: уже открыта на Binance — пропуск")
@@ -496,7 +502,7 @@ def main():
                 # Telegram уведомление
                 try:
                     msg = ("🚀 <b>NEW POSITION</b>\n"
-                           + str(sym) + " LONG\n"
+                           + str(sym) + (" " + _label + "\n")
                            + "Entry: <code>$" + str(pos["entry"]) + "</code>\n"
                            + "Stop:  <code>$" + str(pos["stop"]) + "</code>\n"
                            + "Take:  <code>$" + str(pos["take"]) + "</code>\n"
