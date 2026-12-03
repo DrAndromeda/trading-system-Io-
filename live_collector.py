@@ -16,15 +16,20 @@ SIGNALS_LOG = LOGS/"signals_confirmed.jsonl"
 
 SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT", "PAXGUSDT"]
 TIMEFRAMES = ["15m", "1h", "4h", "6h", "12h", "1d", "3d", "1w", "1M"]
-RR = 2.5
+RR = 3.0
 SL_ATR = 2.0
-CAPITAL = 30.0
+CAPITAL = 23.5
 RISK_PCT = 1.0
 MAX_POSITIONS = 2
-MAX_NOTIONAL_PER_TRADE = 60
+MAX_NOTIONAL_PER_TRADE = 20
 POLL_SEC = 180
 PUSH_EVERY_N = 12
-MIN_CONFIDENCE = 75
+MIN_CONFIDENCE = 80
+SHORT_MIN_CONFIDENCE = 60
+SHORT_ENABLED = True       # включить шорты в медвежем рынке
+SHORT_MIN_CONF = 60
+SHORT_RSI_OVERBOUGHT = 55 # RSI 1ч выше этого = перекуплен для шорта
+SHORT_TREND_DOWN = 3      # минимум трендов вниз из 9 для шорта
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
@@ -190,11 +195,16 @@ def compute_mtf_signal(ex, sym):
 
     critical = [a15, a1h, a4h, a1d]
     all_bullish = sum(1 for a in critical if a["signal"] in ("STRONG","WEAK")) >= 3
-    all_bearish = all((not a["trend_up"]) and (not a["above_sma"]) for a in critical)
+    # all_bearish: 4h и 1d — медвежьи, и хотя бы один из 15m/1h — медвежий
+    a4h_bearish = (not a4h["trend_up"]) and (not a4h["above_sma"])
+    a1d_bearish = (not a1d["trend_up"]) and (not a1d["above_sma"])
+    a15_bearish = (not a15["trend_up"]) and (not a15["above_sma"])
+    a1h_bearish = (not a1h["trend_up"]) and (not a1h["above_sma"])
+    all_bearish = a4h_bearish and a1d_bearish
 
     if all_bullish and conf >= MIN_CONFIDENCE: signal = "LONG"
     elif all_bullish and conf >= 45: signal = "WEAK_LONG"
-    elif all_bearish and conf >= MIN_CONFIDENCE: signal = "SHORT"
+    elif all_bearish and conf >= SHORT_MIN_CONFIDENCE: signal = "SHORT"
     elif all_bearish and conf >= 60: signal = "WEAK_SHORT"
     elif a15["signal"] == "OVERBOUGHT": signal = "OVERBOUGHT"
     elif a15["signal"] == "OVERSOLD": signal = "OVERSOLD"
@@ -239,7 +249,11 @@ def update_positions(state, latest):
         if sym not in latest_map: continue
         pos = positions[sym]
         price = latest_map[sym]["price"]
-        initial_risk = pos["entry"] - pos["initial_stop"]
+        initial_stop = pos.get("initial_stop") or pos.get("stop")
+        if initial_stop is None:
+            log(f"  {sym} skipped (no initial_stop)")
+            continue
+        initial_risk = pos["entry"] - initial_stop
         profit_pct = (price - pos["entry"]) / pos["entry"] * 100
         # Trailing активируется ТОЛЬКО после +1% прибыли
         if profit_pct >= 1.0:
@@ -250,12 +264,13 @@ def update_positions(state, latest):
                 pos["stop"] = round(new_stop,6)
                 pos["trail_updates"] = pos.get("trail_updates",0) + 1
         if price <= pos["stop"]:
-            pnl_pct = (pos["stop"]/pos["entry"] - 1)*100
+            _dir = 1 if pos.get("side", "LONG") == "LONG" else -1
+            pnl_pct = _dir * (pos["stop"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["stop"],
                           "exit_reason": "STOP", "pnl_pct": round(pnl_pct,2)})
             del positions[sym]; log(f"  🔴 {sym} STOP @ ${pos['stop']} ({pnl_pct:+.2f}%)")
         elif price >= pos["take"]:
-            pnl_pct = (pos["take"]/pos["entry"] - 1)*100
+            pnl_pct = _dir * (pos["take"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["take"],
                           "exit_reason": "TAKE", "pnl_pct": round(pnl_pct,2)})
             del positions[sym]; log(f"  🟢 {sym} TAKE @ ${pos['take']} ({pnl_pct:+.2f}%)")
@@ -314,7 +329,8 @@ def update_dashboard(state, latest):
         size = c.get("size", 0)
         entry = c.get("entry", 0)
         exit_price = c.get("exit_price", 0)
-        usd = size * (exit_price - entry) if size and entry else 0
+        _dir = 1 if c.get("side", "LONG") == "LONG" else -1
+        usd = _dir * size * (exit_price - entry) if size and entry else 0
         total_realized_usd += usd
         exit_ts = c.get("exit_ts", "")
         if exit_ts:
@@ -382,16 +398,20 @@ def update_dashboard(state, latest):
     for sym, p_data in positions.items():
         cur = next((s for s in latest if s["symbol"]==sym), None)
         if not cur: continue
-        pnl_pct = (cur["price"]/p_data["entry"]-1)*100
-        pnl_usd = p_data["size"] * (cur["price"] - p_data["entry"])
+        _dir = 1 if p_data.get("side", "LONG") == "LONG" else -1
+        pnl_pct = _dir * (cur["price"]/p_data["entry"]-1)*100
+        pnl_usd = _dir * p_data["size"] * (cur["price"] - p_data["entry"])
         size_usd = p_data["size"] * cur["price"]
         cls = "pos" if pnl_pct>0 else "neg" if pnl_pct<0 else ""
         lev = size_usd / CAP_PER_POS if CAP_PER_POS > 0 else 0
-        total_range = p_data["take"] - p_data["stop"]
+        _take = p_data.get("take"); _stop = p_data.get("stop")
+        total_range = (_take - _stop) if (_take is not None and _stop is not None) else 0
         progress = ((cur["price"] - p_data["stop"]) / total_range * 100) if total_range > 0 else 50
+        _side = p_data.get("side", "LONG")
+        _badge = "badge-long" if _side == "LONG" else "badge-short"
         pos_rows += f'''<tr>
           <td><b>{sym.replace("USDT","")}</b></td>
-          <td><span class="badge-long">LONG</span></td>
+          <td><span class="{_badge}">{_side}</span></td>
           <td>${p_data["entry"]:,}</td>
           <td class="{cls}"><b>${cur["price"]:,}</b></td>
           <td><b>${size_usd:,.0f}</b></td>
@@ -593,7 +613,7 @@ def one_cycle(ex, state):
             rsi_short = f"{sig['rsi']['15m']}/{sig['rsi']['1h']}/{sig['rsi']['4h']}/{sig['rsi']['1d']}"
             mark = "L" if sig["signal"]=="LONG" else "W" if sig["signal"]=="WEAK_LONG" else "S" if sig["signal"]=="SHORT" else "s" if sig["signal"]=="WEAK_SHORT" else " "
             log(f"  {mark} {sym}: {sig['signal']:<12} conf={sig['confidence']}% RSI={rsi_short}")
-            if sig["signal"] in ("LONG", "SHORT"):
+            if sig["signal"] in ("LONG", "SHORT", "WEAK_LONG", "WEAK_SHORT") and sig["confidence"] >= 60:
                 with SIGNALS_LOG.open("a") as f:
                     f.write(json.dumps({k:v for k,v in sig.items() if k!="charts"}) + "\n")
                 # Открываем если позиции по этому символу НЕТ прямо сейчас
@@ -617,9 +637,34 @@ def one_cycle(ex, state):
             msg += f"  Take:  <code>${s['take']}</code>\n\n"
         tg_send(msg)
     if state["cycle"] % PUSH_EVERY_N == 0:
-        if git_push():
-            state["pushes"] = state.get("pushes",0) + 1
-            save_state(state)
+        # git_push()  # отключено
+        state["pushes"] = state.get("pushes",0) + 1
+        save_state(state)
+
+
+def generate_short_signal(df_15m, df_1h, df_4h, confidence_base):
+    """Генерирует SHORT-сигнал, если тренд вниз и RSI перекуплен."""
+    if not SHORT_ENABLED:
+        return None
+    try:
+        rsi_1h = rsi(df_1h["close"], 14).iloc[-1]
+        # Считаем тренды вниз
+        trends_down = 0
+        for tf_df in [df_15m, df_1h, df_4h]:
+            if len(tf_df) < 20: continue
+            ema20 = ema(tf_df["close"], 20).iloc[-1]
+            ema50 = ema(tf_df["close"], 50).iloc[-1] if len(tf_df) >= 50 else ema20
+            if ema20 < ema50:
+                trends_down += 1
+        # Условия для шорта: RSI перекуплен + тренд вниз
+        if rsi_1h >= SHORT_RSI_OVERBOUGHT and trends_down >= 2:
+            conf = min(95, confidence_base + 10)  # бонус за совпадение
+            if conf >= SHORT_MIN_CONF:
+                return {"signal": "SHORT", "confidence": conf, "rsi_1h": rsi_1h, "trends_down": trends_down}
+    except Exception as e:
+        log(f"short_signal err: {e}")
+    return None
+
 
 def main():
     log("LIVE COLLECTOR v7 STARTED (9 timeframes)")
@@ -631,7 +676,7 @@ def main():
         try:
             one_cycle(ex, state)
         except Exception as e:
-            log(f"CYCLE ERROR: {e}")
+            import traceback; log(f"CYCLE ERROR: {type(e).__name__}: {e}\n{traceback.format_exc()}")
         log(f"Sleep {POLL_SEC}s...\n")
         time.sleep(POLL_SEC)
 

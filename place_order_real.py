@@ -17,9 +17,9 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT"]
-LEVERAGE = 2
-NOTIONAL_PER_TRADE_BASE = 15
+ALLOWED_SYMBOLS = ["ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
+LEVERAGE = 5
+NOTIONAL_PER_TRADE_BASE = 20
 NOTIONAL_PER_TRADE_BIG = 30
 # NOTIONAL_PER_TRADE выбирается в рантайме
 POLL_SEC = 60
@@ -30,13 +30,13 @@ PENDING_FILE = ROOT / "logs" / "pending_signals.json"
 SMART_ENTRY_ON = True
 SMART_ENTRY_TOLERANCE = 0.003   # 0.3% — цена не должна убежать больше
 SMART_ENTRY_TIMEOUT_H = 4       # через 4 часа выбросить из очереди
-SMART_ENTRY_MIN_CONF = 78
+SMART_ENTRY_MIN_CONF = 60
 # === Re-entry Guard ===
 COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
-REENTRY_COOLDOWN_H = 1     # не переоткрывать символ 1 час после стопа
+REENTRY_COOLDOWN_H = 2     # не переоткрывать символ 1 час после стопа
 REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
-MAX_POSITIONS = 2
+MAX_POSITIONS = 3
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -321,200 +321,205 @@ def main():
     placed = json.loads(PLACED_FILE.read_text()) if PLACED_FILE.exists() else {}
 
     while True:
+        cleanup_pending()
         if KILL_SWITCH.exists():
             log("KILL SWITCH — остановка"); return
-
         try:
-            cur_bal = get_balance(ak, sk)
-        except Exception as e:
-            print(f"[main] balance fail: {e}, sleep 60s", flush=True)
-            time.sleep(60)
-            continue
-        if cur_bal:
-            _stopped, _mins = check_daily_stop(cur_bal)
-            if _stopped:
-                log(f"   [DAILY STOP] Пауза, осталось {_mins} мин")
-                time.sleep(POLL_SEC)
+    
+            try:
+                cur_bal = get_balance(ak, sk)
+            except Exception as e:
+                print(f"[main] balance fail: {e}, sleep 60s", flush=True)
+                time.sleep(60)
                 continue
-        if cur_bal and (start_bal - cur_bal) / start_bal > STOP_LOSS_PCT:
-            log(f"Убыток >{STOP_LOSS_PCT*100:.0f}% — остановка"); return
+            if cur_bal:
+                _stopped, _mins = check_daily_stop(cur_bal)
+                if _stopped:
+                    log(f"   [DAILY STOP] Пауза, осталось {_mins} мин")
+                    time.sleep(POLL_SEC)
+                    continue
+            if cur_bal and (start_bal - cur_bal) / start_bal > STOP_LOSS_PCT:
+                log(f"Убыток >{STOP_LOSS_PCT*100:.0f}% — остановка"); return
 
-        if STATE_FILE.exists():
-            state = json.loads(STATE_FILE.read_text())
-            positions = state.get("positions", {})
-            # === SYNC: сверяем placed с реальными позициями на Binance ===
-            open_now = get_open_positions(ak, sk)
-            _changed = False
-            for _key, _rec in placed.items():
-                _sym = _rec.get("symbol")
-                if not _rec.get("closed") and _sym not in open_now:
-                    _rec["closed"] = True
-                    _rec["closed_ts"] = datetime.now(timezone.utc).isoformat()
-                    log(f"   [SYNC] {_sym} закрылся на Binance")
-                    _changed = True
-                    try:
-                        with HISTORY_LOG.open("a") as _f:
-                            _hist = {"action": "CLOSE", "ts": _rec["closed_ts"],
-                                    "symbol": _sym, "entry": _rec.get("entry"),
-                                    "stop": _rec.get("stop"), "take": _rec.get("take")}
-                            _f.write(json.dumps(_hist, default=str) + "\n")
-                        tg_send("🎯 <b>POSITION CLOSED</b>\n" + str(_sym) + "\nПроверь P&amp;L на Binance")
-                        # Cooldown при закрытии
+            if STATE_FILE.exists():
+                state = json.loads(STATE_FILE.read_text())
+                positions = state.get("positions", {})
+                # === SYNC: сверяем placed с реальными позициями на Binance ===
+                open_now = get_open_positions(ak, sk)
+                _changed = False
+                for _key, _rec in placed.items():
+                    _sym = _rec.get("symbol")
+                    if not _rec.get("closed") and _sym not in open_now:
+                        _rec["closed"] = True
+                        _rec["closed_ts"] = datetime.now(timezone.utc).isoformat()
+                        log(f"   [SYNC] {_sym} закрылся на Binance")
+                        _changed = True
                         try:
-                            cd = load_cooldown()
-                            cd[_sym] = datetime.now(timezone.utc).isoformat()
-                            save_cooldown(cd)
-                            log(f"   [COOLDOWN] {_sym} → час паузы")
-                        except Exception as _ce:
-                            log(f"   cooldown err: {_ce}")
-                    except Exception as _e:
-                        log(f"   close log err: {_e}")
-            if _changed:
-                PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
-
-            # Авто-добавление позиций открытых не через placer
-            for _sym in open_now:
-                _exists = any(r.get("symbol") == _sym and not r.get("closed") for r in placed.values())
-                if not _exists:
-                    _fk = _sym + "_MANUAL_" + str(datetime.now(timezone.utc).timestamp())
-                    placed[_fk] = {"ts": datetime.now(timezone.utc).isoformat(),
-                                   "symbol": _sym, "entry": 0, "closed": False, "manual": True}
-                    log(f"   [SYNC] {_sym} найдена вне placer — добавлена")
+                            with HISTORY_LOG.open("a") as _f:
+                                _hist = {"action": "CLOSE", "ts": _rec["closed_ts"],
+                                        "symbol": _sym, "entry": _rec.get("entry"),
+                                        "stop": _rec.get("stop"), "take": _rec.get("take")}
+                                _f.write(json.dumps(_hist, default=str) + "\n")
+                            tg_send("🎯 <b>POSITION CLOSED</b>\n" + str(_sym) + "\nПроверь P&amp;L на Binance")
+                            # Cooldown при закрытии
+                            try:
+                                cd = load_cooldown()
+                                cd[_sym] = datetime.now(timezone.utc).isoformat()
+                                save_cooldown(cd)
+                                log(f"   [COOLDOWN] {_sym} → час паузы")
+                            except Exception as _ce:
+                                log(f"   cooldown err: {_ce}")
+                        except Exception as _e:
+                            log(f"   close log err: {_e}")
+                if _changed:
                     PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
 
-            active = [k for k in placed if not placed[k].get("closed")]
-            log(f"Сигналов: {len(positions)} | Открыто: {len(active)}/{MAX_POSITIONS}")
+                # Авто-добавление позиций открытых не через placer
+                for _sym in open_now:
+                    _exists = any(r.get("symbol") == _sym and not r.get("closed") for r in placed.values())
+                    if not _exists:
+                        _fk = _sym + "_MANUAL_" + str(datetime.now(timezone.utc).timestamp())
+                        placed[_fk] = {"ts": datetime.now(timezone.utc).isoformat(),
+                                       "symbol": _sym, "entry": 0, "closed": False, "manual": True}
+                        log(f"   [SYNC] {_sym} найдена вне placer — добавлена")
+                        PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
 
-            # Динамический расчёт: сколько позиций можем открыть
-            free_bal = get_balance(ak, sk) or 0
-            margin_per_pos = pick_notional() / LEVERAGE
-            max_by_balance = int(free_bal * 0.7 / margin_per_pos) if margin_per_pos > 0 else 0
-            max_this_cycle = min(MAX_POSITIONS, max_by_balance)
-            log(f"   [Бал: ${free_bal:.2f} | Маржа/поз: ${margin_per_pos:.2f} | Можем открыть: {max_this_cycle}]")
+                active = [k for k in placed if not placed[k].get("closed")]
+                log(f"Сигналов: {len(positions)} | Открыто: {len(active)}/{MAX_POSITIONS}")
 
-            # Получаем открытые позиции ОДИН раз перед циклом
-            open_positions = get_open_positions(ak, sk)
-            if open_positions:
-                log(f"   [Открыто на Binance: {list(open_positions.keys())}]")
+                # Динамический расчёт: сколько позиций можем открыть
+                free_bal = get_balance(ak, sk) or 0
+                margin_per_pos = pick_notional() / LEVERAGE
+                max_by_balance = int(free_bal * 0.7 / margin_per_pos) if margin_per_pos > 0 else 0
+                max_this_cycle = min(MAX_POSITIONS, max_by_balance)
+                log(f"   [Бал: ${free_bal:.2f} | Маржа/поз: ${margin_per_pos:.2f} | Можем открыть: {max_this_cycle}]")
 
-            for sym, pos in positions.items():
-                if sym not in ALLOWED_SYMBOLS: continue
-                key = f"{sym}_{pos.get('entry_ts') or pos.get('ts') or ''}"
-                if key in placed: continue
-                if sym in open_positions:
-                    log(f"{sym}: уже открыта на Binance — пропуск")
-                    continue
-                if len(active) >= max_this_cycle:
-                    log(f"{sym}: лимит по балансу"); break
+                # Получаем открытые позиции ОДИН раз перед циклом
+                open_positions = get_open_positions(ak, sk)
+                if open_positions:
+                    log(f"   [Открыто на Binance: {list(open_positions.keys())}]")
 
-                # === Re-entry Guard ===
-                cooldown = load_cooldown()
-                last_stop_iso = cooldown.get(sym)
-                if last_stop_iso:
-                    try:
-                        last_stop = datetime.fromisoformat(last_stop_iso)
-                        elapsed_h = (datetime.now(timezone.utc) - last_stop).total_seconds() / 3600
-                        if elapsed_h < REENTRY_COOLDOWN_H:
-                            log(f"   [COOLDOWN] {sym} — стоп {elapsed_h:.1f}ч назад")
-                            continue
-                    except: pass
+                for sym, pos in positions.items():
+                    if sym not in ALLOWED_SYMBOLS: continue
+                    key = f"{sym}_{pos.get('entry_ts') or pos.get('ts') or ''}"
+                    if key in placed: continue
+                    if sym in open_positions:
+                        log(f"{sym}: уже открыта на Binance — пропуск")
+                        continue
+                    if len(active) >= max_this_cycle:
+                        log(f"{sym}: лимит по балансу"); break
 
-                # === Получаем текущую цену для Smart Entry ===
-                r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
-                if r_price.status_code != 200:
-                    log(f"   {sym}: no price"); continue
-                current_price = float(r_price.json()["price"])
+                    # === Re-entry Guard ===
+                    cooldown = load_cooldown()
+                    last_stop_iso = cooldown.get(sym)
+                    if last_stop_iso:
+                        try:
+                            last_stop = datetime.fromisoformat(last_stop_iso)
+                            elapsed_h = (datetime.now(timezone.utc) - last_stop).total_seconds() / 3600
+                            if elapsed_h < REENTRY_COOLDOWN_H:
+                                log(f"   [COOLDOWN] {sym} — стоп {elapsed_h:.1f}ч назад")
+                                continue
+                        except: pass
 
-                # === Smart Entry ===
-                if SMART_ENTRY_ON and not is_ideal_entry(pos, current_price):
-                    pending = load_pending()
-                    if key not in pending:
-                        pending[key] = {"symbol": sym, "signal": pos,
-                                        "added_at": datetime.now(timezone.utc).isoformat()}
-                        save_pending(pending)
-                        log(f"   [PENDING] {sym} сигнал ${pos.get('entry')} → тек ${current_price}, ждём")
-                    else:
-                        log(f"   [WATCH] {sym} тек ${current_price}")
-                    continue
-
-                info = get_symbol_info(sym)
-                if not info:
-                    log(f"{sym}: no symbol info"); continue
-
-                # Получаем ТЕКУЩУЮ цену для расчёта qty
-                r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
-                if r_price.status_code == 200:
+                    # === Получаем текущую цену для Smart Entry ===
+                    r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
+                    if r_price.status_code != 200:
+                        log(f"   {sym}: no price"); continue
                     current_price = float(r_price.json()["price"])
-                else:
-                    current_price = pos["entry"]
-                # qty с запасом +5% и округление ВВЕРХ
-                target_notional = pick_notional() * 1.05
-                qty = round_step_up(target_notional / current_price, info["step_size"])
-                log(f"   price=${current_price:.4f} qty={qty} notional~${qty * current_price:.2f}")
-                if qty <= 0:
-                    log(f"{sym}: qty=0"); continue
 
-                _sig = pos.get("signal", pos.get("side", "LONG"))
-                _is_short = _sig in ("SHORT", "WEAK_SHORT")
-                _open_side = "SELL" if _is_short else "BUY"
-                _close_side = "BUY" if _is_short else "SELL"
-                _label = "SHORT" if _is_short else "LONG"
+                    # === Smart Entry ===
+                    if SMART_ENTRY_ON and pos.get("signal") not in ("WEAK_LONG","WEAK_SHORT") and not is_ideal_entry(pos, current_price):
+                        pending = load_pending()
+                        if key not in pending:
+                            pending[key] = {"symbol": sym, "signal": pos,
+                                            "added_at": datetime.now(timezone.utc).isoformat()}
+                            save_pending(pending)
+                            log(f"   [PENDING] {sym} сигнал ${pos.get('entry')} → тек ${current_price}, ждём")
+                        else:
+                            log(f"   [WATCH] {sym} тек ${current_price}")
+                        continue
 
-                log(f"{sym} {_label} @ ${pos['entry']} qty={qty}")
-                set_leverage(sym, ak, sk)
-                time.sleep(0.3)
+                    info = get_symbol_info(sym)
+                    if not info:
+                        log(f"{sym}: no symbol info"); continue
 
-                order = market_order(sym, _open_side, qty, ak, sk)
-                if not order: continue
-                log(f"   Market #{order.get('orderId')}")
-                time.sleep(0.5)
+                    # Получаем ТЕКУЩУЮ цену для расчёта qty
+                    r_price = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
+                    if r_price.status_code == 200:
+                        current_price = float(r_price.json()["price"])
+                    else:
+                        current_price = pos["entry"]
+                    # qty с запасом +5% и округление ВВЕРХ
+                    target_notional = pick_notional() * 1.05
+                    qty = round_step_up(target_notional / current_price, info["step_size"])
+                    log(f"   price=${current_price:.4f} qty={qty} notional~${qty * current_price:.2f}")
+                    if qty <= 0:
+                        log(f"{sym}: qty=0"); continue
 
-                stop_p = round_step(pos["stop"], info["tick_size"])
-                stop_ord = stop_market(sym, _close_side, stop_p, qty, ak, sk)
-                time.sleep(0.5)
+                    _sig = pos.get("signal", pos.get("side", "LONG"))
+                    _is_short = _sig in ("SHORT", "WEAK_SHORT")
+                    _open_side = "SELL" if _is_short else "BUY"
+                    _close_side = "BUY" if _is_short else "SELL"
+                    _label = "SHORT" if _is_short else "LONG"
 
-                take_p = round_step(pos["take"], info["tick_size"])
-                tp_ord = take_profit(sym, _close_side, take_p, qty, ak, sk)
+                    log(f"{sym} {_label} @ ${pos['entry']} qty={qty}")
+                    set_leverage(sym, ak, sk)
+                    time.sleep(0.3)
 
-                rec = {
-                    "ts": datetime.now(timezone.utc).isoformat(),
-                    "symbol": sym, "entry": pos["entry"],
-                    "stop": pos["stop"], "take": pos["take"],
-                    "qty": qty, "notional": round(qty * pos["entry"], 2),
-                    "market_id": order.get("orderId"),
-                    "stop_id": stop_ord.get("orderId") if stop_ord else None,
-                    "tp_id": tp_ord.get("orderId") if tp_ord else None,
-                    "closed": False,
-                }
-                with ORDERS_LOG.open("a") as f:
-                    f.write(json.dumps(rec, default=str) + "\n")
-                # Вечная история
-                with HISTORY_LOG.open("a") as f:
-                    hist = {"action": "OPEN", "ts": rec["ts"], "symbol": sym,
-                            "entry": cur_price if "cur_price" in dir() else rec.get("entry"),
-                            "stop": rec["stop"], "take": rec["take"],
-                            "qty": rec["qty"], "notional": rec["notional"]}
-                    f.write(json.dumps(hist, default=str) + "\n")
-                placed[key] = rec
-                PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
-                active.append(key)
-                log(f"   Orders placed")
-                # Telegram уведомление
-                try:
-                    msg = ("🚀 <b>NEW POSITION</b>\n"
-                           + str(sym) + (" " + _label + "\n")
-                           + "Entry: <code>$" + str(pos["entry"]) + "</code>\n"
-                           + "Stop:  <code>$" + str(pos["stop"]) + "</code>\n"
-                           + "Take:  <code>$" + str(pos["take"]) + "</code>\n"
-                           + "Qty:   " + str(qty) + "\n"
-                           + "Notional: $" + str(round(qty * pos["entry"], 2)) + "\n"
-                           + "Leverage: " + str(LEVERAGE) + "x")
-                    tg_send(msg)
-                except Exception as _e:
-                    log(f"   tg_send err: {_e}")
+                    order = market_order(sym, _open_side, qty, ak, sk)
+                    if not order: continue
+                    log(f"   Market #{order.get('orderId')}")
+                    time.sleep(0.5)
 
-        log(f"Sleep {POLL_SEC}s...\n")
-        time.sleep(POLL_SEC)
+                    stop_p = round_step(pos["stop"], info["tick_size"])
+                    stop_ord = stop_market(sym, _close_side, stop_p, qty, ak, sk)
+                    time.sleep(0.5)
+
+                    take_p = round_step(pos["take"], info["tick_size"])
+                    tp_ord = take_profit(sym, _close_side, take_p, qty, ak, sk)
+
+                    rec = {
+                        "ts": datetime.now(timezone.utc).isoformat(),
+                        "symbol": sym, "entry": pos["entry"],
+                        "stop": pos["stop"], "take": pos["take"],
+                        "qty": qty, "notional": round(qty * pos["entry"], 2),
+                        "market_id": order.get("orderId"),
+                        "stop_id": stop_ord.get("orderId") if stop_ord else None,
+                        "tp_id": tp_ord.get("orderId") if tp_ord else None,
+                        "closed": False,
+                    }
+                    with ORDERS_LOG.open("a") as f:
+                        f.write(json.dumps(rec, default=str) + "\n")
+                    # Вечная история
+                    with HISTORY_LOG.open("a") as f:
+                        hist = {"action": "OPEN", "ts": rec["ts"], "symbol": sym,
+                                "entry": cur_price if "cur_price" in dir() else rec.get("entry"),
+                                "stop": rec["stop"], "take": rec["take"],
+                                "qty": rec["qty"], "notional": rec["notional"]}
+                        f.write(json.dumps(hist, default=str) + "\n")
+                    placed[key] = rec
+                    PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
+                    active.append(key)
+                    log(f"   Orders placed")
+                    # Telegram уведомление
+                    try:
+                        msg = ("🚀 <b>NEW POSITION</b>\n"
+                               + str(sym) + (" " + _label + "\n")
+                               + "Entry: <code>$" + str(pos["entry"]) + "</code>\n"
+                               + "Stop:  <code>$" + str(pos["stop"]) + "</code>\n"
+                               + "Take:  <code>$" + str(pos["take"]) + "</code>\n"
+                               + "Qty:   " + str(qty) + "\n"
+                               + "Notional: $" + str(round(qty * pos["entry"], 2)) + "\n"
+                               + "Leverage: " + str(LEVERAGE) + "x")
+                        tg_send(msg)
+                    except Exception as _e:
+                        log(f"   tg_send err: {_e}")
+
+            log(f"Sleep {POLL_SEC}s...\n")
+            time.sleep(POLL_SEC)
+        except Exception as e:
+            log(f"CYCLE ERROR: {type(e).__name__}: {e}")
+            time.sleep(POLL_SEC)
 
 if __name__ == "__main__":
     main()
