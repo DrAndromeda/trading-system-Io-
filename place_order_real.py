@@ -17,8 +17,8 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
-LEVERAGE = 5
+ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
+LEVERAGE = 3
 NOTIONAL_PER_TRADE_BASE = 20
 NOTIONAL_PER_TRADE_BIG = 30
 # NOTIONAL_PER_TRADE выбирается в рантайме
@@ -28,7 +28,7 @@ DAILY_STOP_PCT = 0.05
 # === Smart Entry ===
 PENDING_FILE = ROOT / "logs" / "pending_signals.json"
 SMART_ENTRY_ON = True
-SMART_ENTRY_TOLERANCE = 0.003   # 0.3% — цена не должна убежать больше
+SMART_ENTRY_TOLERANCE = 0.005   # 0.3% — цена не должна убежать больше
 SMART_ENTRY_TIMEOUT_H = 4       # через 4 часа выбросить из очереди
 SMART_ENTRY_MIN_CONF = 60
 # === Re-entry Guard ===
@@ -36,7 +36,7 @@ COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
 REENTRY_COOLDOWN_H = 2     # не переоткрывать символ 1 час после стопа
 REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
-MAX_POSITIONS = 3
+MAX_POSITIONS = 4
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
