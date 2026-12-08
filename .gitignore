@@ -1,48 +1,45 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment / secrets
 .env
 .env.real
 .env.testnet
+.env.telegram
+.env.production
+.env.local
+
+# Logs and state
+logs/
+live_state.json
+*.log
+
+# Backup files
+*.bak
+*.bak.*
+*.bak2
+*.bak2.*
+*.bak3
+
+# Data
 data/raw/
 data/cache/
 data/quarterly/
-logs/*.jsonl
-logs/*.json
-STOP_TRADING
-.env.telegram
-.env.telegram
-logs/
-live_state.json
-*.bak*
-.env.real
-.env.testnet
-.env.telegram
-*.log
-__pycache__/
-.venv/
-*.bak
-*.bak.*
-*.bak2.*
-*.broken*
-*.broken2*
-live_state.json
-logs/*.json
-logs/*.jsonl
-dashboard/*.html
 
-# clutter
+# System
+STOP_TRADING
 .snap/
 .pre-fix/
 .legacy/
+
+# Generated HTML
 dashboard/*.html
 dashboard/*.png
-*.txt
-#
-=
-kill
-switch
-place_order_real
-открывать
-перестанет
-—
+
+# OS
+.DS_Store
+Thumbs.db
