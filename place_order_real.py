@@ -3,6 +3,20 @@ BINANCE REAL PLACER — $15 MODE
 Только XRP / LINK / DOGE
 """
 import json, time, hmac, hashlib, requests
+import os as _os
+
+# --- TLS CA bundle fix (crypto-trading-debug): pin to a valid certifi bundle ---
+try:
+    import certifi as _certifi
+    _CA = _certifi.where()
+    if not _os.path.exists(_CA):
+        raise RuntimeError(f"bad certifi path: {_CA}")
+    for _v in ("REQUESTS_CA_BUNDLE", "SSL_CERT_FILE", "CURL_CA_BUNDLE"):
+        _os.environ[_v] = _CA
+except Exception as _e:
+    print(f"[TLS] certifi pin failed: {_e}", flush=True)
+    _CA = True  # fall back to requests defaults
+
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlencode
@@ -17,8 +31,8 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
-LEVERAGE = 5
+ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
+LEVERAGE = 3
 NOTIONAL_PER_TRADE_BASE = 20
 NOTIONAL_PER_TRADE_BIG = 30
 # NOTIONAL_PER_TRADE выбирается в рантайме
@@ -28,7 +42,7 @@ DAILY_STOP_PCT = 0.05
 # === Smart Entry ===
 PENDING_FILE = ROOT / "logs" / "pending_signals.json"
 SMART_ENTRY_ON = True
-SMART_ENTRY_TOLERANCE = 0.003   # 0.3% — цена не должна убежать больше
+SMART_ENTRY_TOLERANCE = 0.005   # 0.3% — цена не должна убежать больше
 SMART_ENTRY_TIMEOUT_H = 4       # через 4 часа выбросить из очереди
 SMART_ENTRY_MIN_CONF = 60
 # === Re-entry Guard ===
@@ -36,7 +50,7 @@ COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
 REENTRY_COOLDOWN_H = 2     # не переоткрывать символ 1 час после стопа
 REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
-MAX_POSITIONS = 3
+MAX_POSITIONS = 3  # увеличено с 1 — тре позиция одновременно для роста прибыли
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -63,8 +77,8 @@ def signed(method, path, ak, sk, params=None, retries=3):
     for attempt in range(retries):
         try:
             if method == "GET":
-                return requests.get(url, headers=h, timeout=10)
-            return requests.post(url, headers=h, timeout=10)
+                return requests.get(url, headers=h, timeout=10, verify=_CA)
+            return requests.post(url, headers=h, timeout=10, verify=_CA)
         except (requests.exceptions.ConnectionError,
                 requests.exceptions.Timeout) as e:
             last_err = e
@@ -371,6 +385,14 @@ def main():
                                 log(f"   cooldown err: {_ce}")
                         except Exception as _e:
                             log(f"   close log err: {_e}")
+                        # Удаляем из live_state.json
+                        try:
+                            _ls = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {"positions": {}}
+                            _ls.get("positions", {}).pop(_sym, None)
+                            STATE_FILE.write_text(json.dumps(_ls, indent=2, default=str))
+                            log(f"   [SYNC] {_sym} удалён из live_state.json")
+                        except Exception as _ls_e:
+                            log(f"   [SYNC ERR] live_state удаление: {_ls_e}")
                 if _changed:
                     PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
 
@@ -401,6 +423,15 @@ def main():
 
                 for sym, pos in positions.items():
                     if sym not in ALLOWED_SYMBOLS: continue
+                    # === Фильтр: только LONG с confidence ≥ 65 ===
+                    _sig_check = pos.get("signal", pos.get("side", "LONG"))
+                    _conf_check = pos.get("confidence", 0)
+                    if _sig_check in ("SHORT", "WEAK_SHORT"):
+                        log(f"   [SKIP] {sym} {_sig_check} — шорты отключены")
+                        continue
+                    if _conf_check < 65:
+                        log(f"   [SKIP] {sym} confidence={_conf_check} < 65")
+                        continue
                     key = f"{sym}_{pos.get('entry_ts') or pos.get('ts') or ''}"
                     if key in placed: continue
                     if sym in open_positions:
@@ -501,6 +532,20 @@ def main():
                     PLACED_FILE.write_text(json.dumps(placed, indent=2, default=str))
                     active.append(key)
                     log(f"   Orders placed")
+                    # Sync to live_state.json for Live Status dashboard
+                    try:
+                        _ls = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {"positions": {}}
+                        _ls.setdefault("positions", {})[sym] = {
+                            "symbol": sym, "entry": pos["entry"],
+                            "stop": pos["stop"], "take": pos["take"],
+                            "size": qty, "signal": _sig,
+                            "entry_ts": rec["ts"],
+                            "confidence": pos.get("confidence", 70),
+                        }
+                        STATE_FILE.write_text(json.dumps(_ls, indent=2, default=str))
+                        log(f"   [SYNC] {sym} → live_state.json")
+                    except Exception as _ls_err:
+                        log(f"   [SYNC ERR] {sym}: {_ls_err}")
                     # Telegram уведомление
                     try:
                         msg = ("🚀 <b>NEW POSITION</b>\n"

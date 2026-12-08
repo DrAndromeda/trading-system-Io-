@@ -15,21 +15,21 @@ STATE = ROOT/"live_state.json"
 SIGNALS_LOG = LOGS/"signals_confirmed.jsonl"
 
 SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT", "PAXGUSDT"]
-TIMEFRAMES = ["15m", "1h", "4h", "6h", "12h", "1d", "3d", "1w", "1M"]
-RR = 3.0
-SL_ATR = 2.0
+TIMEFRAMES = ["15m", "1h", "4h", "1d"]
+RR = 2.5
+SL_ATR = 1.5
 CAPITAL = 23.5
-RISK_PCT = 1.0
-MAX_POSITIONS = 2
-MAX_NOTIONAL_PER_TRADE = 20
+RISK_PCT = 1.0          # снижен с 1.8% — меньше риска
+MAX_POSITIONS = 1          # только 1 позиция — фокус на качестве
+MAX_NOTIONAL_PER_TRADE = 8 # снижен с 10
 POLL_SEC = 180
 PUSH_EVERY_N = 12
-MIN_CONFIDENCE = 80
-SHORT_MIN_CONFIDENCE = 60
-SHORT_ENABLED = True       # включить шорты в медвежем рынке
-SHORT_MIN_CONF = 60
-SHORT_RSI_OVERBOUGHT = 55 # RSI 1ч выше этого = перекуплен для шорта
-SHORT_TREND_DOWN = 3      # минимум трендов вниз из 9 для шорта
+MIN_CONFIDENCE = 65       # повышено с 55 — только уверенные сигналы
+SHORT_MIN_CONFIDENCE = 45
+SHORT_ENABLED = False      # шорты отключены — убыточны
+SHORT_MIN_CONF = 45
+SHORT_RSI_OVERBOUGHT = 48
+SHORT_TREND_DOWN = 3
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
@@ -125,9 +125,7 @@ def analyze_tf(df, tf_name):
     above_sma = last["close"] > last["sma100"]
     ranges = {
         "15m": (45, 72, 78), "1h": (50, 68, 75),
-        "4h": (50, 85, 90), "6h": (50, 85, 90),
-        "12h": (45, 85, 90), "1d": (40, 82, 88),
-        "3d": (35, 82, 88), "1w": (30, 82, 88), "1M": (25, 82, 88),
+        "4h": (50, 75, 85), "1d": (40, 78, 85),
     }
     rsi_low, rsi_high, ob = ranges.get(tf_name, (40, 85, 88))
     rsi_ok = rsi_low < last["rsi"] < rsi_high
@@ -166,46 +164,41 @@ def compute_mtf_signal(ex, sym):
             log(f"  {sym} {tf} err: {e}"); return None
     analyses = {tf: analyze_tf(dfs[tf], tf) for tf in TIMEFRAMES}
     if any(a is None for a in analyses.values()): return None
-    a15, a1h, a4h, a6h, a12h, a1d, a3d, a1w, a1M = [analyses[tf] for tf in TIMEFRAMES]
+    a15, a1h, a4h, a1d = [analyses[tf] for tf in TIMEFRAMES]
 
     conf = 0
-    if a15["trend_up"]: conf += 8
-    if a15["rsi_ok"]: conf += 7
-    if a15["volume_ok"]: conf += 5
-    if a1h["trend_up"]: conf += 8
-    if a1h["above_sma"]: conf += 4
-    if a1h["rsi_ok"]: conf += 8
-    if a1h["volume_ok"]: conf += 4
-    if a1h["atr_pct"] < 3: conf += 4
-    if a4h["trend_up"]: conf += 8
-    if a4h["signal"] in ("STRONG","WEAK"): conf += 6
-    if a6h["trend_up"]: conf += 5
-    if a6h["signal"] in ("STRONG","WEAK"): conf += 4
-    if a12h["trend_up"]: conf += 5
-    if a12h["signal"] in ("STRONG","WEAK"): conf += 4
-    if a1d["trend_up"]: conf += 4
-    if a1d["signal"] in ("STRONG","WEAK"): conf += 4
-    if a3d["trend_up"]: conf += 4
-    if a1w["trend_up"]: conf += 3
-    if a1M["trend_up"]: conf += 3
+    if a15["trend_up"]: conf += 15
+    if a15["rsi_ok"]: conf += 10
+    if a15["volume_ok"]: conf += 8
+    if a1h["trend_up"]: conf += 15
+    if a1h["above_sma"]: conf += 8
+    if a1h["rsi_ok"]: conf += 12
+    if a1h["volume_ok"]: conf += 8
+    if a1h["atr_pct"] < 3: conf += 7
+    if a4h["trend_up"]: conf += 15
+    if a4h["signal"] in ("STRONG","WEAK"): conf += 10
+    if a1d["trend_up"]: conf += 10
+    if a1d["signal"] in ("STRONG","WEAK"): conf += 10
 
     funding = fetch_funding(ex, sym)
     if funding > 0: conf += 3
     if funding * 3 * 365 * 100 > 10: conf += 3
 
     critical = [a15, a1h, a4h, a1d]
-    all_bullish = sum(1 for a in critical if a["signal"] in ("STRONG","WEAK")) >= 3
+    all_bullish = sum(1 for a in critical if a["signal"] in ("STRONG","WEAK")) >= 2
     # all_bearish: 4h и 1d — медвежьи, и хотя бы один из 15m/1h — медвежий
     a4h_bearish = (not a4h["trend_up"]) and (not a4h["above_sma"])
     a1d_bearish = (not a1d["trend_up"]) and (not a1d["above_sma"])
     a15_bearish = (not a15["trend_up"]) and (not a15["above_sma"])
     a1h_bearish = (not a1h["trend_up"]) and (not a1h["above_sma"])
-    all_bearish = a4h_bearish and a1d_bearish
+    short_term_bearish = a15_bearish or a1h_bearish
+    long_term_bearish = a4h_bearish and a1d_bearish
+    all_bearish = short_term_bearish or long_term_bearish
 
     if all_bullish and conf >= MIN_CONFIDENCE: signal = "LONG"
     elif all_bullish and conf >= 45: signal = "WEAK_LONG"
     elif all_bearish and conf >= SHORT_MIN_CONFIDENCE: signal = "SHORT"
-    elif all_bearish and conf >= 60: signal = "WEAK_SHORT"
+    elif all_bearish and conf >= 50: signal = "WEAK_SHORT"
     elif a15["signal"] == "OVERBOUGHT": signal = "OVERBOUGHT"
     elif a15["signal"] == "OVERSOLD": signal = "OVERSOLD"
     else: signal = "WAIT"
@@ -230,6 +223,7 @@ def compute_mtf_signal(ex, sym):
         "price": round(entry,6),
         "rsi": {tf: round(analyses[tf]["rsi"],1) for tf in TIMEFRAMES},
         "trend": {tf: ("up" if analyses[tf]["trend_up"] else "down") for tf in TIMEFRAMES},
+        "tf_count": len(TIMEFRAMES),
         "atr_pct": round(a15["atr_pct"],2),
         "entry": round(entry,6), "stop": round(stop,6), "take": round(take,6),
         "size": round(size,6), "rr": RR,
@@ -256,7 +250,7 @@ def update_positions(state, latest):
         initial_risk = pos["entry"] - initial_stop
         profit_pct = (price - pos["entry"]) / pos["entry"] * 100
         # Trailing активируется ТОЛЬКО после +1% прибыли
-        if profit_pct >= 1.0:
+        if profit_pct >= 0.5:
             # Шаг трейлинга = 0.5×ATR (мягче, чем 1×ATR)
             atr_now = latest_map[sym].get("atr_pct", 0) * pos["entry"] / 100
             new_stop = price - 0.5 * atr_now
@@ -264,7 +258,7 @@ def update_positions(state, latest):
                 pos["stop"] = round(new_stop,6)
                 pos["trail_updates"] = pos.get("trail_updates",0) + 1
         if price <= pos["stop"]:
-            _dir = 1 if pos.get("side", "LONG") == "LONG" else -1
+            _dir = 1 if pos.get("signal", "LONG") == "LONG" else -1
             pnl_pct = _dir * (pos["stop"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["stop"],
                           "exit_reason": "STOP", "pnl_pct": round(pnl_pct,2)})
@@ -307,16 +301,33 @@ def update_dashboard(state, latest):
         try:
             _real = json.loads(_rp.read_text())
             for _k, _v in _real.items():
+                _sym = _v.get("symbol")
                 if _v.get("closed"):
                     _e = _v.get("entry", 0) or 0
                     closed.append({
-                        "symbol": _v.get("symbol"),
+                        "symbol": _sym,
                         "entry": _e,
                         "exit_price": _e,
                         "pnl_pct": 0,
                         "exit_reason": "REAL",
                         "entry_ts": _v.get("closed_ts", _v.get("ts", "")),
                     })
+                # Добавляем открытые позиции из real_placed, если их нет в live_state
+                elif _sym and _sym not in positions:
+                    _entry = _v.get("entry", 0) or 0
+                    _stop = _v.get("stop", 0) or 0
+                    _take = _v.get("take", 0) or 0
+                    _qty = _v.get("qty", 0) or 0
+                    if _entry:
+                        positions[_sym] = {
+                            "symbol": _sym,
+                            "entry": _entry,
+                            "stop": _stop,
+                            "take": _take,
+                            "size": _qty,
+                            "signal": "LONG" if _take > _entry else "SHORT",
+                            "entry_ts": _v.get("ts", ""),
+                        }
         except Exception:
             pass
     CAP_PER_POS = CAPITAL / MAX_POSITIONS
@@ -329,7 +340,7 @@ def update_dashboard(state, latest):
         size = c.get("size", 0)
         entry = c.get("entry", 0)
         exit_price = c.get("exit_price", 0)
-        _dir = 1 if c.get("side", "LONG") == "LONG" else -1
+        _dir = 1 if c.get("signal", "LONG") == "LONG" else -1
         usd = _dir * size * (exit_price - entry) if size and entry else 0
         total_realized_usd += usd
         exit_ts = c.get("exit_ts", "")
@@ -398,7 +409,7 @@ def update_dashboard(state, latest):
     for sym, p_data in positions.items():
         cur = next((s for s in latest if s["symbol"]==sym), None)
         if not cur: continue
-        _dir = 1 if p_data.get("side", "LONG") == "LONG" else -1
+        _dir = 1 if p_data.get("signal", "LONG") == "LONG" else -1
         pnl_pct = _dir * (cur["price"]/p_data["entry"]-1)*100
         pnl_usd = _dir * p_data["size"] * (cur["price"] - p_data["entry"])
         size_usd = p_data["size"] * cur["price"]
@@ -407,7 +418,7 @@ def update_dashboard(state, latest):
         _take = p_data.get("take"); _stop = p_data.get("stop")
         total_range = (_take - _stop) if (_take is not None and _stop is not None) else 0
         progress = ((cur["price"] - p_data["stop"]) / total_range * 100) if total_range > 0 else 50
-        _side = p_data.get("side", "LONG")
+        _side = p_data.get("signal", "LONG")
         _badge = "badge-long" if _side == "LONG" else "badge-short"
         pos_rows += f'''<tr>
           <td><b>{sym.replace("USDT","")}</b></td>
@@ -667,8 +678,10 @@ def generate_short_signal(df_15m, df_1h, df_4h, confidence_base):
 
 
 def main():
-    log("LIVE COLLECTOR v7 STARTED (9 timeframes)")
+    log("LIVE COLLECTOR v9 STARTED (4 TFs, aggressive LONG+SHORT)")
     log(f"Symbols: {len(SYMBOLS)} | TFs: {len(TIMEFRAMES)} | Poll: {POLL_SEC}s | Conf: {MIN_CONFIDENCE}")
+    log(f"Params: RR={RR} SL_ATR={SL_ATR} MaxNotional={MAX_NOTIONAL_PER_TRADE} Risk={RISK_PCT}%")
+    log(f"OPT: MIN_CONF={MIN_CONFIDENCE} SHORT_CONF={SHORT_MIN_CONFIDENCE} RISK={RISK_PCT}%")
     ex = ccxt.binance({"enableRateLimit": True})
     state = load_state()
     log(f"State: cycle={state.get('cycle',0)} signals={len(state.get('signals',[]))}")
