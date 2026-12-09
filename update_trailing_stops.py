@@ -5,7 +5,14 @@ TRAILING STOP UPDATER
 - Если прибыль >= 1%, подтягивает STOP_MARKET.
 - Отменяет старый, ставит новый.
 """
-import json, time, hmac, hashlib, requests, math
+import json, time, hmac, hashlib, requests, math, os as _os
+try:
+    import certifi as _certifi
+    _CA = _certifi.where()
+    for _v in ("REQUESTS_CA_BUNDLE", "SSL_CERT_FILE", "CURL_CA_BUNDLE"):
+        _os.environ[_v] = _CA
+except Exception:
+    _CA = True
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urlencode
@@ -20,8 +27,8 @@ KILL_SWITCH = ROOT / "STOP_TRADING"
 
 BASE_URL = "https://fapi.binance.com"
 POLL_SEC = 60
-TRAIL_ACTIVATE_PCT = 2.5
-TRAIL_DISTANCE_ATR = 1.5
+TRAIL_ACTIVATE_PCT = 0.5  # plus-fix 2026-12-09: was 2.5% — never activated (avg take ~0.77%)
+TRAIL_DISTANCE_ATR = 0.5  # plus-fix: match live_collector trailing step
 
 def log(msg):
     ts = datetime.now().strftime("%H:%M:%S")
@@ -46,18 +53,18 @@ def signed(method, path, ak, sk, params=None):
     sig = hmac.new(sk.encode(), q.encode(), hashlib.sha256).hexdigest()
     url = f"{BASE_URL}{path}?{q}&signature={sig}"
     h = {"X-MBX-APIKEY": ak}
-    if method == "GET": return requests.get(url, headers=h, timeout=10)
-    if method == "POST": return requests.post(url, headers=h, timeout=10)
-    if method == "DELETE": return requests.delete(url, headers=h, timeout=10)
+    if method == "GET": return requests.get(url, headers=h, timeout=10, verify=_CA)
+    if method == "POST": return requests.post(url, headers=h, timeout=10, verify=_CA)
+    if method == "DELETE": return requests.delete(url, headers=h, timeout=10, verify=_CA)
 
 def get_price(sym):
-    r = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5)
+    r = requests.get(f"{BASE_URL}/fapi/v1/ticker/price?symbol={sym}", timeout=5, verify=_CA)
     return float(r.json()["price"]) if r.status_code == 200 else None
 
 SYMBOL_INFO_CACHE = {}
 def get_symbol_info(sym):
     if sym in SYMBOL_INFO_CACHE: return SYMBOL_INFO_CACHE[sym]
-    r = requests.get(f"{BASE_URL}/fapi/v1/exchangeInfo", timeout=10)
+    r = requests.get(f"{BASE_URL}/fapi/v1/exchangeInfo", timeout=10, verify=_CA)
     if r.status_code != 200: return None
     for s in r.json()["symbols"]:
         if s["symbol"] == sym:
@@ -144,7 +151,11 @@ def main():
         state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {}
 
         # Получаем открытые позиции с Binance
-        r_pos = signed("GET", "/fapi/v2/positionRisk", ak, sk)
+        try:
+            r_pos = signed("GET", "/fapi/v2/positionRisk", ak, sk)
+        except Exception as e:
+            log(f"positionRisk fail: {type(e).__name__}: {e}")
+            time.sleep(POLL_SEC); continue
         if r_pos.status_code != 200:
             log(f"pos risk err: {r_pos.text[:100]}")
             time.sleep(POLL_SEC); continue
@@ -157,6 +168,9 @@ def main():
             sym = rec["symbol"]
             if sym not in open_positions: continue
 
+            if not rec.get("entry") or not rec.get("stop"):
+                log(f"  {sym}: skip incomplete rec (entry/stop missing)")
+                continue
             entry = float(rec["entry"])
             current_stop = float(rec["stop"])
             qty = abs(float(open_positions[sym]["positionAmt"]))

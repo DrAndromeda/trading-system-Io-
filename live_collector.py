@@ -14,7 +14,7 @@ for p in [DASH, LOGS]: p.mkdir(exist_ok=True)
 STATE = ROOT/"live_state.json"
 SIGNALS_LOG = LOGS/"signals_confirmed.jsonl"
 
-SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT", "PAXGUSDT"]
+SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT"]  # PAXGUSDT removed 2026-12-09: 91 retained closed, 0 wins, sum -24.35%
 TIMEFRAMES = ["15m", "1h", "4h", "1d"]
 RR = 2.5
 SL_ATR = 1.5
@@ -24,8 +24,8 @@ MAX_POSITIONS = 1          # только 1 позиция — фокус на �
 MAX_NOTIONAL_PER_TRADE = 8 # снижен с 10
 POLL_SEC = 180
 PUSH_EVERY_N = 12
-MIN_CONFIDENCE = 65       # повышено с 55 — только уверенные сигналы
-SHORT_MIN_CONFIDENCE = 45
+MIN_CONFIDENCE = 70       # 2026-12-09 plus-fix: retained paper showed >=65 was the only non-22.62%-sum bucket; <65 = 0 wins in 87+6 trades
+SHORT_MIN_CONFIDENCE = 75     # plus-fix: SHORT/W* had 0 wins; do not enqueue shorts in live/paper collector
 SHORT_ENABLED = False      # шорты отключены — убыточны
 SHORT_MIN_CONF = 45
 SHORT_RSI_OVERBOUGHT = 48
@@ -247,23 +247,31 @@ def update_positions(state, latest):
         if initial_stop is None:
             log(f"  {sym} skipped (no initial_stop)")
             continue
-        initial_risk = pos["entry"] - initial_stop
-        profit_pct = (price - pos["entry"]) / pos["entry"] * 100
-        # Trailing активируется ТОЛЬКО после +1% прибыли
+        _sig = pos.get("signal", "LONG")
+        _dir = 1 if _sig in ("LONG", "WEAK_LONG") else -1
+        initial_risk = abs(pos["entry"] - initial_stop)
+        profit_pct = _dir * (price - pos["entry"]) / pos["entry"] * 100
+        # Trailing активируется после +0.5% прибыли (direction-aware; SHORT двигает стоп вниз)
         if profit_pct >= 0.5:
-            # Шаг трейлинга = 0.5×ATR (мягче, чем 1×ATR)
             atr_now = latest_map[sym].get("atr_pct", 0) * pos["entry"] / 100
-            new_stop = price - 0.5 * atr_now
-            if new_stop > pos["stop"]:
-                pos["stop"] = round(new_stop,6)
-                pos["trail_updates"] = pos.get("trail_updates",0) + 1
-        if price <= pos["stop"]:
-            _dir = 1 if pos.get("signal", "LONG") == "LONG" else -1
+            if _dir == 1:
+                new_stop = price - 0.5 * atr_now
+                if new_stop > pos["stop"]:
+                    pos["stop"] = round(new_stop,6)
+                    pos["trail_updates"] = pos.get("trail_updates",0) + 1
+            else:
+                new_stop = price + 0.5 * atr_now
+                if new_stop < pos["stop"]:
+                    pos["stop"] = round(new_stop,6)
+                    pos["trail_updates"] = pos.get("trail_updates",0) + 1
+        hit_stop = (price <= pos["stop"]) if _dir == 1 else (price >= pos["stop"])
+        hit_take = (price >= pos["take"]) if _dir == 1 else (price <= pos["take"])
+        if hit_stop:
             pnl_pct = _dir * (pos["stop"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["stop"],
                           "exit_reason": "STOP", "pnl_pct": round(pnl_pct,2)})
             del positions[sym]; log(f"  🔴 {sym} STOP @ ${pos['stop']} ({pnl_pct:+.2f}%)")
-        elif price >= pos["take"]:
+        elif hit_take:
             pnl_pct = _dir * (pos["take"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["take"],
                           "exit_reason": "TAKE", "pnl_pct": round(pnl_pct,2)})
@@ -627,11 +635,12 @@ def one_cycle(ex, state):
             if sig["signal"] in ("LONG", "SHORT", "WEAK_LONG", "WEAK_SHORT") and sig["confidence"] >= 60:
                 with SIGNALS_LOG.open("a") as f:
                     f.write(json.dumps({k:v for k,v in sig.items() if k!="charts"}) + "\n")
-                # Открываем если позиции по этому символу НЕТ прямо сейчас
-                already_open = sym in state.get("positions", {})
-                if not already_open:
-                    state["signals"].append({k:v for k,v in sig.items() if k!="charts"})
-                    new_confirmed.append(sig)
+                # plus-fix 2026-12-09: enqueue ONLY LONG >=70. SHORT/WEAK had 0 wins in retained history.
+                if sig["signal"] == "LONG" and sig["confidence"] >= MIN_CONFIDENCE:
+                    already_open = sym in state.get("positions", {})
+                    if not already_open:
+                        state["signals"].append({k:v for k,v in sig.items() if k!="charts"})
+                        new_confirmed.append(sig)
         except Exception as e:
             log(f"  {sym} ERROR: {e}")
     update_positions(state, latest)
@@ -642,7 +651,7 @@ def one_cycle(ex, state):
     if new_confirmed:
         msg = f"<b>🚨 v7 SIGNAL (9 TF)</b>\n{datetime.now(timezone.utc).strftime('%H:%M UTC')}\n\n"
         for s in new_confirmed:
-            msg += f"<b>{s['symbol']}</b> LONG (conf {s['confidence']}%)\n"
+            msg += f"<b>{s['symbol']}</b> {s.get('signal','LONG')} (conf {s['confidence']}%)\n"
             msg += f"  Entry: <code>${s['entry']}</code>\n"
             msg += f"  Stop:  <code>${s['stop']}</code>\n"
             msg += f"  Take:  <code>${s['take']}</code>\n\n"

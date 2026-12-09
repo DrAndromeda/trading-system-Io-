@@ -62,8 +62,10 @@ check("SELL для SHORT", '"SELL" if _is_short' in por or "'SELL' if _is_short"
 
 # ─── 6. TRAILING ───
 print("\n[6] TRAILING stop")
-check("TRAILING_STOP_MARKET", "TRAILING_STOP_MARKET" in por)
-check("callbackRate 1.5", '"1.5"' in por or "'1.5'" in por)
+_uts = (ROOT/"update_trailing_stops.py").read_text()
+check("trailing updater: STOP_MARKET", "STOP_MARKET" in _uts)
+check("trailing updater: activate 0.5%", "TRAIL_ACTIVATE_PCT = 0.5" in _uts)
+check("Algo TP endpoint", "/fapi/v1/algoOrder" in por)
 
 # ─── 7. Telegram ───
 print("\n[7] Telegram уведомления")

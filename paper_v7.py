@@ -14,7 +14,7 @@ for p in [DASH, LOGS]: p.mkdir(exist_ok=True)
 STATE = ROOT/"logs/paper_v7_state.json"
 SIGNALS_LOG = LOGS/"signals_confirmed.jsonl"
 
-SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT", "PAXGUSDT"]
+SYMBOLS = ["BTCUSDT", "ETHUSDT", "XRPUSDT", "BNBUSDT", "LINKUSDT", "SOLUSDT"]  # PAXG removed 2026-12-09 plus-fix
 TIMEFRAMES = ["15m", "1h", "4h", "6h", "12h", "1d", "3d", "1w", "1M"]
 RR = 3.0
 SL_ATR = 2.0
@@ -264,7 +264,7 @@ def update_positions(state, latest):
                 pos["stop"] = round(new_stop,6)
                 pos["trail_updates"] = pos.get("trail_updates",0) + 1
         if price <= pos["stop"]:
-            _dir = 1 if pos.get("side", "LONG") == "LONG" else -1
+            _dir = 1 if pos.get("signal", "LONG") == "LONG" else -1
             pnl_pct = _dir * (pos["stop"]/pos["entry"] - 1)*100
             closed.append({**pos, "exit_ts": now_iso, "exit_price": pos["stop"],
                           "exit_reason": "STOP", "pnl_pct": round(pnl_pct,2)})
@@ -329,7 +329,7 @@ def update_dashboard(state, latest):
         size = c.get("size", 0)
         entry = c.get("entry", 0)
         exit_price = c.get("exit_price", 0)
-        _dir = 1 if c.get("side", "LONG") == "LONG" else -1
+        _dir = 1 if c.get("signal", "LONG") == "LONG" else -1
         usd = _dir * size * (exit_price - entry) if size and entry else 0
         total_realized_usd += usd
         exit_ts = c.get("exit_ts", "")
@@ -398,7 +398,7 @@ def update_dashboard(state, latest):
     for sym, p_data in positions.items():
         cur = next((s for s in latest if s["symbol"]==sym), None)
         if not cur: continue
-        _dir = 1 if p_data.get("side", "LONG") == "LONG" else -1
+        _dir = 1 if p_data.get("signal", "LONG") == "LONG" else -1
         pnl_pct = _dir * (cur["price"]/p_data["entry"]-1)*100
         pnl_usd = _dir * p_data["size"] * (cur["price"] - p_data["entry"])
         size_usd = p_data["size"] * cur["price"]
@@ -407,7 +407,7 @@ def update_dashboard(state, latest):
         _take = p_data.get("take"); _stop = p_data.get("stop")
         total_range = (_take - _stop) if (_take is not None and _stop is not None) else 0
         progress = ((cur["price"] - p_data["stop"]) / total_range * 100) if total_range > 0 else 50
-        _side = p_data.get("side", "LONG")
+        _side = p_data.get("signal", "LONG")
         _badge = "badge-long" if _side == "LONG" else "badge-short"
         pos_rows += f'''<tr>
           <td><b>{sym.replace("USDT","")}</b></td>

@@ -31,7 +31,7 @@ PLACED_FILE = ROOT / "logs" / "real_placed.json"
 KILL_SWITCH = ROOT / "STOP_TRADING"
 BASE_URL = "https://fapi.binance.com"
 
-ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT","DOGEUSDT","PAXGUSDT"]
+ALLOWED_SYMBOLS = ["BTCUSDT","ETHUSDT","XRPUSDT","BNBUSDT","LINKUSDT","SOLUSDT"]  # DOGE/PAXG removed 2026-12-09 plus-fix (PAXG 91x0 wins; DOGE never in collector symbols)
 LEVERAGE = 3
 NOTIONAL_PER_TRADE_BASE = 20
 NOTIONAL_PER_TRADE_BIG = 30
@@ -50,7 +50,7 @@ COOLDOWN_FILE = ROOT / "logs" / "cooldown.json"
 REENTRY_COOLDOWN_H = 2     # не переоткрывать символ 1 час после стопа
 REENTRY_NO_CHASE = True    # не входить если цена хуже прошлого стопа       # минимальная уверенность для открытия
 DAILY_STATE_FILE = ROOT / "logs" / "daily_state.json"
-MAX_POSITIONS = 3  # увеличено с 1 — тре позиция одновременно для роста прибыли
+MAX_POSITIONS = 1  # plus-fix 2026-12-09: collector is MAX_POSITIONS=1; real placer must not open 3 on a $21 account
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -423,14 +423,14 @@ def main():
 
                 for sym, pos in positions.items():
                     if sym not in ALLOWED_SYMBOLS: continue
-                    # === Фильтр: только LONG с confidence ≥ 65 ===
-                    _sig_check = pos.get("signal", pos.get("side", "LONG"))
+                    # === Фильтр: только LONG с confidence ≥ 70 (plus-fix 2026-12-09) ===
+                    _sig_check = pos.get("signal", "LONG")
                     _conf_check = pos.get("confidence", 0)
                     if _sig_check in ("SHORT", "WEAK_SHORT"):
                         log(f"   [SKIP] {sym} {_sig_check} — шорты отключены")
                         continue
-                    if _conf_check < 65:
-                        log(f"   [SKIP] {sym} confidence={_conf_check} < 65")
+                    if _conf_check < 70:
+                        log(f"   [SKIP] {sym} confidence={_conf_check} < 70")
                         continue
                     key = f"{sym}_{pos.get('entry_ts') or pos.get('ts') or ''}"
                     if key in placed: continue
@@ -487,7 +487,7 @@ def main():
                     if qty <= 0:
                         log(f"{sym}: qty=0"); continue
 
-                    _sig = pos.get("signal", pos.get("side", "LONG"))
+                    _sig = pos.get("signal", "LONG")
                     _is_short = _sig in ("SHORT", "WEAK_SHORT")
                     _open_side = "SELL" if _is_short else "BUY"
                     _close_side = "BUY" if _is_short else "SELL"
