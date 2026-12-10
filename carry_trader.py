@@ -42,12 +42,14 @@ SPOT = "https://api.binance.com"
 
 # candidates ordered by 180d test net (LINK +1.09, BTC +1.16, DOGE +1.03, XRP +0.90)
 SYMBOLS = ["BTCUSDT", "LINKUSDT", "DOGEUSDT", "XRPUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT"]
-USE_PCT = 0.80                 # share of free cash deployed into one carry (rest = fee/funding buffer)
+USE_PCT = 0.70                 # share of free cash deployed into one carry (rest = fee/funding buffer)
 MIN_NOTIONAL = 6.0             # USD — below Binance spot/perp minimums for most symbols
-MAX_NOTIONAL = 40.0
-ENTER_AVG_FUNDING = 0.00005    # trailing 7d avg per 8h must exceed this (≈ +5.5%/yr funding)
+MAX_NOTIONAL = 25.0
+ENTER_AVG_FUNDING = 0.00008    # trailing 7d avg per 8h must exceed this (≈ +8.8%/yr funding; raised 2026-12-10 for fee safety)
 EXIT_AVG_FUNDING = 0.0         # exit when 7d avg funding turns non-positive
 MAX_HOLD_DAYS = 30
+MIN_SPOT_USDT = 10.0           # hard gate: spot USDT must cover the spot leg before any entry attempt
+CASH_FLOOR = 15.0              # hard gate: do not enter carry below this combined cash (fees would eat the edge)
 POLL_SEC = 300                 # check every 5 min; trades only evaluate funding windows
 LEVERAGE = 1                   # perp short unlevered: no liquidation risk from price moves (hedged anyway)
 DRY_RUN = _os.environ.get("CARRY_DRY_RUN", "") == "1"
@@ -178,9 +180,16 @@ def tg(msg):
         from notifier import send as tg_send; tg_send(msg)
     except Exception as e: log(f"tg err: {e}")
 
-def enter(sym, cash):
+def enter(sym, cash, spot_usdt=0.0):
     base = sym[:-4]
-    notional = min(MAX_NOTIONAL, max(MIN_NOTIONAL, cash * USE_PCT))
+    # SAFETY (2026-12-10): never attempt the spot leg without real spot USDT.
+    # free_cash() mixes futures+spot; sizing from it while spot is empty caused
+    # guaranteed spot-buy rejection spam. Gate hard and stay flat.
+    if cash < CASH_FLOOR:
+        log(f"{sym}: cash ${cash:.2f} < floor ${CASH_FLOOR} — staying flat"); return None
+    if spot_usdt < MIN_SPOT_USDT:
+        log(f"{sym}: spot USDT ${spot_usdt:.2f} < min ${MIN_SPOT_USDT} — no spot leg possible, staying flat"); return None
+    notional = min(MAX_NOTIONAL, max(MIN_NOTIONAL, min(cash, spot_usdt) * USE_PCT))
     spot_f = symbol_filters(sym, spot=True); perp_f = symbol_filters(sym, spot=False)
     if not spot_f or not perp_f: log(f"{sym}: no filters"); return None
     min_not = max(spot_f["min_notional"], perp_f["min_notional"], MIN_NOTIONAL)
@@ -304,7 +313,7 @@ def main():
                         best = (sym, avg7, last)
                 if best:
                     log(f"  → enter {best[0]} (fund7d {best[1]:+.6f})")
-                    enter(best[0], cash)
+                    enter(best[0], cash, sb.get("USDT", 0.0) + sb.get("USDC", 0.0))
                 else:
                     log("  → no symbol passes funding gate; staying flat")
             else:
